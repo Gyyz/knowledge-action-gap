@@ -1,0 +1,64 @@
+2026-06-12 17:09:53,567 [INFO] E2 start smoke=True models=['qwen0_5b']
+2026-06-12 17:10:27,835 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:11:32,192 [INFO] [qwen0_5b] gap_mean=0.263 CoV=1.000 Delta-gap_surface=0.000 order_p=nan pos_p=nan
+2026-06-12 17:11:32,196 [INFO] E2 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E2.jsonl
+2026-06-12 17:18:56,745 [INFO] E2 start smoke=True models=['qwen0_5b']
+2026-06-12 17:19:32,453 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:20:38,904 [INFO] [qwen0_5b] gap_mean=0.263 CoV=1.000 Delta-gap_surface=0.000 order_p=nan pos_p=nan
+2026-06-12 17:20:38,907 [INFO] E2 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E2.jsonl
+2026-06-12 17:28:02,887 [INFO] E2 start smoke=True models=['qwen0_5b']
+2026-06-12 17:28:39,863 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:29:45,635 [INFO] [qwen0_5b] gap_mean=0.263 CoV=1.000 Delta-gap_surface=0.000 order_p=nan pos_p=nan
+2026-06-12 17:29:45,638 [INFO] E2 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E2.jsonl
+2026-06-12 18:09:11,388 [INFO] E2 start smoke=False models=['llama8b', 'qwen3_8b', 'qwen7b', 'llama3b']
+2026-06-12 18:09:46,619 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-12 21:01:14,319 [INFO] E2 start smoke=False models=['llama8b', 'qwen7b', 'llama3b']
+2026-06-12 21:01:46,682 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-12 21:40:14,176 [INFO] E2 start smoke=False models=['llama3b']
+2026-06-12 21:40:15,724 [INFO] E2 start smoke=False models=['qwen7b']
+2026-06-12 21:40:46,326 [INFO] Loading model llama3b (meta-llama/Llama-3.2-3B-Instruct)
+2026-06-12 21:40:47,683 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+2026-06-12 22:11:14,185 [INFO] [llama3b] gap_mean=0.358 CoV=0.055 Delta-gap_surface=0.023 order_p=0.219 pos_p=nan
+2026-06-12 22:11:14,300 [INFO] [llama3b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2__llama3b.json
+2026-06-12 22:11:14,300 [INFO] E2 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json
+2026-06-12 22:17:02,022 [INFO] [qwen7b] gap_mean=0.341 CoV=0.147 Delta-gap_surface=0.026 order_p=0.640 pos_p=nan
+2026-06-12 22:17:02,150 [INFO] [qwen7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2__qwen7b.json
+2026-06-12 22:17:02,150 [INFO] E2 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json
+2026-06-12 22:17:08,742 [INFO] E2 --merge: assembling canonical results/E2.json from shards
+2026-06-12 22:17:08,743 [INFO] merge: 2 shard(s): ['E2__llama3b.json', 'E2__qwen7b.json']
+2026-06-12 22:17:08,743 [INFO] merge: E2__llama3b.json -> 9 cells, models=['llama3b']
+2026-06-12 22:17:08,743 [INFO] merge: E2__qwen7b.json -> 9 cells, models=['qwen7b']
+2026-06-12 22:17:08,810 [INFO] merge: concatenated 2 raw shard(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E2.jsonl (7648 lines)
+2026-06-12 22:17:08,842 [INFO] merge done: 18 cells from 2 model(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json (failed_models=[])
+2026-06-12 22:17:20,523 [INFO] E2 --merge: assembling canonical results/E2.json from shards
+2026-06-12 22:17:20,525 [INFO] merge: 2 shard(s): ['E2__llama3b.json', 'E2__qwen7b.json']
+2026-06-12 22:17:20,525 [INFO] merge: E2__llama3b.json -> 9 cells, models=['llama3b']
+2026-06-12 22:17:20,525 [INFO] merge: E2__qwen7b.json -> 9 cells, models=['qwen7b']
+2026-06-12 22:17:20,630 [INFO] merge: concatenated 2 raw shard(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E2.jsonl (7648 lines)
+2026-06-12 22:17:20,638 [INFO] merge done: 18 cells from 2 model(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json (failed_models=[])
+2026-06-12 22:18:06,032 [INFO] E2 start smoke=False models=['llama8b']
+2026-06-12 22:18:06,146 [INFO] E2 start smoke=False models=['qwen7b']
+2026-06-12 22:18:38,483 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-12 22:18:38,564 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+2026-06-12 22:21:04,724 [INFO] E2 start smoke=False models=['llama8b']
+2026-06-12 22:21:04,837 [INFO] E2 start smoke=False models=['qwen7b']
+2026-06-12 22:21:36,821 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-12 22:21:37,130 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+2026-06-13 04:06:03,817 [INFO] [qwen7b] gap_mean=0.324 CoV=0.112 Delta-gap_surface=0.049 order_p=0.121 pos_p=nan
+2026-06-13 04:06:04,209 [INFO] [qwen7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2__qwen7b.json
+2026-06-13 04:06:04,209 [INFO] E2 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json
+2026-06-13 04:06:35,087 [INFO] E2 start smoke=False models=['llama3b']
+2026-06-13 04:07:08,350 [INFO] Loading model llama3b (meta-llama/Llama-3.2-3B-Instruct)
+2026-06-13 06:08:34,386 [INFO] [llama8b] gap_mean=0.356 CoV=0.096 Delta-gap_surface=0.004 order_p=0.705 pos_p=nan
+2026-06-13 06:08:34,796 [INFO] [llama8b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2__llama8b.json
+2026-06-13 06:08:34,796 [INFO] E2 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json
+2026-06-13 08:49:21,134 [INFO] [llama3b] gap_mean=0.356 CoV=0.050 Delta-gap_surface=0.018 order_p=0.888 pos_p=nan
+2026-06-13 08:49:21,551 [INFO] [llama3b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2__llama3b.json
+2026-06-13 08:49:21,551 [INFO] E2 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json
+2026-06-13 08:49:50,503 [INFO] E2 --merge: assembling canonical results/E2.json from shards
+2026-06-13 08:49:50,504 [INFO] merge: 3 shard(s): ['E2__llama3b.json', 'E2__llama8b.json', 'E2__qwen7b.json']
+2026-06-13 08:49:50,504 [INFO] merge: E2__llama3b.json -> 9 cells, models=['llama3b']
+2026-06-13 08:49:50,504 [INFO] merge: E2__llama8b.json -> 9 cells, models=['llama8b']
+2026-06-13 08:49:50,504 [INFO] merge: E2__qwen7b.json -> 9 cells, models=['qwen7b']
+2026-06-13 08:49:50,881 [INFO] merge: concatenated 3 raw shard(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E2.jsonl (116976 lines)
+2026-06-13 08:49:50,914 [INFO] merge done: 27 cells from 3 model(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json (failed_models=[])

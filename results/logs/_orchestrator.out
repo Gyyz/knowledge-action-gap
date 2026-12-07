@@ -1,0 +1,16 @@
+[2026-06-12 21:01:09] orchestrator start: 7 jobs on GPUs [0, 1, 2, 3, 4, 5, 6, 7]
+[2026-06-12 21:01:09] LAUNCH E0 on 0: /home/yuze/anaconda3/bin/python3 run_experiments/E0_chance_floor.py
+[2026-06-12 21:01:09] LAUNCH E1 on 1: /home/yuze/anaconda3/bin/python3 run_experiments/E1_primary_mcnemar.py
+[2026-06-12 21:01:09] LAUNCH E2 on 2: /home/yuze/anaconda3/bin/python3 run_experiments/E2_confound_battery.py
+[2026-06-12 21:01:09] LAUNCH E3 on 3: /home/yuze/anaconda3/bin/python3 run_experiments/E3_scaling.py
+[2026-06-12 21:01:09] LAUNCH E4 on 4: /home/yuze/anaconda3/bin/python3 run_experiments/E4_horizontal_delta.py
+[2026-06-12 21:01:09] LAUNCH E5 on 5: /home/yuze/anaconda3/bin/python3 run_experiments/E5_probe.py
+[2026-06-12 21:01:09] LAUNCH E6 on 6: /home/yuze/anaconda3/bin/python3 run_experiments/E6_replication.py
+[2026-06-12 21:37:24] FAILED E2 exit=-9
+[2026-06-12 22:54:09] DONE E1 exit=0
+[2026-06-12 23:44:39] DONE E6 exit=0
+[2026-06-13 00:55:54] DONE E3 exit=0
+[2026-06-13 01:20:39] DONE E0 exit=0
+[2026-06-13 02:33:40] DONE E4 exit=0
+[2026-06-13 23:41:25] FAILED E5 exit=-9
+[2026-06-13 23:41:25] ORCHESTRATOR COMPLETE: 5 done, 2 failed/skipped

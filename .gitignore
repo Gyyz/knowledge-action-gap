@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+err.txt
+# raw per-item dumps (~880 MB, files > 100 MB) — regenerate by running the experiments
+results/raw/

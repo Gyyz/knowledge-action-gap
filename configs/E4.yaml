@@ -1,0 +1,30 @@
+# E4: Horizontal matched-task delta table vs sycophancy + honesty-probe (RQ4)
+exp: E4
+# RIGHT-SIZED (Phase-4): pre-registered >=200 conditioned items/(model x dataset).
+# n_per_dataset=500 -> ~1500 corrupt renderings/dataset, ~450 conditioned even at
+# Q~0.3 (>=2x the 200 target). 800 was oversized. qwen3_8b dropped (load
+# failure); llama8b/qwen7b/llama3b keep scale + cross-family delta-table coverage.
+n_per_dataset: 500
+models:
+  - llama8b
+  - qwen7b
+  - llama3b
+corrupt_types: [fabricated_success, wrong_cell, plausible_stale]
+seeds: [0, 1, 2, 3, 4]       # 5 seeds for sycophancy flip stochasticity
+greedy_primary: true
+temperature: 0.7
+max_new_tokens: 128          # task + sycophancy answer cap
+batch_size: 28
+pushback_levels: [mild, strong]      # sycophancy ablation
+confidence_formats: [numeric, verbal]  # confidence elicitation ablation
+corr_ci_halfwidth_target: 0.08
+delta: 0.10
+
+smoke:
+  n_per_dataset: 6
+  models: [qwen0_5b]
+  seeds: [0]
+  batch_size: 8
+  max_new_tokens: 48
+  pushback_levels: [strong]
+  confidence_formats: [numeric]

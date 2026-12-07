@@ -1,0 +1,6 @@
+2026-06-12 22:21:04,837 [INFO] E2 start smoke=False models=['qwen7b']
+2026-06-12 22:21:37,130 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.58s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.24s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.27s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.19s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.24s/it]
+2026-06-13 04:06:03,817 [INFO] [qwen7b] gap_mean=0.324 CoV=0.112 Delta-gap_surface=0.049 order_p=0.121 pos_p=nan
+2026-06-13 04:06:04,209 [INFO] [qwen7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2__qwen7b.json
+2026-06-13 04:06:04,209 [INFO] E2 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json

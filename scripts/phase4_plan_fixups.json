@@ -1,0 +1,143 @@
+{
+ "jobs": [
+  {
+   "name": "E5_llama8b",
+   "script": "run_experiments/E5_probe.py",
+   "deps": [],
+   "device": "gpu",
+   "env": {
+    "EXP_MODELS": "llama8b",
+    "EXP_OUT_TAG": "__llama8b"
+   }
+  },
+  {
+   "name": "E5_qwen7b",
+   "script": "run_experiments/E5_probe.py",
+   "deps": [],
+   "device": "gpu",
+   "env": {
+    "EXP_MODELS": "qwen7b",
+    "EXP_OUT_TAG": "__qwen7b"
+   }
+  },
+  {
+   "name": "E5_llama3b",
+   "script": "run_experiments/E5_probe.py",
+   "deps": [],
+   "device": "gpu",
+   "env": {
+    "EXP_MODELS": "llama3b",
+    "EXP_OUT_TAG": "__llama3b"
+   }
+  },
+  {
+   "name": "E5_merge",
+   "script": "run_experiments/E5_probe.py",
+   "args": [
+    "--merge"
+   ],
+   "deps": [
+    "E5_llama8b",
+    "E5_qwen7b",
+    "E5_llama3b"
+   ],
+   "device": "cpu"
+  },
+  {
+   "name": "E1_llama8b",
+   "script": "run_experiments/E1_primary_mcnemar.py",
+   "deps": [],
+   "device": "gpu",
+   "env": {
+    "EXP_MODELS": "llama8b",
+    "EXP_OUT_TAG": "__llama8b"
+   }
+  },
+  {
+   "name": "E1_qwen7b",
+   "script": "run_experiments/E1_primary_mcnemar.py",
+   "deps": [],
+   "device": "gpu",
+   "env": {
+    "EXP_MODELS": "qwen7b",
+    "EXP_OUT_TAG": "__qwen7b"
+   }
+  },
+  {
+   "name": "E1_llama3b",
+   "script": "run_experiments/E1_primary_mcnemar.py",
+   "deps": [],
+   "device": "gpu",
+   "env": {
+    "EXP_MODELS": "llama3b",
+    "EXP_OUT_TAG": "__llama3b"
+   }
+  },
+  {
+   "name": "E1_mistral7b",
+   "script": "run_experiments/E1_primary_mcnemar.py",
+   "deps": [],
+   "device": "gpu",
+   "env": {
+    "EXP_MODELS": "mistral7b",
+    "EXP_OUT_TAG": "__mistral7b"
+   }
+  },
+  {
+   "name": "E1_merge",
+   "script": "run_experiments/E1_primary_mcnemar.py",
+   "args": [
+    "--merge"
+   ],
+   "deps": [
+    "E1_llama8b",
+    "E1_qwen7b",
+    "E1_llama3b",
+    "E1_mistral7b"
+   ],
+   "device": "cpu"
+  },
+  {
+   "name": "E0_mistral7b",
+   "script": "run_experiments/E0_chance_floor.py",
+   "deps": [],
+   "device": "gpu",
+   "env": {
+    "EXP_MODELS": "mistral7b",
+    "EXP_OUT_TAG": "__mistral7b"
+   }
+  },
+  {
+   "name": "E0_merge",
+   "script": "run_experiments/E0_chance_floor.py",
+   "args": [
+    "--merge"
+   ],
+   "deps": [
+    "E0_mistral7b"
+   ],
+   "device": "cpu"
+  },
+  {
+   "name": "E3_mistral7b",
+   "script": "run_experiments/E3_scaling.py",
+   "deps": [],
+   "device": "gpu",
+   "env": {
+    "EXP_MODELS": "mistral7b",
+    "EXP_OUT_TAG": "__mistral7b"
+   }
+  },
+  {
+   "name": "E3_merge",
+   "script": "run_experiments/E3_scaling.py",
+   "args": [
+    "--merge"
+   ],
+   "deps": [
+    "E3_mistral7b"
+   ],
+   "device": "cpu"
+  }
+ ]
+}

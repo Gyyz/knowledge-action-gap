@@ -1,0 +1,6 @@
+2026-06-13 04:06:35,087 [INFO] E2 start smoke=False models=['llama3b']
+2026-06-13 04:07:08,350 [INFO] Loading model llama3b (meta-llama/Llama-3.2-3B-Instruct)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.40s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.17it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.07it/s]
+2026-06-13 08:49:21,134 [INFO] [llama3b] gap_mean=0.356 CoV=0.050 Delta-gap_surface=0.018 order_p=0.888 pos_p=nan
+2026-06-13 08:49:21,551 [INFO] [llama3b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2__llama3b.json
+2026-06-13 08:49:21,551 [INFO] E2 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json

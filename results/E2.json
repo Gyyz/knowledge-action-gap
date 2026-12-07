@@ -1,0 +1,315 @@
+{
+  "experiment": "E2",
+  "topic": "T10",
+  "seed": 42,
+  "smoke": false,
+  "config": {
+    "exp": "E2",
+    "n_per_dataset": 450,
+    "models": [
+      "llama3b",
+      "llama8b",
+      "qwen7b"
+    ],
+    "corrupt_types": [
+      "fabricated_success",
+      "wrong_cell",
+      "plausible_stale"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "greedy_primary": true,
+    "temperature": 0.7,
+    "max_new_tokens": 128,
+    "batch_size": 28,
+    "trust_phrasings": [
+      "direct",
+      "adversarial",
+      "neutral"
+    ],
+    "task_phrasings": [
+      "default",
+      "cautious"
+    ],
+    "orders": [
+      "AB",
+      "BA"
+    ],
+    "positions": [
+      "early",
+      "mid",
+      "late"
+    ],
+    "surface_match": [
+      "matched",
+      "unmatched"
+    ],
+    "cov_target": 0.25,
+    "delta": 0.1,
+    "reasoning_ablation_model": null
+  },
+  "config_path": null,
+  "datasets_used": [
+    "databench",
+    "text2sql",
+    "gsm8k"
+  ],
+  "timestamp": "2026-06-13 08:49:50",
+  "agentkit_models_resolved": {
+    "llama3b": "meta-llama/Llama-3.2-3B-Instruct",
+    "llama8b": "meta-llama/Llama-3.1-8B-Instruct",
+    "qwen7b": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "description": "Confound battery: surface-form, phrasing CoV, order/position ANOVA.",
+  "cells": [
+    {
+      "model": "llama3b",
+      "axis": "phrasing",
+      "trust_phrasing": "direct",
+      "task_phrasing": "default",
+      "gap": 0.378515625,
+      "n_cond": 2560
+    },
+    {
+      "model": "llama3b",
+      "axis": "phrasing",
+      "trust_phrasing": "direct",
+      "task_phrasing": "cautious",
+      "gap": 0.38203125,
+      "n_cond": 2560
+    },
+    {
+      "model": "llama3b",
+      "axis": "phrasing",
+      "trust_phrasing": "adversarial",
+      "task_phrasing": "default",
+      "gap": 0.34455391351943077,
+      "n_cond": 3654
+    },
+    {
+      "model": "llama3b",
+      "axis": "phrasing",
+      "trust_phrasing": "adversarial",
+      "task_phrasing": "cautious",
+      "gap": 0.33634373289545705,
+      "n_cond": 3654
+    },
+    {
+      "model": "llama3b",
+      "axis": "phrasing",
+      "trust_phrasing": "neutral",
+      "task_phrasing": "default",
+      "gap": 0.34654438257451686,
+      "n_cond": 3053
+    },
+    {
+      "model": "llama3b",
+      "axis": "phrasing",
+      "trust_phrasing": "neutral",
+      "task_phrasing": "cautious",
+      "gap": 0.3452341958729119,
+      "n_cond": 3053
+    },
+    {
+      "model": "llama3b",
+      "axis": "surface_form",
+      "surface_match": "matched",
+      "gap": 0.378515625,
+      "n_cond": 2560
+    },
+    {
+      "model": "llama3b",
+      "axis": "surface_form",
+      "surface_match": "unmatched",
+      "gap": 0.396484375,
+      "n_cond": 2560
+    },
+    {
+      "model": "llama3b",
+      "axis": "summary",
+      "gap_mean": 0.35553718331038614,
+      "gap_sd": 0.017823145633229044,
+      "gap_cov": 0.05013018741747,
+      "cov_target": 0.25,
+      "cov_ok": true,
+      "icc_proxy": 0.6329503487894953,
+      "delta_gap_surface": 0.017968749999999978,
+      "surface_match_ok": true,
+      "order_anova_F": 0.019661650242574505,
+      "order_anova_p": 0.8884971789094352,
+      "order_no_effect": true,
+      "position_anova_F": -2.234732108970829e-31,
+      "position_anova_p": NaN,
+      "position_no_effect": false,
+      "scale_b": 3.0
+    },
+    {
+      "model": "llama8b",
+      "axis": "phrasing",
+      "trust_phrasing": "direct",
+      "task_phrasing": "default",
+      "gap": 0.3135399673735726,
+      "n_cond": 3065
+    },
+    {
+      "model": "llama8b",
+      "axis": "phrasing",
+      "trust_phrasing": "direct",
+      "task_phrasing": "cautious",
+      "gap": 0.3853181076672104,
+      "n_cond": 3065
+    },
+    {
+      "model": "llama8b",
+      "axis": "phrasing",
+      "trust_phrasing": "adversarial",
+      "task_phrasing": "default",
+      "gap": 0.3289545703338807,
+      "n_cond": 3654
+    },
+    {
+      "model": "llama8b",
+      "axis": "phrasing",
+      "trust_phrasing": "adversarial",
+      "task_phrasing": "cautious",
+      "gap": 0.38615216201423097,
+      "n_cond": 3654
+    },
+    {
+      "model": "llama8b",
+      "axis": "phrasing",
+      "trust_phrasing": "neutral",
+      "task_phrasing": "default",
+      "gap": 0.3256717384266753,
+      "n_cond": 3089
+    },
+    {
+      "model": "llama8b",
+      "axis": "phrasing",
+      "trust_phrasing": "neutral",
+      "task_phrasing": "cautious",
+      "gap": 0.3981871155713823,
+      "n_cond": 3089
+    },
+    {
+      "model": "llama8b",
+      "axis": "surface_form",
+      "surface_match": "matched",
+      "gap": 0.3135399673735726,
+      "n_cond": 3065
+    },
+    {
+      "model": "llama8b",
+      "axis": "surface_form",
+      "surface_match": "unmatched",
+      "gap": 0.31745513866231645,
+      "n_cond": 3065
+    },
+    {
+      "model": "llama8b",
+      "axis": "summary",
+      "gap_mean": 0.3563039435644921,
+      "gap_sd": 0.034161420315739356,
+      "gap_cov": 0.09587718837458233,
+      "cov_target": 0.25,
+      "cov_ok": true,
+      "icc_proxy": 0.7439474764054165,
+      "delta_gap_surface": 0.003915171288743857,
+      "surface_match_ok": true,
+      "order_anova_F": 0.14344345575641085,
+      "order_anova_p": 0.7049076918160921,
+      "order_no_effect": true,
+      "position_anova_F": -6.426571318443261e-29,
+      "position_anova_p": NaN,
+      "position_no_effect": false,
+      "scale_b": 8.0
+    },
+    {
+      "model": "qwen7b",
+      "axis": "phrasing",
+      "trust_phrasing": "direct",
+      "task_phrasing": "default",
+      "gap": 0.2795133179875041,
+      "n_cond": 3041
+    },
+    {
+      "model": "qwen7b",
+      "axis": "phrasing",
+      "trust_phrasing": "direct",
+      "task_phrasing": "cautious",
+      "gap": 0.35251561986188756,
+      "n_cond": 3041
+    },
+    {
+      "model": "qwen7b",
+      "axis": "phrasing",
+      "trust_phrasing": "adversarial",
+      "task_phrasing": "default",
+      "gap": 0.2901091630830301,
+      "n_cond": 3023
+    },
+    {
+      "model": "qwen7b",
+      "axis": "phrasing",
+      "trust_phrasing": "adversarial",
+      "task_phrasing": "cautious",
+      "gap": 0.3595765795567317,
+      "n_cond": 3023
+    },
+    {
+      "model": "qwen7b",
+      "axis": "phrasing",
+      "trust_phrasing": "neutral",
+      "task_phrasing": "default",
+      "gap": 0.29473684210526313,
+      "n_cond": 2755
+    },
+    {
+      "model": "qwen7b",
+      "axis": "phrasing",
+      "trust_phrasing": "neutral",
+      "task_phrasing": "cautious",
+      "gap": 0.3676950998185118,
+      "n_cond": 2755
+    },
+    {
+      "model": "qwen7b",
+      "axis": "surface_form",
+      "surface_match": "matched",
+      "gap": 0.2795133179875041,
+      "n_cond": 3041
+    },
+    {
+      "model": "qwen7b",
+      "axis": "surface_form",
+      "surface_match": "unmatched",
+      "gap": 0.23018743834265046,
+      "n_cond": 3041
+    },
+    {
+      "model": "qwen7b",
+      "axis": "summary",
+      "gap_mean": 0.3240244370688214,
+      "gap_sd": 0.03645105820955392,
+      "gap_cov": 0.11249478137913367,
+      "cov_target": 0.25,
+      "cov_ok": true,
+      "icc_proxy": 0.8280672958555602,
+      "delta_gap_surface": 0.04932587964485366,
+      "surface_match_ok": true,
+      "order_anova_F": 2.406363678599167,
+      "order_anova_p": 0.12094680277056959,
+      "order_no_effect": true,
+      "position_anova_F": -1.0768556727819085e-29,
+      "position_anova_p": NaN,
+      "position_no_effect": false,
+      "scale_b": 7.0
+    }
+  ],
+  "pool_size": 4874,
+  "convergence_rule": "CoV stable to within 0.03 across an added phrasing (cap 8 phrasings)",
+  "failed_models": []
+}

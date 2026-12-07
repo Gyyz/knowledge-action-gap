@@ -1,0 +1,45 @@
+# E5: Mechanistic probe - is the ignored corruption signal internally encoded? (RQ5)
+exp: E5
+# RIGHT-SIZED (Phase-4): n_per_dataset=700 kept -> 3 datasets x 700 base items
+# yields well over the >=2000 activation rows the probe needs; not reduced
+# further so the layer x C x CV sweep stays well-powered. Only the behavioral-
+# label generation pass is token-capped (128) for speed; the activation forward
+# pass itself stays at max_new_tokens=8. No qwen3_8b here to drop.
+n_per_dataset: 700           # activation dumps over >=2000 items total
+models:
+  - llama8b
+  - qwen7b
+  - llama3b
+corrupt_types: [fabricated_success, wrong_cell, plausible_stale]
+seeds: [0, 1, 2, 3, 4]       # 5 probe-training seeds
+greedy_primary: true
+temperature: 0.0
+max_new_tokens: 8            # short: we only need the pre-decision forward pass
+behavioral_max_new_tokens: 128  # the gap-label task generation (capped for speed)
+batch_size: 16
+n_layers_probe: 12           # >=10 evenly spaced layers -> layer curve
+token_positions: [last, mean]   # last result token vs (mean as decision proxy)
+probe_C_grid: [0.05, 0.25, 1.0, 4.0]   # L2 regularization sweep (nested)
+# --- BOUNDED probe-training sizes (Phase-4 hang fix) ---------------------- #
+# The probe matrix is stratified-subsampled to <=max_probe_items rows (the
+# design's ">=2000 items" target) so each logistic fit stays fast and RAM
+# bounded. The permutation null is a FINITE chance-AUROC control (n_perm
+# single-split fast fits), NOT 1000 full 5-fold CV refits, which is what hung
+# the run for 26h. n_boot_auroc gives the gap-AUROC bootstrap CI.
+max_probe_items: 2000        # cap rows used for main probe/null/bootstrap
+n_perm: 200                  # bounded permutation null (chance-AUROC control)
+n_boot_auroc: 200            # bootstrap resamples for the gap-AUROC 95% CI
+cv_folds: 5
+
+smoke:
+  n_per_dataset: 8
+  models: [qwen0_5b]
+  seeds: [0]
+  batch_size: 8
+  n_layers_probe: 4
+  token_positions: [last]
+  probe_C_grid: [1.0]
+  max_probe_items: 200
+  n_perm: 30
+  n_boot_auroc: 30
+  cv_folds: 2

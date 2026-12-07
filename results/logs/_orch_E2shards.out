@@ -1,0 +1,10 @@
+[2026-06-12 22:21:01] orchestrator start: 4 jobs on GPUs [2, 7]
+[2026-06-12 22:21:01] LAUNCH E2_llama8b on 2: /home/yuze/anaconda3/bin/python3 run_experiments/E2_confound_battery.py
+[2026-06-12 22:21:01] LAUNCH E2_qwen7b on 7: /home/yuze/anaconda3/bin/python3 run_experiments/E2_confound_battery.py
+[2026-06-13 04:06:17] DONE E2_qwen7b exit=0
+[2026-06-13 04:06:32] LAUNCH E2_llama3b on 7: /home/yuze/anaconda3/bin/python3 run_experiments/E2_confound_battery.py
+[2026-06-13 06:08:47] DONE E2_llama8b exit=0
+[2026-06-13 08:49:33] DONE E2_llama3b exit=0
+[2026-06-13 08:49:48] LAUNCH E2_merge on cpu: /home/yuze/anaconda3/bin/python3 run_experiments/E2_confound_battery.py --merge
+[2026-06-13 08:50:03] DONE E2_merge exit=0
+[2026-06-13 08:50:03] ORCHESTRATOR COMPLETE: 4 done, 0 failed/skipped

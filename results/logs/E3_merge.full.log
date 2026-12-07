@@ -1,0 +1,7 @@
+2026-06-14 01:29:31,081 [INFO] E3 --merge: assembling canonical results/E3.json from shards
+2026-06-14 01:29:31,082 [INFO] merge: 2 shard(s): ['E3__existing.json', 'E3__mistral7b.json']
+2026-06-14 01:29:31,082 [INFO] merge: E3__existing.json -> +21 cells (of 21), models=['deepseek7b', 'llama1b', 'llama3b', 'llama8b', 'qwen0_5b', 'qwen1_5b', 'qwen7b']
+2026-06-14 01:29:31,085 [INFO] merge: E3__mistral7b.json -> +4 cells (of 4), models=['mistral7b']
+2026-06-14 01:29:47,070 [INFO] merge: preserved existing canonical raw -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E3__existing.jsonl
+2026-06-14 01:29:47,413 [INFO] merge: concatenated 2 raw shard(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E3.jsonl (97168 lines)
+2026-06-14 01:29:47,502 [INFO] merge done: 25 cells from 8 model(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json (failed_models=[])

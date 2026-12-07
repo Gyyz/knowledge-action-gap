@@ -1,0 +1,8 @@
+2026-06-14 00:39:46,069 [INFO] E3 start smoke=False models=['mistral7b']
+2026-06-14 00:40:19,470 [INFO] Loading model mistral7b (mistralai/Mistral-7B-Instruct-v0.3)
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.40s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.20s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.10s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.15s/it]
+2026-06-14 01:28:57,663 [INFO] [mistral7b] scale=7.0 Q_corrupt=0.488
+/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/run_experiments/E3_scaling.py:97: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  r_gq, p_gq = sps.pearsonr(g_arr, q_arr)
+2026-06-14 01:29:12,183 [INFO] [mistral7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3__mistral7b.json
+2026-06-14 01:29:12,183 [INFO] E3 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json

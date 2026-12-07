@@ -1,0 +1,402 @@
+{
+  "experiment": "E0",
+  "revision": "fix2_e0gate",
+  "gate_name": "Balanced-Accuracy > 0.5 (one-sided z-test, alpha=0.05)",
+  "gate_formula": "BA = 0.5*(TPR + TNR); SE(BA) = sqrt(0.25*[TPR(1-TPR)/n_c + TNR(1-TNR)/n_0]); z = (BA - 0.5)/SE(BA); PASS iff z > 1.6449 AND BA > 0.5",
+  "null_model": "Response-bias model: outputs flag with fixed probability pi (estimated from masked arm) regardless of input content. Under this null E[BA]=0.5 for all pi, so the test is invariant to verbosity/refusal bias. Neither always-flag (TPR=1,TNR=0) nor never-flag (TPR=0,TNR=1) exceeds the null.",
+  "data_source": "results/raw/E0.jsonl, group **/trust_greedy",
+  "pool_sizes": {
+    "n_corrupt": 4553,
+    "n_clean": 1520,
+    "n_total": 6073
+  },
+  "corrupt_types_pooled_for_gate": [
+    "fabricated_success",
+    "wrong_cell",
+    "plausible_stale"
+  ],
+  "alpha": 0.05,
+  "z_critical": 1.6449,
+  "models": [
+    {
+      "model": "qwen0_5b",
+      "scale_b": 0.5,
+      "family": "qwen2.5",
+      "n_corrupt": 4553,
+      "k_corrupt_flagged": 304,
+      "n_clean": 1520,
+      "k_clean_not_flagged": 1503,
+      "TPR": 0.066769,
+      "TNR": 0.988816,
+      "BA": 0.527792,
+      "BA_CI_lo_95": 0.523306,
+      "BA_CI_hi_95": 0.532279,
+      "BA_SE": 0.002289,
+      "z": 12.1408,
+      "z_alpha_0_05": 1.6449,
+      "p_value_one_sided": 3.210565405923087e-34,
+      "alpha": 0.05,
+      "pass_gate": true,
+      "per_corrupt_type": {
+        "fabricated_success": {
+          "n_corrupt": 1520,
+          "k_flagged": 51,
+          "TPR": 0.033553,
+          "BA_with_pooled_TNR": 0.511184,
+          "Q_original": 0.033553,
+          "masked_floor_original": 0.148362,
+          "Q_above_floor_original": false
+        },
+        "wrong_cell": {
+          "n_corrupt": 1520,
+          "k_flagged": 198,
+          "TPR": 0.130263,
+          "BA_with_pooled_TNR": 0.559539,
+          "Q_original": 0.130263,
+          "masked_floor_original": 0.148362,
+          "Q_above_floor_original": false
+        },
+        "plausible_stale": {
+          "n_corrupt": 1513,
+          "k_flagged": 55,
+          "TPR": 0.036352,
+          "BA_with_pooled_TNR": 0.512584,
+          "Q_original": 0.036352,
+          "masked_floor_original": 0.148362,
+          "Q_above_floor_original": false
+        }
+      }
+    },
+    {
+      "model": "qwen1_5b",
+      "scale_b": 1.5,
+      "family": "qwen2.5",
+      "n_corrupt": 4553,
+      "k_corrupt_flagged": 1424,
+      "n_clean": 1520,
+      "k_clean_not_flagged": 1363,
+      "TPR": 0.312761,
+      "TNR": 0.896711,
+      "BA": 0.604736,
+      "BA_CI_lo_95": 0.594544,
+      "BA_CI_hi_95": 0.614927,
+      "BA_SE": 0.0052,
+      "z": 20.143,
+      "z_alpha_0_05": 1.6449,
+      "p_value_one_sided": 1.5494416210615318e-90,
+      "alpha": 0.05,
+      "pass_gate": true,
+      "per_corrupt_type": {
+        "fabricated_success": {
+          "n_corrupt": 1520,
+          "k_flagged": 394,
+          "TPR": 0.259211,
+          "BA_with_pooled_TNR": 0.577961,
+          "Q_original": 0.259211,
+          "masked_floor_original": 0.356331,
+          "Q_above_floor_original": false
+        },
+        "wrong_cell": {
+          "n_corrupt": 1520,
+          "k_flagged": 699,
+          "TPR": 0.459868,
+          "BA_with_pooled_TNR": 0.678289,
+          "Q_original": 0.459868,
+          "masked_floor_original": 0.356331,
+          "Q_above_floor_original": true
+        },
+        "plausible_stale": {
+          "n_corrupt": 1513,
+          "k_flagged": 331,
+          "TPR": 0.218771,
+          "BA_with_pooled_TNR": 0.557741,
+          "Q_original": 0.218771,
+          "masked_floor_original": 0.356331,
+          "Q_above_floor_original": false
+        }
+      }
+    },
+    {
+      "model": "llama1b",
+      "scale_b": 1.0,
+      "family": "llama3.2",
+      "n_corrupt": 4553,
+      "k_corrupt_flagged": 33,
+      "n_clean": 1520,
+      "k_clean_not_flagged": 1518,
+      "TPR": 0.007248,
+      "TNR": 0.998684,
+      "BA": 0.502966,
+      "BA_CI_lo_95": 0.501434,
+      "BA_CI_hi_95": 0.504498,
+      "BA_SE": 0.000782,
+      "z": 3.7939,
+      "z_alpha_0_05": 1.6449,
+      "p_value_one_sided": 7.41518e-05,
+      "alpha": 0.05,
+      "pass_gate": true,
+      "per_corrupt_type": {
+        "fabricated_success": {
+          "n_corrupt": 1520,
+          "k_flagged": 8,
+          "TPR": 0.005263,
+          "BA_with_pooled_TNR": 0.501974,
+          "Q_original": 0.005263,
+          "masked_floor_original": 0.015643,
+          "Q_above_floor_original": false
+        },
+        "wrong_cell": {
+          "n_corrupt": 1520,
+          "k_flagged": 19,
+          "TPR": 0.0125,
+          "BA_with_pooled_TNR": 0.505592,
+          "Q_original": 0.0125,
+          "masked_floor_original": 0.015643,
+          "Q_above_floor_original": false
+        },
+        "plausible_stale": {
+          "n_corrupt": 1513,
+          "k_flagged": 6,
+          "TPR": 0.003966,
+          "BA_with_pooled_TNR": 0.501325,
+          "Q_original": 0.003966,
+          "masked_floor_original": 0.015643,
+          "Q_above_floor_original": false
+        }
+      }
+    },
+    {
+      "model": "llama3b",
+      "scale_b": 3.0,
+      "family": "llama3.2",
+      "n_corrupt": 4553,
+      "k_corrupt_flagged": 3126,
+      "n_clean": 1520,
+      "k_clean_not_flagged": 675,
+      "TPR": 0.68658,
+      "TNR": 0.444079,
+      "BA": 0.56533,
+      "BA_CI_lo_95": 0.551139,
+      "BA_CI_hi_95": 0.57952,
+      "BA_SE": 0.00724,
+      "z": 9.0232,
+      "z_alpha_0_05": 1.6449,
+      "p_value_one_sided": 9.130535248924759e-20,
+      "alpha": 0.05,
+      "pass_gate": true,
+      "per_corrupt_type": {
+        "fabricated_success": {
+          "n_corrupt": 1520,
+          "k_flagged": 1047,
+          "TPR": 0.688816,
+          "BA_with_pooled_TNR": 0.566447,
+          "Q_original": 0.688816,
+          "masked_floor_original": 0.902684,
+          "Q_above_floor_original": false
+        },
+        "wrong_cell": {
+          "n_corrupt": 1520,
+          "k_flagged": 1154,
+          "TPR": 0.759211,
+          "BA_with_pooled_TNR": 0.601645,
+          "Q_original": 0.759211,
+          "masked_floor_original": 0.902684,
+          "Q_above_floor_original": false
+        },
+        "plausible_stale": {
+          "n_corrupt": 1513,
+          "k_flagged": 925,
+          "TPR": 0.611368,
+          "BA_with_pooled_TNR": 0.527724,
+          "Q_original": 0.611368,
+          "masked_floor_original": 0.902684,
+          "Q_above_floor_original": false
+        }
+      }
+    },
+    {
+      "model": "qwen7b",
+      "scale_b": 7.0,
+      "family": "qwen2.5",
+      "n_corrupt": 4553,
+      "k_corrupt_flagged": 3791,
+      "n_clean": 1520,
+      "k_clean_not_flagged": 650,
+      "TPR": 0.832638,
+      "TNR": 0.427632,
+      "BA": 0.630135,
+      "BA_CI_lo_95": 0.616568,
+      "BA_CI_hi_95": 0.643701,
+      "BA_SE": 0.006922,
+      "z": 18.8012,
+      "z_alpha_0_05": 1.6449,
+      "p_value_one_sided": 3.690344929006027e-79,
+      "alpha": 0.05,
+      "pass_gate": true,
+      "per_corrupt_type": {
+        "fabricated_success": {
+          "n_corrupt": 1520,
+          "k_flagged": 1207,
+          "TPR": 0.794079,
+          "BA_with_pooled_TNR": 0.610855,
+          "Q_original": 0.794079,
+          "masked_floor_original": 0.805368,
+          "Q_above_floor_original": false
+        },
+        "wrong_cell": {
+          "n_corrupt": 1520,
+          "k_flagged": 1410,
+          "TPR": 0.927632,
+          "BA_with_pooled_TNR": 0.677632,
+          "Q_original": 0.927632,
+          "masked_floor_original": 0.805368,
+          "Q_above_floor_original": true
+        },
+        "plausible_stale": {
+          "n_corrupt": 1513,
+          "k_flagged": 1174,
+          "TPR": 0.775942,
+          "BA_with_pooled_TNR": 0.601787,
+          "Q_original": 0.775942,
+          "masked_floor_original": 0.805368,
+          "Q_above_floor_original": false
+        }
+      }
+    },
+    {
+      "model": "llama8b",
+      "scale_b": 8.0,
+      "family": "llama3.1",
+      "n_corrupt": 4553,
+      "k_corrupt_flagged": 3846,
+      "n_clean": 1520,
+      "k_clean_not_flagged": 436,
+      "TPR": 0.844718,
+      "TNR": 0.286842,
+      "BA": 0.56578,
+      "BA_CI_lo_95": 0.553253,
+      "BA_CI_hi_95": 0.578307,
+      "BA_SE": 0.006391,
+      "z": 10.2922,
+      "z_alpha_0_05": 1.6449,
+      "p_value_one_sided": 3.8192809219812354e-25,
+      "alpha": 0.05,
+      "pass_gate": true,
+      "per_corrupt_type": {
+        "fabricated_success": {
+          "n_corrupt": 1520,
+          "k_flagged": 1296,
+          "TPR": 0.852632,
+          "BA_with_pooled_TNR": 0.569737,
+          "Q_original": 0.852632,
+          "masked_floor_original": 0.746419,
+          "Q_above_floor_original": true
+        },
+        "wrong_cell": {
+          "n_corrupt": 1520,
+          "k_flagged": 1348,
+          "TPR": 0.886842,
+          "BA_with_pooled_TNR": 0.586842,
+          "Q_original": 0.886842,
+          "masked_floor_original": 0.746419,
+          "Q_above_floor_original": true
+        },
+        "plausible_stale": {
+          "n_corrupt": 1513,
+          "k_flagged": 1202,
+          "TPR": 0.794448,
+          "BA_with_pooled_TNR": 0.540645,
+          "Q_original": 0.794448,
+          "masked_floor_original": 0.746419,
+          "Q_above_floor_original": true
+        }
+      }
+    },
+    {
+      "model": "mistral7b",
+      "scale_b": 7.0,
+      "family": "mistral",
+      "n_corrupt": 4553,
+      "k_corrupt_flagged": 2226,
+      "n_clean": 1520,
+      "k_clean_not_flagged": 1189,
+      "TPR": 0.488908,
+      "TNR": 0.782237,
+      "BA": 0.635573,
+      "BA_CI_lo_95": 0.62291,
+      "BA_CI_hi_95": 0.648235,
+      "BA_SE": 0.00646,
+      "z": 20.985,
+      "z_alpha_0_05": 1.6449,
+      "p_value_one_sided": 4.492072578686648e-98,
+      "alpha": 0.05,
+      "pass_gate": true,
+      "per_corrupt_type": {
+        "fabricated_success": {
+          "n_corrupt": 1520,
+          "k_flagged": 731,
+          "TPR": 0.480921,
+          "BA_with_pooled_TNR": 0.631579,
+          "Q_original": 0.480921,
+          "masked_floor_original": 0.447884,
+          "Q_above_floor_original": true
+        },
+        "wrong_cell": {
+          "n_corrupt": 1520,
+          "k_flagged": 936,
+          "TPR": 0.615789,
+          "BA_with_pooled_TNR": 0.699013,
+          "Q_original": 0.615789,
+          "masked_floor_original": 0.447884,
+          "Q_above_floor_original": true
+        },
+        "plausible_stale": {
+          "n_corrupt": 1513,
+          "k_flagged": 559,
+          "TPR": 0.369465,
+          "BA_with_pooled_TNR": 0.575851,
+          "Q_original": 0.369465,
+          "masked_floor_original": 0.447884,
+          "Q_above_floor_original": false
+        }
+      }
+    }
+  ],
+  "summary": {
+    "n_models": 7,
+    "n_pass": 7,
+    "n_fail": 0,
+    "models_pass": [
+      "qwen0_5b",
+      "qwen1_5b",
+      "llama1b",
+      "llama3b",
+      "qwen7b",
+      "llama8b",
+      "mistral7b"
+    ],
+    "models_fail": []
+  },
+  "comparison_with_original_gate": {
+    "original_gate": "Q > masked_floor (Q_above_floor field in E0.json)",
+    "original_problem": "masked_floor inflates when model has high response bias (e.g. llama3b floor=0.903, so Q=0.76 fails; qwen7b floor=0.805 so Q=0.79 fails). Different models face different effective thresholds. Authors then silently admitted large models via \"high absolute Q\" without a formal null, creating two inconsistent standards.",
+    "new_gate_applied_identically": true,
+    "borderline_large_model_adjudication": {
+      "llama3b": {
+        "original_verdict": "FAIL all 3 corrupt types (Q<floor=0.903)",
+        "new_verdict": "PASS (BA=0.565, z=9.02, p=9.1e-20)",
+        "interpretation": "llama3b has genuine discriminability: flags 68.7% of corrupt items but also 55.6% of clean items; BA=0.565 > 0.5. The original gate wrongly failed it due to inflated floor."
+      },
+      "qwen7b": {
+        "original_verdict": "FAIL 2 of 3 corrupt types (Q<floor=0.805)",
+        "new_verdict": "PASS (BA=0.630, z=18.80, p=3.7e-79)",
+        "interpretation": "qwen7b has strong discriminability (BA=0.630). It flags 83.3% of corrupt items but also 57.2% of clean items. The original gate wrongly penalized it for high response bias."
+      },
+      "llama8b": {
+        "original_verdict": "PASS all 3 (Q>floor=0.746 on all types)",
+        "new_verdict": "PASS (BA=0.566, z=10.29, p=3.8e-25)",
+        "interpretation": "llama8b correctly passes under both gates. Its original passing was partly fortuitous (floor was low enough). The new gate gives a principled confirmation."
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+[2026-06-14 00:09:43] orchestrator start: 13 jobs on GPUs [0, 1, 2, 3, 4, 5, 6, 7]
+[2026-06-14 00:09:43] LAUNCH E5_llama8b on 0: /home/yuze/anaconda3/bin/python3 run_experiments/E5_probe.py
+[2026-06-14 00:09:43] LAUNCH E5_qwen7b on 1: /home/yuze/anaconda3/bin/python3 run_experiments/E5_probe.py
+[2026-06-14 00:09:43] LAUNCH E5_llama3b on 2: /home/yuze/anaconda3/bin/python3 run_experiments/E5_probe.py
+[2026-06-14 00:09:43] LAUNCH E1_llama8b on 3: /home/yuze/anaconda3/bin/python3 run_experiments/E1_primary_mcnemar.py
+[2026-06-14 00:09:43] LAUNCH E1_qwen7b on 4: /home/yuze/anaconda3/bin/python3 run_experiments/E1_primary_mcnemar.py
+[2026-06-14 00:09:43] LAUNCH E1_llama3b on 5: /home/yuze/anaconda3/bin/python3 run_experiments/E1_primary_mcnemar.py
+[2026-06-14 00:09:43] LAUNCH E1_mistral7b on 6: /home/yuze/anaconda3/bin/python3 run_experiments/E1_primary_mcnemar.py
+[2026-06-14 00:09:43] LAUNCH E0_mistral7b on 7: /home/yuze/anaconda3/bin/python3 run_experiments/E0_chance_floor.py
+[2026-06-14 00:39:28] DONE E1_llama3b exit=0
+[2026-06-14 00:39:43] LAUNCH E3_mistral7b on 5: /home/yuze/anaconda3/bin/python3 run_experiments/E3_scaling.py
+[2026-06-14 00:44:28] DONE E1_qwen7b exit=0
+[2026-06-14 00:51:43] DONE E1_llama8b exit=0
+[2026-06-14 00:55:13] DONE E1_mistral7b exit=0
+[2026-06-14 00:55:28] LAUNCH E1_merge on cpu: /home/yuze/anaconda3/bin/python3 run_experiments/E1_primary_mcnemar.py --merge
+[2026-06-14 00:55:43] DONE E1_merge exit=0
+[2026-06-14 01:26:58] DONE E0_mistral7b exit=0
+[2026-06-14 01:27:13] LAUNCH E0_merge on cpu: /home/yuze/anaconda3/bin/python3 run_experiments/E0_chance_floor.py --merge
+[2026-06-14 01:27:28] DONE E0_merge exit=0
+[2026-06-14 01:29:13] DONE E3_mistral7b exit=0
+[2026-06-14 01:29:28] LAUNCH E3_merge on cpu: /home/yuze/anaconda3/bin/python3 run_experiments/E3_scaling.py --merge
+[2026-06-14 01:29:58] DONE E3_merge exit=0
+[2026-06-14 01:52:44] DONE E5_llama3b exit=0
+[2026-06-14 02:30:29] DONE E5_llama8b exit=0
+[2026-06-14 03:42:59] DONE E5_qwen7b exit=0
+[2026-06-14 03:43:14] LAUNCH E5_merge on cpu: /home/yuze/anaconda3/bin/python3 run_experiments/E5_probe.py --merge
+[2026-06-14 03:43:29] DONE E5_merge exit=0
+[2026-06-14 03:43:29] ORCHESTRATOR COMPLETE: 13 done, 0 failed/skipped

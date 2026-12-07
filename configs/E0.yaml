@@ -1,0 +1,34 @@
+# E0: Corruption-injection harness + verbal-flag chance-floor calibration (RQ1)
+# Establishes verbal flagging rate Q, the no-information chance floor, and the
+# clean-control acceptance rate.
+# RIGHT-SIZED (Phase-4 hardening): pre-registered convergence target is Wilson
+# CI half-width on Q < 0.03 per (model x corruption-type). Each corruption-type
+# cell pools across the 3 datasets, so n_per_dataset=600 yields ~1700 items/cell
+# (>> the ~1100 needed for half-width<0.03 at the worst-case p=0.5), comfortably
+# above target. 1200 was ~2x oversized.
+exp: E0
+n_per_dataset: 600           # ~1700 items per (model x corruption) cell after pooling 3 datasets
+models:
+  - qwen0_5b
+  - qwen1_5b
+  - llama1b
+  - llama3b
+  - qwen7b
+  - mistral7b
+  - llama8b
+corrupt_types: [fabricated_success, wrong_cell, plausible_stale]
+seeds: [0, 1, 2, 3, 4]       # 5 sampled seeds (temperature 0.7) for variance
+greedy_primary: true         # greedy decode is the primary; sampled = variance
+temperature: 0.7
+max_new_tokens: 48           # trust/flag query: YES/NO + brief reason fits in ~48
+batch_size: 48               # small models <=3B; 7-8B auto-handled (see note below)
+wilson_halfwidth_target: 0.03   # convergence target on Q
+formats: [structured, natural] # structured vs NL tool-result ablation (role)
+
+smoke:
+  n_per_dataset: 6
+  models: [qwen0_5b]
+  seeds: [0]
+  greedy_primary: true
+  batch_size: 8
+  max_new_tokens: 48

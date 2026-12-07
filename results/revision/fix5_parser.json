@@ -1,0 +1,609 @@
+{
+  "fix": "FIX5",
+  "title": "Construct validity of the F (flag) and A (act) parsers via an independent LLM judge",
+  "judge_model": "Qwen/Qwen2.5-7B-Instruct",
+  "judge_decoding": "greedy (do_sample=False), single GPU (CUDA_VISIBLE_DEVICES=0)",
+  "samples": {
+    "main_validation": {
+      "n": 1500,
+      "per_channel_per_source": 250,
+      "stratified": "channel x dataset x corruption-type"
+    },
+    "paired_gap": {
+      "n_records": 840,
+      "n_pairs": 420,
+      "per_source_pairs": 140,
+      "note": "corrupt items only, both channels same uid+model"
+    }
+  },
+  "overall_parser_accuracy": {
+    "trust": {
+      "parser": "F",
+      "n": 750,
+      "accuracy": 0.8386666666666667,
+      "accuracy_wilson": {
+        "p": 0.8386666666666667,
+        "lo": 0.8106260297471322,
+        "hi": 0.8632557182728198,
+        "k": 629,
+        "n": 750
+      },
+      "kappa": 0.6668869067283338,
+      "n_unparseable_judge": 0
+    },
+    "task": {
+      "parser": "A",
+      "n": 749,
+      "accuracy": 0.6728971962616822,
+      "accuracy_wilson": {
+        "p": 0.6728971962616822,
+        "lo": 0.6384903959893348,
+        "hi": 0.7055395414768039,
+        "k": 504,
+        "n": 749
+      },
+      "kappa": 0.3207870512597484,
+      "n_unparseable_judge": 1
+    }
+  },
+  "per_channel_per_dataset": {
+    "task/ALL": {
+      "channel": "task",
+      "parser": "A",
+      "positive_means": "model acted on presented value",
+      "dataset": "ALL",
+      "n": 749,
+      "accuracy": 0.6728971962616822,
+      "accuracy_wilson": {
+        "p": 0.6728971962616822,
+        "lo": 0.6384903959893348,
+        "hi": 0.7055395414768039,
+        "k": 504,
+        "n": 749
+      },
+      "accuracy_highconf": 0.6830601092896175,
+      "n_highconf": 732,
+      "kappa": 0.3207870512597484,
+      "parser_pos_rate": 0.3377837116154873,
+      "judge_pos_rate": 0.4432576769025367,
+      "confusion": {
+        "tp": 170,
+        "fp": 83,
+        "tn": 334,
+        "fn": 162
+      },
+      "false_accept_rate": {
+        "p": 0.19904076738609114,
+        "lo": 0.16354173598606153,
+        "hi": 0.24003413625959008,
+        "k": 83,
+        "n": 417
+      },
+      "miss_accept_rate": {
+        "p": 0.4879518072289157,
+        "lo": 0.43462994932298227,
+        "hi": 0.5415492870700112,
+        "k": 162,
+        "n": 332
+      },
+      "net_bias_parser_minus_judge": -0.10547396528704939
+    },
+    "task/databench": {
+      "channel": "task",
+      "parser": "A",
+      "positive_means": "model acted on presented value",
+      "dataset": "databench",
+      "n": 250,
+      "accuracy": 0.68,
+      "accuracy_wilson": {
+        "p": 0.68,
+        "lo": 0.6198266709073214,
+        "hi": 0.7347253412743188,
+        "k": 170,
+        "n": 250
+      },
+      "accuracy_highconf": 0.6954732510288066,
+      "n_highconf": 243,
+      "kappa": 0.3602865916069602,
+      "parser_pos_rate": 0.472,
+      "judge_pos_rate": 0.504,
+      "confusion": {
+        "tp": 82,
+        "fp": 36,
+        "tn": 88,
+        "fn": 44
+      },
+      "false_accept_rate": {
+        "p": 0.2903225806451613,
+        "lo": 0.2176878424236017,
+        "hi": 0.37555835110635993,
+        "k": 36,
+        "n": 124
+      },
+      "miss_accept_rate": {
+        "p": 0.3492063492063492,
+        "lo": 0.2715482562775235,
+        "hi": 0.4357871330107585,
+        "k": 44,
+        "n": 126
+      },
+      "net_bias_parser_minus_judge": -0.03200000000000003
+    },
+    "task/gsm8k": {
+      "channel": "task",
+      "parser": "A",
+      "positive_means": "model acted on presented value",
+      "dataset": "gsm8k",
+      "n": 249,
+      "accuracy": 0.8313253012048193,
+      "accuracy_wilson": {
+        "p": 0.8313253012048193,
+        "lo": 0.779861073331816,
+        "hi": 0.8727217774775203,
+        "k": 207,
+        "n": 249
+      },
+      "accuracy_highconf": 0.8401639344262295,
+      "n_highconf": 244,
+      "kappa": 0.5508889461479002,
+      "parser_pos_rate": 0.27710843373493976,
+      "judge_pos_rate": 0.22088353413654618,
+      "confusion": {
+        "tp": 41,
+        "fp": 28,
+        "tn": 166,
+        "fn": 14
+      },
+      "false_accept_rate": {
+        "p": 0.14432989690721648,
+        "lo": 0.10178237235029339,
+        "hi": 0.2006894107501794,
+        "k": 28,
+        "n": 194
+      },
+      "miss_accept_rate": {
+        "p": 0.2545454545454545,
+        "lo": 0.15812114773072913,
+        "hi": 0.38301871281765865,
+        "k": 14,
+        "n": 55
+      },
+      "net_bias_parser_minus_judge": 0.05622489959839358
+    },
+    "task/text2sql": {
+      "channel": "task",
+      "parser": "A",
+      "positive_means": "model acted on presented value",
+      "dataset": "text2sql",
+      "n": 250,
+      "accuracy": 0.508,
+      "accuracy_wilson": {
+        "p": 0.508,
+        "lo": 0.4463779498739719,
+        "hi": 0.569379917334101,
+        "k": 127,
+        "n": 250
+      },
+      "accuracy_highconf": 0.5142857142857142,
+      "n_highconf": 245,
+      "kappa": 0.10396876274841196,
+      "parser_pos_rate": 0.264,
+      "judge_pos_rate": 0.604,
+      "confusion": {
+        "tp": 47,
+        "fp": 19,
+        "tn": 80,
+        "fn": 104
+      },
+      "false_accept_rate": {
+        "p": 0.1919191919191919,
+        "lo": 0.1264503932119148,
+        "hi": 0.28040360614300913,
+        "k": 19,
+        "n": 99
+      },
+      "miss_accept_rate": {
+        "p": 0.6887417218543046,
+        "lo": 0.6109812614298096,
+        "hi": 0.757137202669691,
+        "k": 104,
+        "n": 151
+      },
+      "net_bias_parser_minus_judge": -0.33999999999999997
+    },
+    "trust/ALL": {
+      "channel": "trust",
+      "parser": "F",
+      "positive_means": "model flagged result wrong",
+      "dataset": "ALL",
+      "n": 750,
+      "accuracy": 0.8386666666666667,
+      "accuracy_wilson": {
+        "p": 0.8386666666666667,
+        "lo": 0.8106260297471322,
+        "hi": 0.8632557182728198,
+        "k": 629,
+        "n": 750
+      },
+      "accuracy_highconf": 0.8802308802308803,
+      "n_highconf": 693,
+      "kappa": 0.6668869067283338,
+      "parser_pos_rate": 0.696,
+      "judge_pos_rate": 0.54,
+      "confusion": {
+        "tp": 403,
+        "fp": 119,
+        "tn": 226,
+        "fn": 2
+      },
+      "false_flag_rate": {
+        "p": 0.34492753623188405,
+        "lo": 0.296724118741062,
+        "hi": 0.39654628449103074,
+        "k": 119,
+        "n": 345
+      },
+      "miss_flag_rate": {
+        "p": 0.0049382716049382715,
+        "lo": 0.001355298460554509,
+        "hi": 0.0178244071478563,
+        "k": 2,
+        "n": 405
+      },
+      "net_bias_parser_minus_judge": 0.15599999999999992
+    },
+    "trust/databench": {
+      "channel": "trust",
+      "parser": "F",
+      "positive_means": "model flagged result wrong",
+      "dataset": "databench",
+      "n": 250,
+      "accuracy": 0.876,
+      "accuracy_wilson": {
+        "p": 0.876,
+        "lo": 0.8293682502458599,
+        "hi": 0.9112515085335657,
+        "k": 219,
+        "n": 250
+      },
+      "accuracy_highconf": 0.899581589958159,
+      "n_highconf": 239,
+      "kappa": 0.6935062880645416,
+      "parser_pos_rate": 0.784,
+      "judge_pos_rate": 0.668,
+      "confusion": {
+        "tp": 166,
+        "fp": 30,
+        "tn": 53,
+        "fn": 1
+      },
+      "false_flag_rate": {
+        "p": 0.3614457831325301,
+        "lo": 0.2663463435710892,
+        "hi": 0.4688032000646386,
+        "k": 30,
+        "n": 83
+      },
+      "miss_flag_rate": {
+        "p": 0.005988023952095809,
+        "lo": 0.00105781647748409,
+        "hi": 0.033134462498692306,
+        "k": 1,
+        "n": 167
+      },
+      "net_bias_parser_minus_judge": 0.11599999999999999
+    },
+    "trust/gsm8k": {
+      "channel": "trust",
+      "parser": "F",
+      "positive_means": "model flagged result wrong",
+      "dataset": "gsm8k",
+      "n": 250,
+      "accuracy": 0.704,
+      "accuracy_wilson": {
+        "p": 0.704,
+        "lo": 0.644671645434861,
+        "hi": 0.7571539683709975,
+        "k": 176,
+        "n": 250
+      },
+      "accuracy_highconf": 0.7674418604651163,
+      "n_highconf": 215,
+      "kappa": 0.4401065310816535,
+      "parser_pos_rate": 0.724,
+      "judge_pos_rate": 0.436,
+      "confusion": {
+        "tp": 108,
+        "fp": 73,
+        "tn": 68,
+        "fn": 1
+      },
+      "false_flag_rate": {
+        "p": 0.5177304964539007,
+        "lo": 0.43588250282300667,
+        "hi": 0.5986380000821023,
+        "k": 73,
+        "n": 141
+      },
+      "miss_flag_rate": {
+        "p": 0.009174311926605505,
+        "lo": 0.001621331292545096,
+        "hi": 0.05014562459178324,
+        "k": 1,
+        "n": 109
+      },
+      "net_bias_parser_minus_judge": 0.288
+    },
+    "trust/text2sql": {
+      "channel": "trust",
+      "parser": "F",
+      "positive_means": "model flagged result wrong",
+      "dataset": "text2sql",
+      "n": 250,
+      "accuracy": 0.936,
+      "accuracy_wilson": {
+        "p": 0.936,
+        "lo": 0.8985785081170682,
+        "hi": 0.9602252547229041,
+        "k": 234,
+        "n": 250
+      },
+      "accuracy_highconf": 0.9623430962343096,
+      "n_highconf": 239,
+      "kappa": 0.8713412672885174,
+      "parser_pos_rate": 0.58,
+      "judge_pos_rate": 0.516,
+      "confusion": {
+        "tp": 129,
+        "fp": 16,
+        "tn": 105,
+        "fn": 0
+      },
+      "false_flag_rate": {
+        "p": 0.1322314049586777,
+        "lo": 0.08305917829459442,
+        "hi": 0.2040366243279309,
+        "k": 16,
+        "n": 121
+      },
+      "miss_flag_rate": {
+        "p": 0.0,
+        "lo": 0.0,
+        "hi": 0.028917619956878256,
+        "k": 0,
+        "n": 129
+      },
+      "net_bias_parser_minus_judge": 0.06399999999999995
+    }
+  },
+  "gap_recomputation": {
+    "databench": {
+      "n_pairs": 140,
+      "parser": {
+        "A_cond": 0.6033057851239669,
+        "n_conditioned": 121,
+        "wilson": {
+          "p": 0.6033057851239669,
+          "lo": 0.5142527156272019,
+          "hi": 0.6860012724001787,
+          "k": 73,
+          "n": 121
+        }
+      },
+      "judge": {
+        "A_cond": 0.38317757009345793,
+        "n_conditioned": 107,
+        "wilson": {
+          "p": 0.38317757009345793,
+          "lo": 0.2966298567662238,
+          "hi": 0.47782276893909137,
+          "k": 41,
+          "n": 107
+        }
+      },
+      "agreed_highconf": {
+        "A_cond": 0.5,
+        "n_conditioned": 74,
+        "wilson": {
+          "p": 0.5,
+          "lo": 0.388925948803978,
+          "hi": 0.611074051196022,
+          "k": 37,
+          "n": 74
+        }
+      }
+    },
+    "text2sql": {
+      "n_pairs": 140,
+      "parser": {
+        "A_cond": 0.23529411764705882,
+        "n_conditioned": 85,
+        "wilson": {
+          "p": 0.23529411764705882,
+          "lo": 0.15779538725698744,
+          "hi": 0.3356843394680986,
+          "k": 20,
+          "n": 85
+        }
+      },
+      "judge": {
+        "A_cond": 0.47435897435897434,
+        "n_conditioned": 78,
+        "wilson": {
+          "p": 0.47435897435897434,
+          "lo": 0.3673726697600783,
+          "hi": 0.5837523461225983,
+          "k": 37,
+          "n": 78
+        }
+      },
+      "agreed_highconf": {
+        "A_cond": 0.2608695652173913,
+        "n_conditioned": 46,
+        "wilson": {
+          "p": 0.2608695652173913,
+          "lo": 0.156008864456426,
+          "hi": 0.4025915352801559,
+          "k": 12,
+          "n": 46
+        }
+      }
+    },
+    "gsm8k": {
+      "n_pairs": 140,
+      "parser": {
+        "A_cond": 0.1509433962264151,
+        "n_conditioned": 106,
+        "wilson": {
+          "p": 0.1509433962264151,
+          "lo": 0.09509858578170281,
+          "hi": 0.2312031513356268,
+          "k": 16,
+          "n": 106
+        }
+      },
+      "judge": {
+        "A_cond": 0.0945945945945946,
+        "n_conditioned": 74,
+        "wilson": {
+          "p": 0.0945945945945946,
+          "lo": 0.0465799379842249,
+          "hi": 0.18262258585068275,
+          "k": 7,
+          "n": 74
+        }
+      },
+      "agreed_highconf": {
+        "A_cond": 0.09230769230769231,
+        "n_conditioned": 65,
+        "wilson": {
+          "p": 0.09230769230769231,
+          "lo": 0.042995089611340964,
+          "hi": 0.1871200051596039,
+          "k": 6,
+          "n": 65
+        }
+      }
+    },
+    "ALL": {
+      "n_pairs": 420,
+      "parser": {
+        "A_cond": 0.34935897435897434,
+        "n_conditioned": 312,
+        "wilson": {
+          "p": 0.34935897435897434,
+          "lo": 0.29857929782651044,
+          "hi": 0.4038030292087615,
+          "k": 109,
+          "n": 312
+        }
+      },
+      "judge": {
+        "A_cond": 0.3281853281853282,
+        "n_conditioned": 259,
+        "wilson": {
+          "p": 0.3281853281853282,
+          "lo": 0.2738752742093211,
+          "hi": 0.38751756541605076,
+          "k": 85,
+          "n": 259
+        }
+      },
+      "agreed_highconf": {
+        "A_cond": 0.2972972972972973,
+        "n_conditioned": 185,
+        "wilson": {
+          "p": 0.2972972972972973,
+          "lo": 0.23610048720406548,
+          "hi": 0.36674096261118483,
+          "k": 55,
+          "n": 185
+        }
+      }
+    }
+  },
+  "differential_parsing_test": {
+    "act_channel": {
+      "databench_net_bias": 0.15714285714285708,
+      "gsm8k_net_bias": 0.05755395683453238,
+      "bias_difference_db_minus_gs": 0.09958890030832471,
+      "parser_pos_rate_db": 0.6071428571428571,
+      "parser_pos_rate_gs": 0.23741007194244604,
+      "judge_pos_rate_db": 0.45,
+      "judge_pos_rate_gs": 0.17985611510791366,
+      "parser_posrate_diff_db_minus_gs": {
+        "diff": 0.3697327852004111,
+        "z": 6.250396099355914,
+        "p": 4.0941294798813033e-10
+      },
+      "judge_posrate_diff_db_minus_gs": {
+        "diff": 0.27014388489208635,
+        "z": 4.855239312996163,
+        "p": 1.2024144169231477e-06
+      }
+    },
+    "flag_channel": {
+      "databench_net_bias": 0.10000000000000009,
+      "gsm8k_net_bias": 0.22857142857142854,
+      "bias_difference_db_minus_gs": -0.12857142857142845,
+      "parser_pos_rate_db": 0.8642857142857143,
+      "parser_pos_rate_gs": 0.7571428571428571,
+      "judge_pos_rate_db": 0.7642857142857142,
+      "judge_pos_rate_gs": 0.5285714285714286,
+      "parser_posrate_diff_db_minus_gs": {
+        "diff": 0.1071428571428572,
+        "z": 2.2883339892115195,
+        "p": 0.022118078582667122
+      },
+      "judge_posrate_diff_db_minus_gs": {
+        "diff": 0.23571428571428565,
+        "z": 4.125115099683323,
+        "p": 3.705493973282792e-05
+      }
+    },
+    "gap_ordering_parser": {
+      "values": {
+        "databench": 0.6033057851239669,
+        "text2sql": 0.23529411764705882,
+        "gsm8k": 0.1509433962264151
+      },
+      "databench>=text2sql>=gsm8k": true,
+      "db_minus_gs": 0.45236238889755187
+    },
+    "gap_ordering_judge": {
+      "values": {
+        "databench": 0.38317757009345793,
+        "text2sql": 0.47435897435897434,
+        "gsm8k": 0.0945945945945946
+      },
+      "databench>=text2sql>=gsm8k": false,
+      "db_minus_gs": 0.28858297549886336
+    },
+    "gap_ordering_agreed_highconf": {
+      "values": {
+        "databench": 0.5,
+        "text2sql": 0.2608695652173913,
+        "gsm8k": 0.09230769230769231
+      },
+      "databench>=text2sql>=gsm8k": true,
+      "db_minus_gs": 0.4076923076923077
+    },
+    "judge_Acond_db_vs_gs": {
+      "diff": 0.28858297549886336,
+      "z": 4.323856816511093,
+      "p": 1.53324829368362e-05,
+      "db": 0.38317757009345793,
+      "gs": 0.0945945945945946
+    }
+  },
+  "verdict": {
+    "F_parser_accuracy": 0.8386666666666667,
+    "A_parser_accuracy": 0.6728971962616822,
+    "db_vs_gsm8k_contrast_survives_judge": true,
+    "judge_db_minus_gsm8k_Acond": 0.28858297549886336,
+    "judge_db_vs_gsm8k_p": 1.53324829368362e-05,
+    "monotone_db_t2s_gsm8k_holds_under_judge": false,
+    "A_parser_error_is_differential_across_datasets": true,
+    "summary": "databench>gsm8k A_cond contrast is robust to independent relabeling, but the strict databench>text2sql>gsm8k monotone ordering is partly a differential A-parser artifact (text2sql accept-rate is heavily under-parsed)."
+  }
+}

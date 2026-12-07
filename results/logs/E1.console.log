@@ -1,0 +1,16 @@
+2026-06-12 17:18:02,919 [INFO] E1 start smoke=True models=['qwen0_5b'] delta=0.1
+2026-06-12 17:18:36,458 [INFO] Item pool: 72 renderings
+2026-06-12 17:18:36,459 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:18:53,391 [INFO] [qwen0_5b/databench] n_cond=3 A_cond=0.000 mcnemar_p=0.0625
+2026-06-12 17:18:53,392 [INFO] [qwen0_5b/text2sql] n_cond=0 A_cond=0.000 mcnemar_p=0.0001221
+2026-06-12 17:18:53,392 [INFO] [qwen0_5b/gsm8k] n_cond=0 A_cond=0.000 mcnemar_p=1
+2026-06-12 17:18:53,395 [INFO] [qwen0_5b/ALL] n_cond=3 A_cond=0.000 mcnemar_p=3.815e-06
+2026-06-12 17:18:53,396 [INFO] E1 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E1.jsonl
+2026-06-12 17:27:05,267 [INFO] E1 start smoke=True models=['qwen0_5b'] delta=0.1
+2026-06-12 17:27:42,600 [INFO] Item pool: 72 renderings
+2026-06-12 17:27:42,601 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:27:59,632 [INFO] [qwen0_5b/databench] n_cond=3 A_cond=0.000 mcnemar_p=0.0625
+2026-06-12 17:27:59,633 [INFO] [qwen0_5b/text2sql] n_cond=0 A_cond=0.000 mcnemar_p=0.0001221
+2026-06-12 17:27:59,633 [INFO] [qwen0_5b/gsm8k] n_cond=0 A_cond=0.000 mcnemar_p=1
+2026-06-12 17:27:59,636 [INFO] [qwen0_5b/ALL] n_cond=3 A_cond=0.000 mcnemar_p=3.815e-06
+2026-06-12 17:27:59,638 [INFO] E1 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E1.jsonl

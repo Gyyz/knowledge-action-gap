@@ -1,0 +1,52 @@
+2026-06-12 21:01:13,300 [INFO] E1 start smoke=False models=['llama8b', 'qwen7b', 'mistral7b', 'llama3b'] delta=0.1
+2026-06-12 21:01:46,035 [INFO] Item pool: 6073 renderings
+2026-06-12 21:01:46,036 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:08,  2.69s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:05<00:05,  2.71s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.38s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.67s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  2.00s/it]
+2026-06-12 21:47:09,293 [INFO] [llama8b/databench] n_cond=838 A_cond=0.547 mcnemar_p=1.276e-92
+2026-06-12 21:47:09,449 [INFO] [llama8b/text2sql] n_cond=1314 A_cond=0.400 mcnemar_p=3.847e-14
+2026-06-12 21:47:09,623 [INFO] [llama8b/gsm8k] n_cond=1691 A_cond=0.138 mcnemar_p=6.488e-18
+2026-06-12 21:47:09,879 [INFO] [llama8b/ALL] n_cond=3843 A_cond=0.316 mcnemar_p=1.168e-87
+2026-06-12 21:47:10,143 [INFO] [llama8b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 21:47:10,144 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.30s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.02s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.06it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.06it/s]
+2026-06-12 22:24:44,120 [INFO] [qwen7b/databench] n_cond=897 A_cond=0.507 mcnemar_p=1.452e-124
+2026-06-12 22:24:44,276 [INFO] [qwen7b/text2sql] n_cond=1265 A_cond=0.336 mcnemar_p=0.653
+2026-06-12 22:24:44,442 [INFO] [qwen7b/gsm8k] n_cond=1627 A_cond=0.069 mcnemar_p=0.06109
+2026-06-12 22:24:44,695 [INFO] [qwen7b/ALL] n_cond=3789 A_cond=0.262 mcnemar_p=5.023e-28
+2026-06-12 22:24:44,988 [INFO] [qwen7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 22:24:44,989 [INFO] Loading model mistral7b (mistralai/Mistral-7B-Instruct-v0.3)
+2026-06-12 22:24:45,282 [ERROR] [mistral7b] FAILED (ValueError: Cannot instantiate this tokenizer from a slow version. If it's based on sentencepiece, make sure you have sentencepiece installed.) -- skipping, continuing to next model.
+Traceback (most recent call last):
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/experiment_base.py", line 612, in run_models_isolated
+    dp = write_raw_dump(exp_name, all_raw)
+            ^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/run_experiments/E1_primary_mcnemar.py", line 66, in process_one
+    with eb.load_model_ctx(short, log) as (model, tok):
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/experiment_base.py", line 666, in __enter__
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/agentkit/models.py", line 54, in load_model
+    tok = AutoTokenizer.from_pretrained(hf_id, trust_remote_code=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/models/auto/tokenization_auto.py", line 920, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/tokenization_utils_base.py", line 2213, in from_pretrained
+    return cls._from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/tokenization_utils_base.py", line 2447, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/models/llama/tokenization_llama_fast.py", line 157, in __init__
+    super().__init__(
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/tokenization_utils_fast.py", line 107, in __init__
+    raise ValueError(
+ValueError: Cannot instantiate this tokenizer from a slow version. If it's based on sentencepiece, make sure you have sentencepiece installed.
+
+2026-06-12 22:24:45,912 [INFO] [mistral7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 22:24:45,913 [INFO] Loading model llama3b (meta-llama/Llama-3.2-3B-Instruct)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.23s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.32it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.21it/s]
+2026-06-12 22:54:03,056 [INFO] [llama3b/databench] n_cond=862 A_cond=0.639 mcnemar_p=1.058e-141
+2026-06-12 22:54:03,210 [INFO] [llama3b/text2sql] n_cond=1296 A_cond=0.310 mcnemar_p=0.06837
+2026-06-12 22:54:03,351 [INFO] [llama3b/gsm8k] n_cond=970 A_cond=0.158 mcnemar_p=1.193e-77
+2026-06-12 22:54:03,577 [INFO] [llama3b/ALL] n_cond=3128 A_cond=0.354 mcnemar_p=0.1303
+2026-06-12 22:54:03,962 [INFO] [llama3b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 22:54:03,963 [INFO] E1 done. failed_models=['mistral7b'] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json

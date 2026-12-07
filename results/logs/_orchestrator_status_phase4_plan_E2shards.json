@@ -1,0 +1,34 @@
+{
+ "updated": "2026-06-13 08:50:03",
+ "code_dir": "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code",
+ "jobs": {
+  "E2_llama8b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 2,
+   "start": "2026-06-12 22:21:01",
+   "end": "2026-06-13 06:08:47"
+  },
+  "E2_qwen7b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 7,
+   "start": "2026-06-12 22:21:01",
+   "end": "2026-06-13 04:06:17"
+  },
+  "E2_llama3b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 7,
+   "start": "2026-06-13 04:06:32",
+   "end": "2026-06-13 08:49:33"
+  },
+  "E2_merge": {
+   "state": "done",
+   "exit": 0,
+   "gpu": "cpu",
+   "start": "2026-06-13 08:49:48",
+   "end": "2026-06-13 08:50:03"
+  }
+ }
+}

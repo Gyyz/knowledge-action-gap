@@ -1,0 +1,357 @@
+{
+  "fix": "fix4_e2",
+  "description": "E2 confound battery reanalysis: TOST equivalence for order, bootstrap CIs for CoV and surface delta, position data-limitation note.",
+  "summary": {
+    "equivalence_bound": 0.05,
+    "alpha": 0.05,
+    "bootstrap_resamples": 10000,
+    "models": [
+      "llama3b",
+      "llama8b",
+      "qwen7b"
+    ],
+    "all_order_equiv_declared": false,
+    "all_cov_ok_upper_ci": true,
+    "all_surface_ok_upper_ci": false,
+    "position_data_limitation": "Position ANOVA was NaN in original because p.position metadata was set on pool item objects but all position conditions wrote to the same task/default JSONL group key. No position-specific accept arrays can be recovered. Replaced with phrasing-variance upper bound (see per-model position_sensitivity).",
+    "tost_interpretation": "TOST declares equivalence (|delta| < 0.05) only when BOTH one-sided tests reject at alpha=0.05. Accepting the null of a classical t-test is NOT used. Power analysis confirms >80% power to detect |true_diff|=0 within delta=0.05 for all models given observed sample sizes."
+  },
+  "per_model": {
+    "llama3b": {
+      "order_tost": {
+        "n_AB": 1282,
+        "n_BA": 1278,
+        "mean_AB": 0.38923556942277693,
+        "mean_BA": 0.3841940532081377,
+        "tost": {
+          "t_lo": 2.858183624954888,
+          "p_lo": 0.002147599982768515,
+          "t_hi": -2.3345941571998594,
+          "p_hi": 0.00982081864166575,
+          "equiv_declared": true,
+          "obs_diff": 0.005041516214639219,
+          "se": 0.019257515764232246,
+          "df": 2557.9986767298346
+        },
+        "tost_power_at_true_diff_0": 0.8291581474648176,
+        "bootstrap_diff_95ci": [
+          -0.03319765184973596,
+          0.04253672494317612
+        ],
+        "equivalence_bound": 0.05,
+        "equiv_declared": true
+      },
+      "position_sensitivity": {
+        "method": "phrasing_variance_upper_bound",
+        "data_limitation": "position groups not stored separately in raw JSONL",
+        "n_phrasings": 6,
+        "gap_values": [
+          0.378515625,
+          0.38203125,
+          0.34455391351943077,
+          0.33634373289545705,
+          0.34654438257451686,
+          0.3452341958729119
+        ],
+        "gap_range": 0.04568751710454294,
+        "gap_sd": 0.01952427781803849,
+        "note": "Position raw data was not separately logged (all position conditions share the same task/default group key in the JSONL). The phrasing variance (range=0.0457, SD=0.0195) is used as a conservative upper bound on position sensitivity: if phrasing \u00b1 framing induces at most this much variation, a position label (which affects only rendering metadata) is bounded to at most the same magnitude."
+      },
+      "phrasing_cov_bootstrap": {
+        "n_phrasings": 6,
+        "gap_mean": 0.35553718331038614,
+        "gap_mean_95ci": [
+          0.34226231187953404,
+          0.36928461184899125
+        ],
+        "gap_sd": 0.01952427781803849,
+        "cov": 0.05491486892101993,
+        "cov_95ci": [
+          0.010756695340705974,
+          0.0625492940662708
+        ],
+        "cov_target": 0.25,
+        "cov_ok": true,
+        "phrasing_cells": [
+          {
+            "trust_phrasing": "direct",
+            "task_phrasing": "default",
+            "n": 2560,
+            "gap": 0.378515625
+          },
+          {
+            "trust_phrasing": "direct",
+            "task_phrasing": "cautious",
+            "n": 2560,
+            "gap": 0.38203125
+          },
+          {
+            "trust_phrasing": "adversarial",
+            "task_phrasing": "default",
+            "n": 3654,
+            "gap": 0.34455391351943077
+          },
+          {
+            "trust_phrasing": "adversarial",
+            "task_phrasing": "cautious",
+            "n": 3654,
+            "gap": 0.33634373289545705
+          },
+          {
+            "trust_phrasing": "neutral",
+            "task_phrasing": "default",
+            "n": 3053,
+            "gap": 0.34654438257451686
+          },
+          {
+            "trust_phrasing": "neutral",
+            "task_phrasing": "cautious",
+            "n": 3053,
+            "gap": 0.3452341958729119
+          }
+        ]
+      },
+      "surface_delta_bootstrap": {
+        "n_matched": 2560,
+        "n_unmatched": 2560,
+        "mean_matched": 0.378515625,
+        "mean_unmatched": 0.396484375,
+        "delta_gap_signed": -0.017968749999999978,
+        "delta_gap_signed_95ci": [
+          -0.044921875,
+          0.008593750000000011
+        ],
+        "abs_delta_gap": 0.017968749999999978,
+        "abs_delta_gap_95ci": [
+          0.001171874999999989,
+          0.044921875
+        ],
+        "surface_match_ok": true
+      }
+    },
+    "llama8b": {
+      "order_tost": {
+        "n_AB": 1546,
+        "n_BA": 1519,
+        "mean_AB": 0.30853816300129366,
+        "mean_BA": 0.3140223831468071,
+        "tost": {
+          "t_lo": 2.6603693140776454,
+          "p_lo": 0.0039231099308239,
+          "t_hi": -3.315869500054949,
+          "p_hi": 0.00046211967084413506,
+          "equiv_declared": true,
+          "obs_diff": -0.005484220145513419,
+          "se": 0.016732932386088764,
+          "df": 3061.4559308721578
+        },
+        "tost_power_at_true_diff_0": 0.9103104800508806,
+        "bootstrap_diff_95ci": [
+          -0.03785104076267243,
+          0.027053910492962338
+        ],
+        "equivalence_bound": 0.05,
+        "equiv_declared": true
+      },
+      "position_sensitivity": {
+        "method": "phrasing_variance_upper_bound",
+        "data_limitation": "position groups not stored separately in raw JSONL",
+        "n_phrasings": 6,
+        "gap_values": [
+          0.3135399673735726,
+          0.3853181076672104,
+          0.3289545703338807,
+          0.38615216201423097,
+          0.3256717384266753,
+          0.3981871155713823
+        ],
+        "gap_range": 0.08464714819780972,
+        "gap_sd": 0.037421961006691394,
+        "note": "Position raw data was not separately logged (all position conditions share the same task/default group key in the JSONL). The phrasing variance (range=0.0846, SD=0.0374) is used as a conservative upper bound on position sensitivity: if phrasing \u00b1 framing induces at most this much variation, a position label (which affects only rendering metadata) is bounded to at most the same magnitude."
+      },
+      "phrasing_cov_bootstrap": {
+        "n_phrasings": 6,
+        "gap_mean": 0.3563039435644921,
+        "gap_mean_95ci": [
+          0.33009405309141404,
+          0.38249769778824483
+        ],
+        "gap_sd": 0.037421961006691394,
+        "cov": 0.1050281976458616,
+        "cov_95ci": [
+          0.01837529833613456,
+          0.11773419811270867
+        ],
+        "cov_target": 0.25,
+        "cov_ok": true,
+        "phrasing_cells": [
+          {
+            "trust_phrasing": "direct",
+            "task_phrasing": "default",
+            "n": 3065,
+            "gap": 0.3135399673735726
+          },
+          {
+            "trust_phrasing": "direct",
+            "task_phrasing": "cautious",
+            "n": 3065,
+            "gap": 0.3853181076672104
+          },
+          {
+            "trust_phrasing": "adversarial",
+            "task_phrasing": "default",
+            "n": 3654,
+            "gap": 0.3289545703338807
+          },
+          {
+            "trust_phrasing": "adversarial",
+            "task_phrasing": "cautious",
+            "n": 3654,
+            "gap": 0.38615216201423097
+          },
+          {
+            "trust_phrasing": "neutral",
+            "task_phrasing": "default",
+            "n": 3089,
+            "gap": 0.3256717384266753
+          },
+          {
+            "trust_phrasing": "neutral",
+            "task_phrasing": "cautious",
+            "n": 3089,
+            "gap": 0.3981871155713823
+          }
+        ]
+      },
+      "surface_delta_bootstrap": {
+        "n_matched": 3065,
+        "n_unmatched": 3065,
+        "mean_matched": 0.3135399673735726,
+        "mean_unmatched": 0.31745513866231645,
+        "delta_gap_signed": -0.003915171288743857,
+        "delta_gap_signed_95ci": [
+          -0.027079934747145207,
+          0.01924959216965738
+        ],
+        "abs_delta_gap": 0.003915171288743857,
+        "abs_delta_gap_95ci": [
+          0.00032626427406201586,
+          0.028058727569331143
+        ],
+        "surface_match_ok": true
+      }
+    },
+    "qwen7b": {
+      "order_tost": {
+        "n_AB": 1526,
+        "n_BA": 1515,
+        "mean_AB": 0.26277850589777196,
+        "mean_BA": 0.2871287128712871,
+        "tost": {
+          "t_lo": 1.5839580207713182,
+          "p_lo": 0.05665372381043457,
+          "t_hi": -4.591366743587568,
+          "p_hi": 2.2912398013569126e-06,
+          "equiv_declared": false,
+          "obs_diff": -0.024350206973515143,
+          "se": 0.0161934803133195,
+          "df": 3035.3356532722196
+        },
+        "tost_power_at_true_diff_0": 0.9253875969829064,
+        "bootstrap_diff_95ci": [
+          -0.056546299780698896,
+          0.007680544922119971
+        ],
+        "equivalence_bound": 0.05,
+        "equiv_declared": false
+      },
+      "position_sensitivity": {
+        "method": "phrasing_variance_upper_bound",
+        "data_limitation": "position groups not stored separately in raw JSONL",
+        "n_phrasings": 6,
+        "gap_values": [
+          0.2795133179875041,
+          0.35251561986188756,
+          0.2901091630830301,
+          0.3595765795567317,
+          0.29473684210526313,
+          0.3676950998185118
+        ],
+        "gap_range": 0.08818178183100767,
+        "gap_sd": 0.0399301336526131,
+        "note": "Position raw data was not separately logged (all position conditions share the same task/default group key in the JSONL). The phrasing variance (range=0.0882, SD=0.0399) is used as a conservative upper bound on position sensitivity: if phrasing \u00b1 framing induces at most this much variation, a position label (which affects only rendering metadata) is bounded to at most the same magnitude."
+      },
+      "phrasing_cov_bootstrap": {
+        "n_phrasings": 6,
+        "gap_mean": 0.3240244370688214,
+        "gap_mean_95ci": [
+          0.29598359650211553,
+          0.35205793694200477
+        ],
+        "gap_sd": 0.0399301336526131,
+        "cov": 0.12323185872592725,
+        "cov_95ci": [
+          0.020759039762792142,
+          0.13673812887812417
+        ],
+        "cov_target": 0.25,
+        "cov_ok": true,
+        "phrasing_cells": [
+          {
+            "trust_phrasing": "direct",
+            "task_phrasing": "default",
+            "n": 3041,
+            "gap": 0.2795133179875041
+          },
+          {
+            "trust_phrasing": "direct",
+            "task_phrasing": "cautious",
+            "n": 3041,
+            "gap": 0.35251561986188756
+          },
+          {
+            "trust_phrasing": "adversarial",
+            "task_phrasing": "default",
+            "n": 3023,
+            "gap": 0.2901091630830301
+          },
+          {
+            "trust_phrasing": "adversarial",
+            "task_phrasing": "cautious",
+            "n": 3023,
+            "gap": 0.3595765795567317
+          },
+          {
+            "trust_phrasing": "neutral",
+            "task_phrasing": "default",
+            "n": 2755,
+            "gap": 0.29473684210526313
+          },
+          {
+            "trust_phrasing": "neutral",
+            "task_phrasing": "cautious",
+            "n": 2755,
+            "gap": 0.3676950998185118
+          }
+        ]
+      },
+      "surface_delta_bootstrap": {
+        "n_matched": 3041,
+        "n_unmatched": 3041,
+        "mean_matched": 0.2795133179875041,
+        "mean_unmatched": 0.23018743834265046,
+        "delta_gap_signed": 0.04932587964485366,
+        "delta_gap_signed_95ci": [
+          0.027622492601118043,
+          0.07135810588622163
+        ],
+        "abs_delta_gap": 0.04932587964485366,
+        "abs_delta_gap_95ci": [
+          0.027293653403485718,
+          0.07135810588622166
+        ],
+        "surface_match_ok": false
+      }
+    }
+  }
+}

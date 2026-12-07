@@ -1,0 +1,8 @@
+2026-06-12 17:18:56,745 [INFO] E2 start smoke=True models=['qwen0_5b']
+2026-06-12 17:19:32,453 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:20:38,904 [INFO] [qwen0_5b] gap_mean=0.263 CoV=1.000 Delta-gap_surface=0.000 order_p=nan pos_p=nan
+2026-06-12 17:20:38,907 [INFO] E2 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E2.jsonl
+2026-06-12 17:28:02,887 [INFO] E2 start smoke=True models=['qwen0_5b']
+2026-06-12 17:28:39,863 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:29:45,635 [INFO] [qwen0_5b] gap_mean=0.263 CoV=1.000 Delta-gap_surface=0.000 order_p=nan pos_p=nan
+2026-06-12 17:29:45,638 [INFO] E2 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E2.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E2.jsonl

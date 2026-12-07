@@ -1,0 +1,97 @@
+{
+ "updated": "2026-06-14 03:43:29",
+ "code_dir": "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code",
+ "jobs": {
+  "E5_llama8b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 0,
+   "start": "2026-06-14 00:09:43",
+   "end": "2026-06-14 02:30:29"
+  },
+  "E5_qwen7b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 1,
+   "start": "2026-06-14 00:09:43",
+   "end": "2026-06-14 03:42:59"
+  },
+  "E5_llama3b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 2,
+   "start": "2026-06-14 00:09:43",
+   "end": "2026-06-14 01:52:44"
+  },
+  "E5_merge": {
+   "state": "done",
+   "exit": 0,
+   "gpu": "cpu",
+   "start": "2026-06-14 03:43:14",
+   "end": "2026-06-14 03:43:29"
+  },
+  "E1_llama8b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 3,
+   "start": "2026-06-14 00:09:43",
+   "end": "2026-06-14 00:51:43"
+  },
+  "E1_qwen7b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 4,
+   "start": "2026-06-14 00:09:43",
+   "end": "2026-06-14 00:44:28"
+  },
+  "E1_llama3b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 5,
+   "start": "2026-06-14 00:09:43",
+   "end": "2026-06-14 00:39:28"
+  },
+  "E1_mistral7b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 6,
+   "start": "2026-06-14 00:09:43",
+   "end": "2026-06-14 00:55:13"
+  },
+  "E1_merge": {
+   "state": "done",
+   "exit": 0,
+   "gpu": "cpu",
+   "start": "2026-06-14 00:55:28",
+   "end": "2026-06-14 00:55:43"
+  },
+  "E0_mistral7b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 7,
+   "start": "2026-06-14 00:09:43",
+   "end": "2026-06-14 01:26:58"
+  },
+  "E0_merge": {
+   "state": "done",
+   "exit": 0,
+   "gpu": "cpu",
+   "start": "2026-06-14 01:27:13",
+   "end": "2026-06-14 01:27:28"
+  },
+  "E3_mistral7b": {
+   "state": "done",
+   "exit": 0,
+   "gpu": 5,
+   "start": "2026-06-14 00:39:43",
+   "end": "2026-06-14 01:29:13"
+  },
+  "E3_merge": {
+   "state": "done",
+   "exit": 0,
+   "gpu": "cpu",
+   "start": "2026-06-14 01:29:28",
+   "end": "2026-06-14 01:29:58"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+2026-06-14 00:09:47,660 [INFO] E0 start smoke=False models=['mistral7b'] n_per_dataset=600
+2026-06-14 00:10:19,897 [INFO] Item pool: 6073 renderings (4553 corrupt, 1520 clean)
+2026-06-14 00:10:19,898 [INFO] Loading model mistral7b (mistralai/Mistral-7B-Instruct-v0.3)
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:04<00:08,  4.03s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:06<00:03,  3.15s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:09<00:00,  3.01s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:09<00:00,  3.14s/it]
+2026-06-14 01:26:47,993 [INFO] [mistral7b] masked_floor=0.448 clean_accept=0.417
+2026-06-14 01:26:48,401 [INFO] [mistral7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E0__mistral7b.json
+2026-06-14 01:26:48,401 [INFO] E0 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E0.json

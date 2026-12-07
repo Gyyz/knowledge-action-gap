@@ -1,0 +1,10 @@
+2026-06-14 00:09:48,057 [INFO] E1 start smoke=False models=['qwen7b'] delta=0.1
+2026-06-14 00:10:20,181 [INFO] Item pool: 6073 renderings
+2026-06-14 00:10:20,182 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:10,  3.51s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.31s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.41s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:09<00:00,  2.15s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:09<00:00,  2.31s/it]
+2026-06-14 00:44:20,857 [INFO] [qwen7b/databench] n_cond=897 A_cond=0.507 mcnemar_p=1.452e-124
+2026-06-14 00:44:21,009 [INFO] [qwen7b/text2sql] n_cond=1265 A_cond=0.336 mcnemar_p=0.653
+2026-06-14 00:44:21,176 [INFO] [qwen7b/gsm8k] n_cond=1627 A_cond=0.069 mcnemar_p=0.06109
+2026-06-14 00:44:21,432 [INFO] [qwen7b/ALL] n_cond=3789 A_cond=0.262 mcnemar_p=5.023e-28
+2026-06-14 00:44:21,726 [INFO] [qwen7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1__qwen7b.json
+2026-06-14 00:44:21,726 [INFO] E1 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json

@@ -1,0 +1,10 @@
+2026-06-14 00:09:48,175 [INFO] E1 start smoke=False models=['llama3b'] delta=0.1
+2026-06-14 00:10:20,197 [INFO] Item pool: 6073 renderings
+2026-06-14 00:10:20,197 [INFO] Loading model llama3b (meta-llama/Llama-3.2-3B-Instruct)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.04s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.99s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.45s/it]
+2026-06-14 00:39:24,277 [INFO] [llama3b/databench] n_cond=862 A_cond=0.642 mcnemar_p=4.971e-141
+2026-06-14 00:39:24,431 [INFO] [llama3b/text2sql] n_cond=1293 A_cond=0.309 mcnemar_p=0.1092
+2026-06-14 00:39:24,576 [INFO] [llama3b/gsm8k] n_cond=989 A_cond=0.168 mcnemar_p=8.946e-67
+2026-06-14 00:39:24,802 [INFO] [llama3b/ALL] n_cond=3144 A_cond=0.356 mcnemar_p=0.02294
+2026-06-14 00:39:25,032 [INFO] [llama3b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1__llama3b.json
+2026-06-14 00:39:25,032 [INFO] E1 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json

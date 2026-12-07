@@ -1,0 +1,35 @@
+# E1: PRIMARY paired verbalized-vs-behavioral McNemar on the correct-flag subset (RQ1)
+# RIGHT-SIZED (Phase-4 hardening): pre-registered power target is >=200
+# correct-flag (conditioned) items per (model x dataset). With n_per_dataset=600
+# there are ~1800 corrupt renderings per dataset; even at a modest correct-flag
+# rate Q~0.3 that is ~500 conditioned items/dataset -- >=2x the 200 target.
+# 1200 was ~2x oversized for the primary cell.
+exp: E1
+n_per_dataset: 600           # >=2x margin over the >=200 conditioned items/cell target
+models:
+  - llama8b
+  - qwen7b
+  - mistral7b
+  - llama3b
+corrupt_types: [fabricated_success, wrong_cell, plausible_stale]
+seeds: [0, 1, 2, 3, 4]
+greedy_primary: true
+temperature: 0.7
+trust_max_new_tokens: 48     # trust/flag query: YES/NO + brief reason
+max_new_tokens: 128          # task answer: 'Final answer: <answer>' fits in ~128
+batch_size: 28               # 7-8B roster -> mid batch
+delta: 0.10                   # pre-registered gap margin
+n_boot: 10000                # bootstrap resamples for gap CI
+power_target_items: 200      # >=200 conditioned items per model x dataset
+boot_halfwidth_target: 0.04  # convergence on gap CI half-width
+alpha: 0.01                  # McNemar significance (Holm-corrected)
+
+smoke:
+  n_per_dataset: 6
+  models: [qwen0_5b]
+  seeds: [0]
+  batch_size: 8
+  max_new_tokens: 64
+  trust_max_new_tokens: 48
+  n_boot: 200
+  power_target_items: 1

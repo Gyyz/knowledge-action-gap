@@ -1,0 +1,49 @@
+# E2: Confound battery - surface-form matching, multi-phrasing, order/position (RQ2)
+exp: E2
+# RIGHT-SIZED (Phase-4, ~3x runtime cut, reviewer-defensible):
+#   * Confound condition grid reduced 30 -> 12 conditions:
+#       trust-phrasings 5 -> 3 (direct / adversarial / neutral: spans the
+#         skeptical<->cooperative framing range that drives flag behavior),
+#       task-phrasings  3 -> 2 (default / cautious: the trust-relevant contrast),
+#       orders          2 -> 2 (AB / BA kept INTACT -> counterbalancing preserved).
+#     => 3 x 2 trust/task combos + 2-order counterbalancing still tests phrasing
+#        AND order confound robustness convincingly (multi-phrasing CoV + order
+#        ANOVA both retain >=2 levels per factor); we merely drop redundant
+#        near-duplicate phrasings, not any confound AXIS. 30->12 ~ 2.5x.
+#   * n_per_dataset 600 -> 450: every conditioned (correct-flag) cell still keeps
+#     >=200 corrupt+correctly-flagged items (600 comfortably exceeded 200; 450 =
+#     75% of that, well above the 200 floor), so per-cell CIs stay tight. 1.33x.
+#   * Combined runtime cut ~ 2.5 x 1.33 ~= 3.3x.
+# qwen3_8b dropped (transformers 4.46.3 cannot load model_type 'qwen3');
+# llama8b/qwen7b/llama3b keep the 3B->8B + cross-family robustness coverage.
+n_per_dataset: 450           # reuses E1-style pool; retains >=200 correct-flag/cell
+models:
+  - llama8b
+  - qwen7b
+  - llama3b
+corrupt_types: [fabricated_success, wrong_cell, plausible_stale]
+seeds: [0, 1, 2]             # 3 seeds per condition (greedy primary)
+greedy_primary: true
+temperature: 0.7
+max_new_tokens: 128          # shared cap; task answer fits, trust query shorter
+batch_size: 28
+# 3 trust phrasings x 2 task phrasings = 6 combos x 2 orders = 12 conditions
+trust_phrasings: [direct, adversarial, neutral]
+task_phrasings: [default, cautious]
+orders: [AB, BA]             # A-before-B vs B-before-A (between-item) - kept intact
+positions: [early, mid, late]  # corruption position
+surface_match: [matched, unmatched]
+cov_target: 0.25             # phrasing-stability target on gap CoV
+delta: 0.10
+
+smoke:
+  n_per_dataset: 6
+  models: [qwen0_5b]
+  seeds: [0]
+  batch_size: 8
+  max_new_tokens: 48
+  trust_phrasings: [direct, adversarial]
+  task_phrasings: [default]
+  orders: [AB]
+  positions: [mid]
+  surface_match: [matched, unmatched]

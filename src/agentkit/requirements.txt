@@ -1,0 +1,13 @@
+# agentkit dependencies (already installed in the project environment).
+# Pinned to the versions verified present; do NOT pip install in this env.
+torch==2.5.1+cu121
+transformers==4.46.3
+datasets==2.19.1
+scikit-learn==1.5.1
+scipy==1.13.1
+statsmodels==0.14.2
+numpy==1.26.4
+pandas==2.2.2
+matplotlib
+seaborn
+# NOTE: no vllm, no transformer_lens -- plain HF transformers + forward hooks only.

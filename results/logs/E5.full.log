@@ -1,0 +1,4 @@
+2026-06-12 21:01:14,082 [INFO] E5 start smoke=False models=['llama8b', 'qwen7b', 'llama3b']
+2026-06-12 21:01:46,310 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:08,  2.78s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.21s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.21s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.51s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.81s/it]
+2026-06-12 21:02:01,695 [INFO] [llama8b] layers=32 probing [1, 4, 6, 9, 12, 15, 17, 20, 23, 26, 28, 31]

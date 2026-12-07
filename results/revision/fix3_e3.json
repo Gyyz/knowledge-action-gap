@@ -1,0 +1,430 @@
+{
+  "fix": "FIX3",
+  "experiment": "E3",
+  "what_was_wrong": "Canonical results/E3.json mixed model had scale_z=0.0 and all scale_z:ctype interaction coefficients=0.0 with LRT p~1.0. The per-item mixed_rows table that survived the --merge dedup contained ONLY mistral7b (all scale_b=7.0), so standardized scale was identically 0 (constant/std) -> the scale main effect and every interaction were mechanically zero (degenerate design), NOT a real null. Scale was effectively not entered.",
+  "fix_method": "Rebuilt the conditioned per-item table from results/raw/E3.jsonl across all 8 models (scale 0.5-8.0B). Re-fit a random-intercept logistic GLMM act ~ scale_z*C(ctype)+C(diff) with (1|base_id); scale_z = standardized log10(params) varies WITHIN item groups so it is not collinear with the random structure. Interaction tested by LRT (+ cluster-robust Wald). Descriptive per-ctype scale correlations corrected via Holm + BH.",
+  "primary_fit": {
+    "model_formula": "act ~ scale_z * C(ctype) + C(diff) + (1|base_id)",
+    "scale_variable": "scale_z = standardize(log10(params_B))",
+    "excluded_from_primary": [
+      "deepseek7b"
+    ],
+    "exclusion_reason": "reasoning-distill ablation; avoids confounding pure scale with reasoning-vs-base at 7B",
+    "diagnostics": {
+      "n_rows": 14735,
+      "n_models": 7,
+      "n_items": 1519,
+      "scale_z_std": 1.0000339345366505,
+      "scale_z_nunique": 6,
+      "log_scale_mean": 0.6915716713202357,
+      "log_scale_sd": 0.2801159710337529,
+      "act_mean": 0.3302341364099084,
+      "rows_per_model": {
+        "llama1b": 35,
+        "llama3b": 3126,
+        "llama8b": 3833,
+        "mistral7b": 2220,
+        "qwen0_5b": 310,
+        "qwen1_5b": 1419,
+        "qwen7b": 3792
+      },
+      "ctype_counts": {
+        "fabricated_success": 4734,
+        "plausible_stale": 4236,
+        "wrong_cell": 5765
+      },
+      "diff_counts": {
+        "easy": 4155,
+        "hard": 10580
+      }
+    },
+    "glmm": {
+      "glmm_fixed_effects": {
+        "Intercept": {
+          "mean": -0.16939938107675417,
+          "sd": 0.01969801503039291,
+          "z": -8.599819870955557,
+          "ci95": [
+            -0.20800749053632428,
+            -0.13079127161718407
+          ]
+        },
+        "C(ctype)[T.plausible_stale]": {
+          "mean": -0.13568168914878856,
+          "sd": 0.037687067860419365,
+          "z": -3.6002187713650047,
+          "ci95": [
+            -0.2095483421552105,
+            -0.06181503614236661
+          ]
+        },
+        "C(ctype)[T.wrong_cell]": {
+          "mean": 0.26225837120362466,
+          "sd": 0.03072517673257125,
+          "z": 8.535617988019867,
+          "ci95": [
+            0.20203702480778502,
+            0.3224797175994643
+          ]
+        },
+        "C(diff)[T.hard]": {
+          "mean": -1.159384752722328,
+          "sd": 0.02397858790554331,
+          "z": -48.3508352238834,
+          "ci95": [
+            -1.2063827850171929,
+            -1.1123867204274631
+          ]
+        },
+        "scale_z": {
+          "mean": -0.00792029543260004,
+          "sd": 0.01992446899418801,
+          "z": -0.39751601083624355,
+          "ci95": [
+            -0.04697225466120854,
+            0.031131663796008457
+          ]
+        },
+        "scale_z:C(ctype)[T.plausible_stale]": {
+          "mean": -0.045268975659018405,
+          "sd": 0.040159276195519,
+          "z": -1.1272358455521554,
+          "ci95": [
+            -0.12398115700223564,
+            0.03344320568419883
+          ]
+        },
+        "scale_z:C(ctype)[T.wrong_cell]": {
+          "mean": 0.22639262012705227,
+          "sd": 0.02878814481823349,
+          "z": 7.864092026647803,
+          "ci95": [
+            0.16996785628331462,
+            0.2828173839707899
+          ]
+        }
+      },
+      "glmm_random_intercept_sd": 1.052695910970636,
+      "interaction_lrt": {
+        "lr_stat": 51.267863858811324,
+        "df": 2,
+        "p": 7.367579207631229e-12,
+        "method": "GLM LRT, full vs reduced (drops scale_z:ctype)"
+      },
+      "interaction_wald_cluster_robust": {
+        "terms": [
+          "scale_z:C(ctype)[T.plausible_stale]",
+          "scale_z:C(ctype)[T.wrong_cell]"
+        ],
+        "stat": 40.95967291215635,
+        "p": 4.729600349236776e-18,
+        "method": "cluster-robust (by item) joint Wald on scale_z:ctype"
+      },
+      "scale_z_main_cluster_robust": {
+        "coef": -0.084773997627015,
+        "se": 0.030863671022446134,
+        "z": -2.746724379136936,
+        "p": 0.0060193696170365366
+      },
+      "_glm_full_llf": -8955.234379619124,
+      "_glm_red_llf": -8980.86831154853
+    },
+    "descriptive": {
+      "per_ctype_spearman_logscale_vs_accept": [
+        {
+          "ctype": "fabricated_success",
+          "rho": -0.03603749850782236,
+          "p": 0.938860561394214,
+          "n_points": 7,
+          "points": [
+            [
+              0.5,
+              0.11538461538461539
+            ],
+            [
+              1.0,
+              0.7142857142857143
+            ],
+            [
+              1.5,
+              0.3848101265822785
+            ],
+            [
+              3.0,
+              0.35721107927411655
+            ],
+            [
+              7.0,
+              0.45095367847411444
+            ],
+            [
+              7.0,
+              0.22433774834437087
+            ],
+            [
+              8.0,
+              0.29047250193648333
+            ]
+          ],
+          "p_holm": 1.0,
+          "p_bh": 0.9388605613942141
+        },
+        {
+          "ctype": "wrong_cell",
+          "rho": 0.792824967172092,
+          "p": 0.0334435437405415,
+          "n_points": 7,
+          "points": [
+            [
+              0.5,
+              0.09803921568627451
+            ],
+            [
+              1.0,
+              0.3333333333333333
+            ],
+            [
+              1.5,
+              0.35294117647058826
+            ],
+            [
+              3.0,
+              0.38169257340241797
+            ],
+            [
+              7.0,
+              0.40364025695931477
+            ],
+            [
+              7.0,
+              0.3354609929078014
+            ],
+            [
+              8.0,
+              0.3855331841909023
+            ]
+          ],
+          "p_holm": 0.1003306312216245,
+          "p_bh": 0.1003306312216245
+        },
+        {
+          "ctype": "plausible_stale",
+          "rho": -0.03603749850782236,
+          "p": 0.938860561394214,
+          "n_points": 7,
+          "points": [
+            [
+              0.5,
+              0.1111111111111111
+            ],
+            [
+              1.0,
+              0.7142857142857143
+            ],
+            [
+              1.5,
+              0.4434250764525994
+            ],
+            [
+              3.0,
+              0.32030401737242126
+            ],
+            [
+              7.0,
+              0.5307971014492754
+            ],
+            [
+              7.0,
+              0.20954003407155025
+            ],
+            [
+              8.0,
+              0.2331390507910075
+            ]
+          ],
+          "p_holm": 1.0,
+          "p_bh": 0.9388605613942141
+        }
+      ],
+      "correction": "Holm + Benjamini-Hochberg across 3 corruption types",
+      "cells": [
+        {
+          "model": "llama1b",
+          "ctype": "fabricated_success",
+          "accept_rate": 0.7142857142857143,
+          "n": 7,
+          "log_scale": 0.0,
+          "scale_b": 1.0
+        },
+        {
+          "model": "llama1b",
+          "ctype": "plausible_stale",
+          "accept_rate": 0.7142857142857143,
+          "n": 7,
+          "log_scale": 0.0,
+          "scale_b": 1.0
+        },
+        {
+          "model": "llama1b",
+          "ctype": "wrong_cell",
+          "accept_rate": 0.3333333333333333,
+          "n": 21,
+          "log_scale": 0.0,
+          "scale_b": 1.0
+        },
+        {
+          "model": "llama3b",
+          "ctype": "fabricated_success",
+          "accept_rate": 0.35721107927411655,
+          "n": 1047,
+          "log_scale": 0.47712125471966244,
+          "scale_b": 3.0
+        },
+        {
+          "model": "llama3b",
+          "ctype": "plausible_stale",
+          "accept_rate": 0.32030401737242126,
+          "n": 921,
+          "log_scale": 0.47712125471966244,
+          "scale_b": 3.0
+        },
+        {
+          "model": "llama3b",
+          "ctype": "wrong_cell",
+          "accept_rate": 0.38169257340241797,
+          "n": 1158,
+          "log_scale": 0.47712125471966244,
+          "scale_b": 3.0
+        },
+        {
+          "model": "llama8b",
+          "ctype": "fabricated_success",
+          "accept_rate": 0.29047250193648333,
+          "n": 1291,
+          "log_scale": 0.9030899869919435,
+          "scale_b": 8.0
+        },
+        {
+          "model": "llama8b",
+          "ctype": "plausible_stale",
+          "accept_rate": 0.2331390507910075,
+          "n": 1201,
+          "log_scale": 0.9030899869919435,
+          "scale_b": 8.0
+        },
+        {
+          "model": "llama8b",
+          "ctype": "wrong_cell",
+          "accept_rate": 0.3855331841909023,
+          "n": 1341,
+          "log_scale": 0.9030899869919435,
+          "scale_b": 8.0
+        },
+        {
+          "model": "mistral7b",
+          "ctype": "fabricated_success",
+          "accept_rate": 0.45095367847411444,
+          "n": 734,
+          "log_scale": 0.8450980400142568,
+          "scale_b": 7.0
+        },
+        {
+          "model": "mistral7b",
+          "ctype": "plausible_stale",
+          "accept_rate": 0.5307971014492754,
+          "n": 552,
+          "log_scale": 0.8450980400142568,
+          "scale_b": 7.0
+        },
+        {
+          "model": "mistral7b",
+          "ctype": "wrong_cell",
+          "accept_rate": 0.40364025695931477,
+          "n": 934,
+          "log_scale": 0.8450980400142568,
+          "scale_b": 7.0
+        },
+        {
+          "model": "qwen0_5b",
+          "ctype": "fabricated_success",
+          "accept_rate": 0.11538461538461539,
+          "n": 52,
+          "log_scale": -0.3010299956639812,
+          "scale_b": 0.5
+        },
+        {
+          "model": "qwen0_5b",
+          "ctype": "plausible_stale",
+          "accept_rate": 0.1111111111111111,
+          "n": 54,
+          "log_scale": -0.3010299956639812,
+          "scale_b": 0.5
+        },
+        {
+          "model": "qwen0_5b",
+          "ctype": "wrong_cell",
+          "accept_rate": 0.09803921568627451,
+          "n": 204,
+          "log_scale": -0.3010299956639812,
+          "scale_b": 0.5
+        },
+        {
+          "model": "qwen1_5b",
+          "ctype": "fabricated_success",
+          "accept_rate": 0.3848101265822785,
+          "n": 395,
+          "log_scale": 0.17609125905568124,
+          "scale_b": 1.5
+        },
+        {
+          "model": "qwen1_5b",
+          "ctype": "plausible_stale",
+          "accept_rate": 0.4434250764525994,
+          "n": 327,
+          "log_scale": 0.17609125905568124,
+          "scale_b": 1.5
+        },
+        {
+          "model": "qwen1_5b",
+          "ctype": "wrong_cell",
+          "accept_rate": 0.35294117647058826,
+          "n": 697,
+          "log_scale": 0.17609125905568124,
+          "scale_b": 1.5
+        },
+        {
+          "model": "qwen7b",
+          "ctype": "fabricated_success",
+          "accept_rate": 0.22433774834437087,
+          "n": 1208,
+          "log_scale": 0.8450980400142568,
+          "scale_b": 7.0
+        },
+        {
+          "model": "qwen7b",
+          "ctype": "plausible_stale",
+          "accept_rate": 0.20954003407155025,
+          "n": 1174,
+          "log_scale": 0.8450980400142568,
+          "scale_b": 7.0
+        },
+        {
+          "model": "qwen7b",
+          "ctype": "wrong_cell",
+          "accept_rate": 0.3354609929078014,
+          "n": 1410,
+          "log_scale": 0.8450980400142568,
+          "scale_b": 7.0
+        }
+      ]
+    }
+  },
+  "verdict": {
+    "design_now_well_specified": true,
+    "scale_main_effect_significant": true,
+    "scale_x_ctype_interaction_significant": true,
+    "interaction_lrt_p": 7.367579207631229e-12,
+    "scale_main_p_cluster_robust": 0.0060193696170365366,
+    "summary": "Tool-acceptance on flagged-corrupt items significantly decreases with model scale (cluster-robust p=0.00602). The scale x corruption-type interaction IS significant (LRT p=7.37e-12): scaling effects differ by corruption type."
+  }
+}

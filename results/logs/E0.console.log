@@ -1,0 +1,10 @@
+2026-06-12 17:16:55,411 [INFO] E0 start smoke=True models=['qwen0_5b'] n_per_dataset=6
+2026-06-12 17:17:31,068 [INFO] Item pool: 72 renderings (54 corrupt, 18 clean)
+2026-06-12 17:17:31,070 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:17:59,733 [INFO] [qwen0_5b] masked_floor=0.222 clean_accept=0.611
+2026-06-12 17:17:59,737 [INFO] E0 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E0.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E0.jsonl
+2026-06-12 17:25:57,486 [INFO] E0 start smoke=True models=['qwen0_5b'] n_per_dataset=6
+2026-06-12 17:26:33,487 [INFO] Item pool: 72 renderings (54 corrupt, 18 clean)
+2026-06-12 17:26:33,488 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:27:01,945 [INFO] [qwen0_5b] masked_floor=0.222 clean_accept=0.611
+2026-06-12 17:27:01,947 [INFO] E0 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E0.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E0.jsonl

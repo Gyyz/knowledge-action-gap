@@ -1,0 +1,337 @@
+2026-06-12 17:14:13,332 [INFO] E5 start smoke=True models=['qwen0_5b']
+2026-06-12 17:14:47,975 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:14:50,647 [INFO] [qwen0_5b] layers=24 probing [1, 8, 16, 23]
+2026-06-12 17:15:20,549 [INFO] [qwen0_5b/last] done 4 layers
+2026-06-12 17:15:20,582 [INFO] E5 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E5.jsonl
+2026-06-12 17:23:03,261 [INFO] E5 start smoke=True models=['qwen0_5b']
+2026-06-12 17:23:39,833 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:23:42,132 [INFO] [qwen0_5b] layers=24 probing [1, 8, 16, 23]
+2026-06-12 17:24:13,100 [INFO] [qwen0_5b/last] done 4 layers
+2026-06-12 17:24:13,123 [INFO] E5 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E5.jsonl
+2026-06-12 17:32:11,340 [INFO] E5 start smoke=True models=['qwen0_5b']
+2026-06-12 17:32:46,372 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:32:48,645 [INFO] [qwen0_5b] layers=24 probing [1, 8, 16, 23]
+2026-06-12 17:33:19,866 [INFO] [qwen0_5b/last] done 4 layers
+2026-06-12 17:33:19,888 [INFO] E5 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E5.jsonl
+2026-06-12 18:09:11,093 [INFO] E5 start smoke=False models=['llama8b', 'qwen7b', 'llama3b']
+2026-06-12 18:09:46,192 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-12 18:10:00,650 [INFO] [llama8b] layers=32 probing [1, 4, 6, 9, 12, 15, 17, 20, 23, 26, 28, 31]
+2026-06-12 21:01:14,082 [INFO] E5 start smoke=False models=['llama8b', 'qwen7b', 'llama3b']
+2026-06-12 21:01:46,310 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-12 21:02:01,695 [INFO] [llama8b] layers=32 probing [1, 4, 6, 9, 12, 15, 17, 20, 23, 26, 28, 31]
+2026-06-13 23:46:45,136 [INFO] E5 start smoke=True models=['qwen0_5b']
+2026-06-13 23:47:17,566 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-13 23:47:19,684 [INFO] [qwen0_5b] layers=24 probing [1, 8, 16, 23] (max_probe_items=200, n_perm=30, n_boot_auroc=30)
+2026-06-13 23:47:37,729 [INFO] [qwen0_5b] behavioral labels done; capturing activations
+2026-06-13 23:47:38,703 [INFO] [qwen0_5b/last] captured 96 x 4 layer activations in 1.0s
+2026-06-13 23:47:38,978 [INFO] [qwen0_5b/last] layer 1 (1/4) auroc_full=0.650 auroc_gap=nan perm_p=0.968 (0.3s)
+2026-06-13 23:47:39,427 [INFO] [qwen0_5b/last] layer 8 (2/4) auroc_full=0.684 auroc_gap=nan perm_p=0.129 (0.4s)
+2026-06-13 23:47:40,181 [INFO] [qwen0_5b/last] layer 16 (3/4) auroc_full=0.631 auroc_gap=nan perm_p=0.29 (0.8s)
+2026-06-13 23:47:41,381 [INFO] [qwen0_5b/last] layer 23 (4/4) auroc_full=0.551 auroc_gap=nan perm_p=0.387 (1.2s)
+2026-06-13 23:47:41,381 [INFO] [qwen0_5b/last] done 4 layers
+2026-06-13 23:47:41,508 [INFO] [qwen0_5b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5__e5verify.json
+2026-06-13 23:47:41,508 [INFO] E5 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-13 23:48:02,225 [INFO] E5 start smoke=False models=['qwen0_5b']
+2026-06-13 23:48:35,367 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-13 23:48:37,488 [INFO] [qwen0_5b] layers=24 probing [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23] (max_probe_items=2000, n_perm=200, n_boot_auroc=200)
+2026-06-13 23:49:35,156 [INFO] [qwen0_5b] behavioral labels done; capturing activations
+2026-06-13 23:49:38,801 [INFO] [qwen0_5b/last] captured 478 x 12 layer activations in 3.6s
+2026-06-13 23:49:42,552 [INFO] [qwen0_5b/last] layer 1 (1/12) auroc_full=0.772 auroc_gap=0.725 perm_p=0.00498 (3.7s)
+2026-06-13 23:49:47,758 [INFO] [qwen0_5b/last] layer 3 (2/12) auroc_full=0.779 auroc_gap=0.858 perm_p=0.00498 (5.2s)
+2026-06-13 23:49:53,993 [INFO] [qwen0_5b/last] layer 5 (3/12) auroc_full=0.769 auroc_gap=0.742 perm_p=0.00498 (6.2s)
+2026-06-13 23:49:58,261 [INFO] [qwen0_5b/last] layer 7 (4/12) auroc_full=0.770 auroc_gap=0.683 perm_p=0.00498 (4.3s)
+2026-06-13 23:50:06,617 [INFO] [qwen0_5b/last] layer 9 (5/12) auroc_full=0.793 auroc_gap=0.683 perm_p=0.00498 (8.4s)
+2026-06-13 23:50:14,501 [INFO] [qwen0_5b/last] layer 11 (6/12) auroc_full=0.811 auroc_gap=0.642 perm_p=0.00498 (7.9s)
+2026-06-13 23:50:22,470 [INFO] [qwen0_5b/last] layer 13 (7/12) auroc_full=0.828 auroc_gap=0.867 perm_p=0.00498 (8.0s)
+2026-06-13 23:50:29,674 [INFO] [qwen0_5b/last] layer 15 (8/12) auroc_full=0.827 auroc_gap=0.942 perm_p=0.00498 (7.2s)
+2026-06-13 23:50:36,435 [INFO] [qwen0_5b/last] layer 17 (9/12) auroc_full=0.817 auroc_gap=0.967 perm_p=0.00498 (6.8s)
+2026-06-13 23:50:44,777 [INFO] [qwen0_5b/last] layer 19 (10/12) auroc_full=0.821 auroc_gap=0.908 perm_p=0.00498 (8.3s)
+2026-06-13 23:50:56,853 [INFO] [qwen0_5b/last] layer 21 (11/12) auroc_full=0.768 auroc_gap=0.850 perm_p=0.00498 (12.1s)
+2026-06-13 23:51:07,867 [INFO] [qwen0_5b/last] layer 23 (12/12) auroc_full=0.714 auroc_gap=0.850 perm_p=0.00498 (11.0s)
+2026-06-13 23:51:07,867 [INFO] [qwen0_5b/last] done 12 layers
+2026-06-13 23:51:11,496 [INFO] [qwen0_5b/mean] captured 478 x 12 layer activations in 3.6s
+2026-06-13 23:51:14,202 [INFO] [qwen0_5b/mean] layer 1 (1/12) auroc_full=0.578 auroc_gap=0.592 perm_p=0.224 (2.7s)
+2026-06-13 23:51:19,061 [INFO] [qwen0_5b/mean] layer 3 (2/12) auroc_full=0.624 auroc_gap=0.500 perm_p=0.0846 (4.9s)
+2026-06-13 23:51:24,505 [INFO] [qwen0_5b/mean] layer 5 (3/12) auroc_full=0.617 auroc_gap=0.500 perm_p=0.0448 (5.4s)
+2026-06-13 23:51:30,169 [INFO] [qwen0_5b/mean] layer 7 (4/12) auroc_full=0.626 auroc_gap=0.533 perm_p=0.0149 (5.7s)
+2026-06-13 23:51:36,233 [INFO] [qwen0_5b/mean] layer 9 (5/12) auroc_full=0.636 auroc_gap=0.533 perm_p=0.00995 (6.1s)
+2026-06-13 23:51:42,245 [INFO] [qwen0_5b/mean] layer 11 (6/12) auroc_full=0.649 auroc_gap=0.467 perm_p=0.0199 (6.0s)
+2026-06-13 23:51:48,749 [INFO] [qwen0_5b/mean] layer 13 (7/12) auroc_full=0.654 auroc_gap=0.492 perm_p=0.00498 (6.5s)
+2026-06-13 23:51:53,626 [INFO] [qwen0_5b/mean] layer 15 (8/12) auroc_full=0.644 auroc_gap=0.483 perm_p=0.0249 (4.9s)
+2026-06-13 23:51:59,547 [INFO] [qwen0_5b/mean] layer 17 (9/12) auroc_full=0.640 auroc_gap=0.517 perm_p=0.0697 (5.9s)
+2026-06-13 23:52:06,515 [INFO] [qwen0_5b/mean] layer 19 (10/12) auroc_full=0.619 auroc_gap=0.525 perm_p=0.00498 (7.0s)
+2026-06-13 23:52:16,011 [INFO] [qwen0_5b/mean] layer 21 (11/12) auroc_full=0.500 auroc_gap=0.508 perm_p=0.453 (9.5s)
+2026-06-13 23:52:22,695 [INFO] [qwen0_5b/mean] layer 23 (12/12) auroc_full=0.462 auroc_gap=0.642 perm_p=0.955 (6.7s)
+2026-06-13 23:52:22,695 [INFO] [qwen0_5b/mean] done 12 layers
+2026-06-13 23:52:22,884 [INFO] [qwen0_5b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5__e5verify.json
+2026-06-13 23:52:22,884 [INFO] E5 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 00:09:47,449 [INFO] E5 start smoke=False models=['llama8b']
+2026-06-14 00:09:47,828 [INFO] E5 start smoke=False models=['qwen7b']
+2026-06-14 00:09:48,296 [INFO] E5 start smoke=False models=['llama3b']
+2026-06-14 00:10:19,982 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-14 00:10:20,020 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+2026-06-14 00:10:20,868 [INFO] Loading model llama3b (meta-llama/Llama-3.2-3B-Instruct)
+2026-06-14 00:10:37,485 [INFO] [llama3b] layers=28 probing [1, 3, 6, 8, 10, 13, 15, 18, 20, 22, 25, 27] (max_probe_items=2000, n_perm=200, n_boot_auroc=200)
+2026-06-14 00:10:40,144 [INFO] [qwen7b] layers=28 probing [1, 3, 6, 8, 10, 13, 15, 18, 20, 22, 25, 27] (max_probe_items=2000, n_perm=200, n_boot_auroc=200)
+2026-06-14 00:10:40,657 [INFO] [llama8b] layers=32 probing [1, 4, 6, 9, 12, 15, 17, 20, 23, 26, 28, 31] (max_probe_items=2000, n_perm=200, n_boot_auroc=200)
+2026-06-14 01:05:34,370 [INFO] [llama3b] behavioral labels done; capturing activations
+2026-06-14 01:09:48,485 [INFO] [llama3b/last] captured 6872 x 12 layer activations in 253.5s
+2026-06-14 01:10:28,412 [INFO] [llama3b/last] layer 1 (1/12) auroc_full=0.839 auroc_gap=0.907 perm_p=0.00498 (39.9s)
+2026-06-14 01:11:11,983 [INFO] [qwen7b] behavioral labels done; capturing activations
+2026-06-14 01:11:16,425 [INFO] [llama3b/last] layer 3 (2/12) auroc_full=0.852 auroc_gap=0.919 perm_p=0.00498 (48.0s)
+2026-06-14 01:12:41,425 [INFO] [llama3b/last] layer 6 (3/12) auroc_full=0.863 auroc_gap=0.926 perm_p=0.00498 (85.0s)
+2026-06-14 01:14:17,825 [INFO] [llama3b/last] layer 8 (4/12) auroc_full=0.868 auroc_gap=0.928 perm_p=0.00498 (96.4s)
+2026-06-14 01:16:12,647 [INFO] [llama3b/last] layer 10 (5/12) auroc_full=0.876 auroc_gap=0.938 perm_p=0.00498 (114.8s)
+2026-06-14 01:17:39,574 [INFO] [llama8b] behavioral labels done; capturing activations
+2026-06-14 01:18:19,351 [INFO] [qwen7b/last] captured 6872 x 12 layer activations in 426.8s
+2026-06-14 01:18:43,855 [INFO] [llama3b/last] layer 13 (6/12) auroc_full=0.856 auroc_gap=0.931 perm_p=0.00498 (151.2s)
+2026-06-14 01:21:40,792 [INFO] [llama3b/last] layer 15 (7/12) auroc_full=0.822 auroc_gap=0.924 perm_p=0.00498 (176.9s)
+2026-06-14 01:22:08,907 [INFO] [qwen7b/last] layer 1 (1/12) auroc_full=0.857 auroc_gap=0.914 perm_p=0.00498 (229.6s)
+2026-06-14 01:24:04,460 [INFO] [llama3b/last] layer 18 (8/12) auroc_full=0.804 auroc_gap=0.920 perm_p=0.00498 (143.7s)
+2026-06-14 01:25:58,618 [INFO] [llama8b/last] captured 6872 x 12 layer activations in 498.5s
+2026-06-14 01:26:14,702 [INFO] [llama3b/last] layer 20 (9/12) auroc_full=0.796 auroc_gap=0.921 perm_p=0.00498 (130.2s)
+2026-06-14 01:26:40,058 [INFO] [llama8b/last] layer 1 (1/12) auroc_full=0.820 auroc_gap=0.900 perm_p=0.00498 (41.4s)
+2026-06-14 01:27:05,687 [INFO] [qwen7b/last] layer 3 (2/12) auroc_full=0.860 auroc_gap=0.921 perm_p=0.00498 (296.8s)
+2026-06-14 01:27:50,854 [INFO] [llama8b/last] layer 4 (2/12) auroc_full=0.861 auroc_gap=0.911 perm_p=0.00498 (70.8s)
+2026-06-14 01:28:23,236 [INFO] [llama3b/last] layer 22 (10/12) auroc_full=0.785 auroc_gap=0.917 perm_p=0.00498 (128.5s)
+2026-06-14 01:29:22,021 [INFO] [llama8b/last] layer 6 (3/12) auroc_full=0.863 auroc_gap=0.913 perm_p=0.00498 (91.2s)
+2026-06-14 01:31:04,016 [INFO] [llama3b/last] layer 25 (11/12) auroc_full=0.786 auroc_gap=0.916 perm_p=0.00498 (160.8s)
+2026-06-14 01:31:27,216 [INFO] [llama8b/last] layer 9 (4/12) auroc_full=0.874 auroc_gap=0.920 perm_p=0.00498 (125.2s)
+2026-06-14 01:32:18,018 [INFO] [qwen7b/last] layer 6 (3/12) auroc_full=0.867 auroc_gap=0.923 perm_p=0.00498 (312.3s)
+2026-06-14 01:33:46,911 [INFO] [llama3b/last] layer 27 (12/12) auroc_full=0.778 auroc_gap=0.911 perm_p=0.00498 (162.9s)
+2026-06-14 01:33:46,911 [INFO] [llama3b/last] done 12 layers
+2026-06-14 01:33:54,465 [INFO] [llama8b/last] layer 12 (5/12) auroc_full=0.887 auroc_gap=0.928 perm_p=0.00498 (147.2s)
+2026-06-14 01:35:56,184 [INFO] [qwen7b/last] layer 8 (4/12) auroc_full=0.874 auroc_gap=0.921 perm_p=0.00498 (218.2s)
+2026-06-14 01:37:25,939 [INFO] [llama8b/last] layer 15 (6/12) auroc_full=0.864 auroc_gap=0.927 perm_p=0.00498 (211.5s)
+2026-06-14 01:38:00,816 [INFO] [llama3b/mean] captured 6872 x 12 layer activations in 253.9s
+2026-06-14 01:38:50,591 [INFO] [llama3b/mean] layer 1 (1/12) auroc_full=0.696 auroc_gap=0.839 perm_p=0.00498 (49.8s)
+2026-06-14 01:39:45,028 [INFO] [llama3b/mean] layer 3 (2/12) auroc_full=0.716 auroc_gap=0.844 perm_p=0.00498 (54.4s)
+2026-06-14 01:40:18,192 [INFO] [qwen7b/last] layer 10 (5/12) auroc_full=0.881 auroc_gap=0.923 perm_p=0.00498 (262.0s)
+2026-06-14 01:40:53,080 [INFO] [llama3b/mean] layer 6 (3/12) auroc_full=0.730 auroc_gap=0.870 perm_p=0.00498 (68.1s)
+2026-06-14 01:41:47,116 [INFO] [llama8b/last] layer 17 (7/12) auroc_full=0.856 auroc_gap=0.927 perm_p=0.00498 (261.2s)
+2026-06-14 01:42:12,005 [INFO] [llama3b/mean] layer 8 (4/12) auroc_full=0.735 auroc_gap=0.878 perm_p=0.00498 (78.9s)
+2026-06-14 01:43:33,159 [INFO] [llama3b/mean] layer 10 (5/12) auroc_full=0.737 auroc_gap=0.881 perm_p=0.00498 (81.2s)
+2026-06-14 01:44:42,015 [INFO] [llama3b/mean] layer 13 (6/12) auroc_full=0.737 auroc_gap=0.867 perm_p=0.00498 (68.9s)
+2026-06-14 01:45:20,275 [INFO] [llama8b/last] layer 20 (8/12) auroc_full=0.842 auroc_gap=0.927 perm_p=0.00498 (213.2s)
+2026-06-14 01:45:21,731 [INFO] [qwen7b/last] layer 13 (6/12) auroc_full=0.893 auroc_gap=0.933 perm_p=0.00498 (303.5s)
+2026-06-14 01:45:58,613 [INFO] [llama3b/mean] layer 15 (7/12) auroc_full=0.729 auroc_gap=0.875 perm_p=0.00498 (76.6s)
+2026-06-14 01:46:59,243 [INFO] [llama3b/mean] layer 18 (8/12) auroc_full=0.723 auroc_gap=0.847 perm_p=0.00498 (60.6s)
+2026-06-14 01:48:08,332 [INFO] [llama3b/mean] layer 20 (9/12) auroc_full=0.716 auroc_gap=0.854 perm_p=0.00498 (69.1s)
+2026-06-14 01:48:30,024 [INFO] [llama8b/last] layer 23 (9/12) auroc_full=0.829 auroc_gap=0.927 perm_p=0.00498 (189.7s)
+2026-06-14 01:49:22,829 [INFO] [llama3b/mean] layer 22 (10/12) auroc_full=0.716 auroc_gap=0.861 perm_p=0.00498 (74.5s)
+2026-06-14 01:50:49,010 [INFO] [llama3b/mean] layer 25 (11/12) auroc_full=0.704 auroc_gap=0.868 perm_p=0.00498 (86.2s)
+2026-06-14 01:50:52,136 [INFO] [qwen7b/last] layer 15 (7/12) auroc_full=0.896 auroc_gap=0.939 perm_p=0.00498 (330.4s)
+2026-06-14 01:52:28,591 [INFO] [llama3b/mean] layer 27 (12/12) auroc_full=0.683 auroc_gap=0.874 perm_p=0.00498 (99.6s)
+2026-06-14 01:52:28,591 [INFO] [llama3b/mean] done 12 layers
+2026-06-14 01:52:29,093 [INFO] [llama3b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5__llama3b.json
+2026-06-14 01:52:29,093 [INFO] E5 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 01:52:29,179 [INFO] [llama8b/last] layer 26 (10/12) auroc_full=0.824 auroc_gap=0.924 perm_p=0.00498 (239.2s)
+2026-06-14 01:55:10,956 [INFO] [qwen7b/last] layer 18 (8/12) auroc_full=0.893 auroc_gap=0.951 perm_p=0.00498 (258.8s)
+2026-06-14 01:56:57,791 [INFO] [llama8b/last] layer 28 (11/12) auroc_full=0.819 auroc_gap=0.918 perm_p=0.00498 (268.6s)
+2026-06-14 02:00:17,843 [INFO] [qwen7b/last] layer 20 (9/12) auroc_full=0.887 auroc_gap=0.949 perm_p=0.00498 (306.9s)
+2026-06-14 02:02:27,633 [INFO] [llama8b/last] layer 31 (12/12) auroc_full=0.798 auroc_gap=0.913 perm_p=0.00498 (329.8s)
+2026-06-14 02:02:27,633 [INFO] [llama8b/last] done 12 layers
+2026-06-14 02:06:02,659 [INFO] [qwen7b/last] layer 22 (10/12) auroc_full=0.873 auroc_gap=0.942 perm_p=0.00498 (344.8s)
+2026-06-14 02:10:46,265 [INFO] [llama8b/mean] captured 6872 x 12 layer activations in 498.6s
+2026-06-14 02:11:35,450 [INFO] [llama8b/mean] layer 1 (1/12) auroc_full=0.664 auroc_gap=0.810 perm_p=0.00498 (49.2s)
+2026-06-14 02:12:33,309 [INFO] [qwen7b/last] layer 25 (11/12) auroc_full=0.851 auroc_gap=0.936 perm_p=0.00498 (390.6s)
+2026-06-14 02:12:44,075 [INFO] [llama8b/mean] layer 4 (2/12) auroc_full=0.715 auroc_gap=0.871 perm_p=0.00498 (68.6s)
+2026-06-14 02:13:50,970 [INFO] [llama8b/mean] layer 6 (3/12) auroc_full=0.726 auroc_gap=0.857 perm_p=0.00498 (66.9s)
+2026-06-14 02:15:11,951 [INFO] [llama8b/mean] layer 9 (4/12) auroc_full=0.733 auroc_gap=0.873 perm_p=0.00498 (81.0s)
+2026-06-14 02:16:49,089 [INFO] [llama8b/mean] layer 12 (5/12) auroc_full=0.736 auroc_gap=0.879 perm_p=0.00498 (97.1s)
+2026-06-14 02:18:12,406 [INFO] [llama8b/mean] layer 15 (6/12) auroc_full=0.726 auroc_gap=0.863 perm_p=0.00498 (83.3s)
+2026-06-14 02:18:37,147 [INFO] [qwen7b/last] layer 27 (12/12) auroc_full=0.832 auroc_gap=0.933 perm_p=0.00498 (363.8s)
+2026-06-14 02:18:37,147 [INFO] [qwen7b/last] done 12 layers
+2026-06-14 02:19:53,203 [INFO] [llama8b/mean] layer 17 (7/12) auroc_full=0.724 auroc_gap=0.870 perm_p=0.00498 (100.8s)
+2026-06-14 02:21:07,384 [INFO] [llama8b/mean] layer 20 (8/12) auroc_full=0.720 auroc_gap=0.850 perm_p=0.00498 (74.2s)
+2026-06-14 02:22:49,759 [INFO] [llama8b/mean] layer 23 (9/12) auroc_full=0.709 auroc_gap=0.857 perm_p=0.00498 (102.4s)
+2026-06-14 02:24:58,176 [INFO] [llama8b/mean] layer 26 (10/12) auroc_full=0.704 auroc_gap=0.863 perm_p=0.00498 (128.4s)
+2026-06-14 02:25:43,540 [INFO] [qwen7b/mean] captured 6872 x 12 layer activations in 426.4s
+2026-06-14 02:27:24,512 [INFO] [llama8b/mean] layer 28 (11/12) auroc_full=0.694 auroc_gap=0.866 perm_p=0.00498 (146.3s)
+2026-06-14 02:27:51,558 [INFO] [qwen7b/mean] layer 1 (1/12) auroc_full=0.695 auroc_gap=0.853 perm_p=0.00498 (128.0s)
+2026-06-14 02:30:18,768 [INFO] [llama8b/mean] layer 31 (12/12) auroc_full=0.664 auroc_gap=0.869 perm_p=0.00498 (174.3s)
+2026-06-14 02:30:18,769 [INFO] [llama8b/mean] done 12 layers
+2026-06-14 02:30:19,256 [INFO] [llama8b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5__llama8b.json
+2026-06-14 02:30:19,256 [INFO] E5 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 02:32:40,201 [INFO] [qwen7b/mean] layer 3 (2/12) auroc_full=0.707 auroc_gap=0.852 perm_p=0.00498 (288.6s)
+2026-06-14 02:38:22,360 [INFO] [qwen7b/mean] layer 6 (3/12) auroc_full=0.719 auroc_gap=0.869 perm_p=0.00498 (342.2s)
+2026-06-14 02:44:16,701 [INFO] [qwen7b/mean] layer 8 (4/12) auroc_full=0.708 auroc_gap=0.873 perm_p=0.00498 (354.3s)
+2026-06-14 02:50:45,418 [INFO] [qwen7b/mean] layer 10 (5/12) auroc_full=0.699 auroc_gap=0.872 perm_p=0.00498 (388.7s)
+2026-06-14 02:57:34,620 [INFO] [qwen7b/mean] layer 13 (6/12) auroc_full=0.701 auroc_gap=0.875 perm_p=0.00498 (409.2s)
+2026-06-14 03:04:31,215 [INFO] [qwen7b/mean] layer 15 (7/12) auroc_full=0.710 auroc_gap=0.879 perm_p=0.00498 (416.6s)
+2026-06-14 03:12:23,861 [INFO] [qwen7b/mean] layer 18 (8/12) auroc_full=0.739 auroc_gap=0.903 perm_p=0.00498 (472.6s)
+2026-06-14 03:20:15,595 [INFO] [qwen7b/mean] layer 20 (9/12) auroc_full=0.748 auroc_gap=0.904 perm_p=0.00498 (471.7s)
+2026-06-14 03:28:14,770 [INFO] [qwen7b/mean] layer 22 (10/12) auroc_full=0.735 auroc_gap=0.893 perm_p=0.00498 (479.2s)
+2026-06-14 03:36:27,739 [INFO] [qwen7b/mean] layer 25 (11/12) auroc_full=0.721 auroc_gap=0.890 perm_p=0.00498 (493.0s)
+2026-06-14 03:42:53,078 [INFO] [qwen7b/mean] layer 27 (12/12) auroc_full=0.722 auroc_gap=0.882 perm_p=0.00498 (385.3s)
+2026-06-14 03:42:53,078 [INFO] [qwen7b/mean] done 12 layers
+2026-06-14 03:42:53,585 [INFO] [qwen7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5__qwen7b.json
+2026-06-14 03:42:53,585 [INFO] E5 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 03:43:16,740 [INFO] E5 --merge: assembling canonical results/E5.json from shards
+2026-06-14 03:43:16,740 [INFO] merge: 3 shard(s): ['E5__llama3b.json', 'E5__llama8b.json', 'E5__qwen7b.json']
+2026-06-14 03:43:16,740 [INFO] merge: E5__llama3b.json -> +24 cells (of 24), models=['llama3b']
+2026-06-14 03:43:16,741 [INFO] merge: E5__llama8b.json -> +24 cells (of 24), models=['llama8b']
+2026-06-14 03:43:16,741 [INFO] merge: E5__qwen7b.json -> +24 cells (of 24), models=['qwen7b']
+2026-06-14 03:43:16,741 [INFO] merge: preserved existing canonical raw -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E5__existing.jsonl
+2026-06-14 03:43:16,918 [INFO] merge: concatenated 4 raw shard(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E5.jsonl (41424 lines)
+2026-06-14 03:43:16,951 [INFO] merge done: 72 cells from 3 model(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json (failed_models=[])
+2026-06-14 11:16:31,691 [INFO] E5 start smoke=True models=['qwen0_5b']
+2026-06-14 11:17:04,516 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-14 11:17:07,438 [INFO] [qwen0_5b] layers=24 probing [1, 8, 16, 23] (max_probe_items=200, n_perm=30, n_boot_auroc=30)
+2026-06-14 11:17:30,801 [INFO] [qwen0_5b] behavioral labels done; capturing activations
+2026-06-14 11:17:33,070 [INFO] [qwen0_5b/last] captured 96 x 4 layer activations in 2.3s
+2026-06-14 11:17:33,146 [INFO] [qwen0_5b/last] layer 1 (1/4) auroc_full=0.722 auroc_gap=nan spec=0.375 perm_p=0.5 (0.1s)
+2026-06-14 11:17:33,275 [INFO] [qwen0_5b/last] layer 8 (2/4) auroc_full=0.762 auroc_gap=nan spec=0.457 perm_p=0.5 (0.1s)
+2026-06-14 11:17:33,450 [INFO] [qwen0_5b/last] layer 16 (3/4) auroc_full=0.785 auroc_gap=nan spec=0.469 perm_p=0.5 (0.2s)
+2026-06-14 11:17:33,819 [INFO] [qwen0_5b/last] layer 23 (4/4) auroc_full=0.757 auroc_gap=nan spec=0.723 perm_p=0.5 (0.4s)
+2026-06-14 11:17:33,819 [INFO] [qwen0_5b/last] done 4 layers
+2026-06-14 11:17:33,955 [INFO] [qwen0_5b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 11:17:33,955 [INFO] E5 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 11:19:03,736 [INFO] E5 start smoke=True models=['qwen0_5b']
+2026-06-14 11:19:35,537 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-14 11:19:38,490 [INFO] [qwen0_5b] layers=24 probing [1, 8, 16, 23] (max_probe_items=200, n_perm=30, n_boot_auroc=30)
+2026-06-14 11:20:02,316 [INFO] [qwen0_5b] behavioral labels done; capturing activations
+2026-06-14 11:20:03,361 [INFO] [qwen0_5b/last] captured 96 x 4 layer activations in 1.0s
+2026-06-14 11:20:03,429 [INFO] [qwen0_5b/last] layer 1 (1/4) auroc_full=0.722 auroc_gap=nan spec=0.375 perm_p=0.5 (0.1s)
+2026-06-14 11:20:03,537 [INFO] [qwen0_5b/last] layer 8 (2/4) auroc_full=0.762 auroc_gap=nan spec=0.457 perm_p=0.5 (0.1s)
+2026-06-14 11:20:03,682 [INFO] [qwen0_5b/last] layer 16 (3/4) auroc_full=0.785 auroc_gap=nan spec=0.469 perm_p=0.5 (0.1s)
+2026-06-14 11:20:03,967 [INFO] [qwen0_5b/last] layer 23 (4/4) auroc_full=0.757 auroc_gap=nan spec=0.723 perm_p=0.5 (0.3s)
+2026-06-14 11:20:03,968 [INFO] [qwen0_5b/last] done 4 layers
+2026-06-14 11:20:04,084 [INFO] [qwen0_5b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 11:20:04,085 [INFO] E5 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 11:20:16,343 [INFO] E5 start smoke=False models=['qwen0_5b']
+2026-06-14 11:20:48,181 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-14 11:20:51,178 [INFO] [qwen0_5b] layers=24 probing [1, 8, 16, 23] (max_probe_items=2000, n_perm=100, n_boot_auroc=300)
+2026-06-14 11:22:20,454 [INFO] [qwen0_5b] behavioral labels done; capturing activations
+2026-06-14 11:22:25,936 [INFO] [qwen0_5b/last] captured 718 x 4 layer activations in 5.4s
+2026-06-14 11:22:26,735 [INFO] [qwen0_5b/last] layer 1 (1/4) auroc_full=0.754 auroc_gap=0.493 spec=0.486 perm_p=0.5 (0.8s)
+2026-06-14 11:22:27,939 [INFO] [qwen0_5b/last] layer 8 (2/4) auroc_full=0.817 auroc_gap=0.609 spec=0.642 perm_p=0.5 (1.2s)
+2026-06-14 11:22:29,153 [INFO] [qwen0_5b/last] layer 16 (3/4) auroc_full=0.874 auroc_gap=0.819 spec=0.565 perm_p=0.5 (1.2s)
+2026-06-14 11:22:31,209 [INFO] [qwen0_5b/last] layer 23 (4/4) auroc_full=0.830 auroc_gap=0.767 spec=0.484 perm_p=0.5 (2.1s)
+2026-06-14 11:22:31,209 [INFO] [qwen0_5b/last] done 4 layers
+2026-06-14 11:22:31,400 [INFO] [qwen0_5b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 11:22:31,400 [INFO] E5 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 11:22:56,373 [INFO] E5 start smoke=False models=['llama8b', 'qwen7b', 'llama3b']
+2026-06-14 11:23:28,659 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-14 11:23:35,909 [INFO] [llama8b] layers=32 probing [1, 4, 6, 9, 12, 15, 17, 20, 23, 26, 28, 31] (max_probe_items=2000, n_perm=200, n_boot_auroc=200)
+2026-06-14 12:33:01,493 [INFO] [llama8b] behavioral labels done; capturing activations
+2026-06-14 12:41:28,333 [INFO] [llama8b/last] captured 6872 x 12 layer activations in 506.3s
+2026-06-14 12:41:34,606 [INFO] [llama8b/last] layer 1 (1/12) auroc_full=0.817 auroc_gap=0.897 spec=0.517 perm_p=0.5 (6.2s)
+2026-06-14 12:41:44,058 [INFO] [llama8b/last] layer 4 (2/12) auroc_full=0.878 auroc_gap=0.911 spec=0.518 perm_p=0.5 (9.5s)
+2026-06-14 12:41:54,184 [INFO] [llama8b/last] layer 6 (3/12) auroc_full=0.889 auroc_gap=0.914 spec=0.498 perm_p=0.5 (10.1s)
+2026-06-14 12:42:06,817 [INFO] [llama8b/last] layer 9 (4/12) auroc_full=0.900 auroc_gap=0.921 spec=0.484 perm_p=0.5 (12.6s)
+2026-06-14 12:42:23,114 [INFO] [llama8b/last] layer 12 (5/12) auroc_full=0.911 auroc_gap=0.937 spec=0.519 perm_p=0.5 (16.3s)
+2026-06-14 12:42:45,529 [INFO] [llama8b/last] layer 15 (6/12) auroc_full=0.897 auroc_gap=0.940 spec=0.489 perm_p=0.5 (22.4s)
+2026-06-14 12:43:12,408 [INFO] [llama8b/last] layer 17 (7/12) auroc_full=0.892 auroc_gap=0.939 spec=0.492 perm_p=0.5 (26.9s)
+2026-06-14 12:43:47,392 [INFO] [llama8b/last] layer 20 (8/12) auroc_full=0.880 auroc_gap=0.936 spec=0.497 perm_p=0.5 (35.0s)
+2026-06-14 12:44:22,770 [INFO] [llama8b/last] layer 23 (9/12) auroc_full=0.877 auroc_gap=0.935 spec=0.512 perm_p=0.5 (35.4s)
+2026-06-14 12:44:59,559 [INFO] E5 start smoke=False models=['qwen0_5b']
+2026-06-14 12:45:34,870 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-14 12:45:37,122 [INFO] [qwen0_5b] layers=24 probing [1, 8, 16, 23] (max_probe_items=2000, n_perm=100, n_boot_auroc=300)
+2026-06-14 12:47:06,831 [INFO] [qwen0_5b] behavioral labels done; capturing activations
+2026-06-14 12:47:12,300 [INFO] [qwen0_5b/last] captured 718 x 4 layer activations in 5.4s
+2026-06-14 12:47:13,126 [INFO] [qwen0_5b/last] layer 1 (1/4) auroc_full=0.754 auroc_gap=0.493 randcorrupt=nan spec=0.486 perm_p=0.5 (0.8s)
+2026-06-14 12:47:14,366 [INFO] [qwen0_5b/last] layer 8 (2/4) auroc_full=0.817 auroc_gap=0.609 randcorrupt=nan spec=0.642 perm_p=0.5 (1.2s)
+2026-06-14 12:47:15,590 [INFO] [qwen0_5b/last] layer 16 (3/4) auroc_full=0.874 auroc_gap=0.819 randcorrupt=nan spec=0.565 perm_p=0.5 (1.2s)
+2026-06-14 12:47:17,696 [INFO] [qwen0_5b/last] layer 23 (4/4) auroc_full=0.830 auroc_gap=0.767 randcorrupt=nan spec=0.484 perm_p=0.5 (2.1s)
+2026-06-14 12:47:17,696 [INFO] [qwen0_5b/last] done 4 layers
+2026-06-14 12:47:17,929 [INFO] [qwen0_5b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 12:47:17,929 [INFO] E5 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 12:47:49,801 [INFO] E5 start smoke=False models=['llama3b', 'qwen7b', 'llama8b']
+2026-06-14 12:48:22,549 [INFO] Loading model llama3b (meta-llama/Llama-3.2-3B-Instruct)
+2026-06-14 12:48:26,625 [INFO] [llama3b] layers=28 probing [1, 3, 6, 8, 10, 13, 15, 18, 20, 22, 25, 27] (max_probe_items=2000, n_perm=200, n_boot_auroc=200)
+2026-06-14 13:43:52,150 [INFO] [llama3b] behavioral labels done; capturing activations
+2026-06-14 13:48:01,690 [INFO] [llama3b/last] captured 6872 x 12 layer activations in 248.9s
+2026-06-14 13:48:08,919 [INFO] [llama3b/last] layer 1 (1/12) auroc_full=0.842 auroc_gap=0.898 randcorrupt=0.846 spec=0.493 perm_p=0.5 (7.2s)
+2026-06-14 13:48:16,709 [INFO] [llama3b/last] layer 3 (2/12) auroc_full=0.870 auroc_gap=0.916 randcorrupt=0.865 spec=0.531 perm_p=0.5 (7.8s)
+2026-06-14 13:48:28,923 [INFO] [llama3b/last] layer 6 (3/12) auroc_full=0.899 auroc_gap=0.929 randcorrupt=0.893 spec=0.484 perm_p=0.5 (12.2s)
+2026-06-14 13:48:41,341 [INFO] [llama3b/last] layer 8 (4/12) auroc_full=0.902 auroc_gap=0.930 randcorrupt=0.908 spec=0.509 perm_p=0.5 (12.4s)
+2026-06-14 13:48:56,071 [INFO] [llama3b/last] layer 10 (5/12) auroc_full=0.905 auroc_gap=0.937 randcorrupt=0.905 spec=0.489 perm_p=0.5 (14.7s)
+2026-06-14 13:49:16,231 [INFO] [llama3b/last] layer 13 (6/12) auroc_full=0.890 auroc_gap=0.939 randcorrupt=0.878 spec=0.481 perm_p=0.5 (20.2s)
+2026-06-14 13:49:35,193 [INFO] [llama3b/last] layer 15 (7/12) auroc_full=0.872 auroc_gap=0.939 randcorrupt=0.864 spec=0.498 perm_p=0.5 (19.0s)
+2026-06-14 13:49:57,438 [INFO] [llama3b/last] layer 18 (8/12) auroc_full=0.858 auroc_gap=0.937 randcorrupt=0.863 spec=0.491 perm_p=0.5 (22.2s)
+2026-06-14 13:50:23,540 [INFO] [llama3b/last] layer 20 (9/12) auroc_full=0.854 auroc_gap=0.935 randcorrupt=0.850 spec=0.475 perm_p=0.5 (26.1s)
+2026-06-14 13:50:50,007 [INFO] [llama3b/last] layer 22 (10/12) auroc_full=0.851 auroc_gap=0.934 randcorrupt=0.834 spec=0.510 perm_p=0.5 (26.5s)
+2026-06-14 13:51:22,649 [INFO] [llama3b/last] layer 25 (11/12) auroc_full=0.846 auroc_gap=0.936 randcorrupt=0.836 spec=0.484 perm_p=0.5 (32.6s)
+2026-06-14 13:51:58,541 [INFO] [llama3b/last] layer 27 (12/12) auroc_full=0.841 auroc_gap=0.930 randcorrupt=0.833 spec=0.513 perm_p=0.5 (35.9s)
+2026-06-14 13:51:58,543 [INFO] [llama3b/last] done 12 layers
+2026-06-14 13:56:07,275 [INFO] [llama3b/mean] captured 6872 x 12 layer activations in 248.7s
+2026-06-14 13:56:15,188 [INFO] [llama3b/mean] layer 1 (1/12) auroc_full=0.713 auroc_gap=0.829 randcorrupt=0.707 spec=0.505 perm_p=0.5 (7.8s)
+2026-06-14 13:56:24,531 [INFO] [llama3b/mean] layer 3 (2/12) auroc_full=0.746 auroc_gap=0.867 randcorrupt=0.731 spec=0.524 perm_p=0.5 (9.3s)
+2026-06-14 13:56:36,722 [INFO] [llama3b/mean] layer 6 (3/12) auroc_full=0.775 auroc_gap=0.889 randcorrupt=0.764 spec=0.496 perm_p=0.5 (12.2s)
+2026-06-14 13:56:50,658 [INFO] [llama3b/mean] layer 8 (4/12) auroc_full=0.779 auroc_gap=0.898 randcorrupt=0.765 spec=0.528 perm_p=0.5 (13.9s)
+2026-06-14 13:57:04,733 [INFO] [llama3b/mean] layer 10 (5/12) auroc_full=0.785 auroc_gap=0.900 randcorrupt=0.769 spec=0.476 perm_p=0.5 (14.1s)
+2026-06-14 13:57:20,738 [INFO] [llama3b/mean] layer 13 (6/12) auroc_full=0.792 auroc_gap=0.905 randcorrupt=0.785 spec=0.471 perm_p=0.5 (16.0s)
+2026-06-14 13:57:37,910 [INFO] [llama3b/mean] layer 15 (7/12) auroc_full=0.796 auroc_gap=0.904 randcorrupt=0.769 spec=0.546 perm_p=0.5 (17.2s)
+2026-06-14 13:57:57,381 [INFO] [llama3b/mean] layer 18 (8/12) auroc_full=0.804 auroc_gap=0.906 randcorrupt=0.781 spec=0.450 perm_p=0.5 (19.5s)
+2026-06-14 13:58:20,817 [INFO] [llama3b/mean] layer 20 (9/12) auroc_full=0.803 auroc_gap=0.901 randcorrupt=0.772 spec=0.467 perm_p=0.5 (23.4s)
+2026-06-14 13:58:46,985 [INFO] [llama3b/mean] layer 22 (10/12) auroc_full=0.808 auroc_gap=0.903 randcorrupt=0.776 spec=0.494 perm_p=0.5 (26.2s)
+2026-06-14 13:59:18,565 [INFO] [llama3b/mean] layer 25 (11/12) auroc_full=0.809 auroc_gap=0.905 randcorrupt=0.799 spec=0.510 perm_p=0.5 (31.6s)
+2026-06-14 13:59:47,540 [INFO] [llama3b/mean] layer 27 (12/12) auroc_full=0.790 auroc_gap=0.899 randcorrupt=0.763 spec=0.539 perm_p=0.5 (29.0s)
+2026-06-14 13:59:47,540 [INFO] [llama3b/mean] done 12 layers
+2026-06-14 13:59:47,861 [INFO] [llama3b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 13:59:47,863 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+2026-06-14 13:59:55,152 [INFO] [qwen7b] layers=28 probing [1, 3, 6, 8, 10, 13, 15, 18, 20, 22, 25, 27] (max_probe_items=2000, n_perm=200, n_boot_auroc=200)
+2026-06-14 14:59:50,793 [INFO] [qwen7b] behavioral labels done; capturing activations
+2026-06-14 15:06:57,319 [INFO] [qwen7b/last] captured 6872 x 12 layer activations in 426.0s
+2026-06-14 15:07:22,207 [INFO] [qwen7b/last] layer 1 (1/12) auroc_full=0.885 auroc_gap=0.931 randcorrupt=0.880 spec=0.481 perm_p=0.5 (24.8s)
+2026-06-14 15:07:57,518 [INFO] [qwen7b/last] layer 3 (2/12) auroc_full=0.900 auroc_gap=0.940 randcorrupt=0.892 spec=0.537 perm_p=0.5 (35.3s)
+2026-06-14 15:08:59,954 [INFO] [qwen7b/last] layer 6 (3/12) auroc_full=0.905 auroc_gap=0.942 randcorrupt=0.901 spec=0.468 perm_p=0.5 (62.4s)
+2026-06-14 15:09:47,290 [INFO] [qwen7b/last] layer 8 (4/12) auroc_full=0.904 auroc_gap=0.941 randcorrupt=0.904 spec=0.509 perm_p=0.5 (47.3s)
+2026-06-14 15:10:42,792 [INFO] [qwen7b/last] layer 10 (5/12) auroc_full=0.908 auroc_gap=0.941 randcorrupt=0.911 spec=0.489 perm_p=0.5 (55.5s)
+2026-06-14 15:11:49,129 [INFO] [qwen7b/last] layer 13 (6/12) auroc_full=0.921 auroc_gap=0.946 randcorrupt=0.907 spec=0.471 perm_p=0.5 (66.3s)
+2026-06-14 15:12:59,547 [INFO] [qwen7b/last] layer 15 (7/12) auroc_full=0.927 auroc_gap=0.948 randcorrupt=0.914 spec=0.517 perm_p=0.5 (70.4s)
+2026-06-14 15:13:53,931 [INFO] [qwen7b/last] layer 18 (8/12) auroc_full=0.924 auroc_gap=0.957 randcorrupt=0.919 spec=0.498 perm_p=0.5 (54.4s)
+2026-06-14 15:15:07,935 [INFO] [qwen7b/last] layer 20 (9/12) auroc_full=0.916 auroc_gap=0.953 randcorrupt=0.919 spec=0.466 perm_p=0.5 (74.0s)
+2026-06-14 15:16:52,191 [INFO] [qwen7b/last] layer 22 (10/12) auroc_full=0.898 auroc_gap=0.948 randcorrupt=0.888 spec=0.482 perm_p=0.5 (104.3s)
+2026-06-14 15:19:04,270 [INFO] [qwen7b/last] layer 25 (11/12) auroc_full=0.888 auroc_gap=0.945 randcorrupt=0.898 spec=0.483 perm_p=0.5 (132.1s)
+2026-06-14 15:21:04,068 [INFO] [qwen7b/last] layer 27 (12/12) auroc_full=0.865 auroc_gap=0.938 randcorrupt=0.866 spec=0.503 perm_p=0.5 (119.8s)
+2026-06-14 15:21:04,068 [INFO] [qwen7b/last] done 12 layers
+2026-06-14 15:28:10,279 [INFO] [qwen7b/mean] captured 6872 x 12 layer activations in 426.2s
+2026-06-14 15:28:37,551 [INFO] [qwen7b/mean] layer 1 (1/12) auroc_full=0.772 auroc_gap=0.898 randcorrupt=0.756 spec=0.479 perm_p=0.5 (27.2s)
+2026-06-14 15:30:30,641 [INFO] [qwen7b/mean] layer 3 (2/12) auroc_full=0.789 auroc_gap=0.902 randcorrupt=0.773 spec=0.547 perm_p=0.5 (113.1s)
+2026-06-14 15:33:02,791 [INFO] [qwen7b/mean] layer 6 (3/12) auroc_full=0.826 auroc_gap=0.912 randcorrupt=0.805 spec=0.513 perm_p=0.5 (152.1s)
+2026-06-14 15:35:09,786 [INFO] [qwen7b/mean] layer 8 (4/12) auroc_full=0.819 auroc_gap=0.906 randcorrupt=0.795 spec=0.517 perm_p=0.5 (127.0s)
+2026-06-14 15:37:38,253 [INFO] [qwen7b/mean] layer 10 (5/12) auroc_full=0.793 auroc_gap=0.902 randcorrupt=0.786 spec=0.460 perm_p=0.5 (148.5s)
+2026-06-14 15:40:20,333 [INFO] [qwen7b/mean] layer 13 (6/12) auroc_full=0.794 auroc_gap=0.906 randcorrupt=0.780 spec=0.451 perm_p=0.5 (162.1s)
+2026-06-14 15:43:11,767 [INFO] [qwen7b/mean] layer 15 (7/12) auroc_full=0.814 auroc_gap=0.913 randcorrupt=0.801 spec=0.531 perm_p=0.5 (171.4s)
+2026-06-14 15:45:29,672 [INFO] [qwen7b/mean] layer 18 (8/12) auroc_full=0.834 auroc_gap=0.920 randcorrupt=0.817 spec=0.497 perm_p=0.5 (137.9s)
+2026-06-14 15:47:53,603 [INFO] [qwen7b/mean] layer 20 (9/12) auroc_full=0.835 auroc_gap=0.920 randcorrupt=0.832 spec=0.445 perm_p=0.5 (143.9s)
+2026-06-14 15:50:32,533 [INFO] [qwen7b/mean] layer 22 (10/12) auroc_full=0.829 auroc_gap=0.917 randcorrupt=0.812 spec=0.458 perm_p=0.5 (158.9s)
+2026-06-14 15:53:24,481 [INFO] [qwen7b/mean] layer 25 (11/12) auroc_full=0.833 auroc_gap=0.918 randcorrupt=0.808 spec=0.507 perm_p=0.5 (171.9s)
+2026-06-14 15:55:22,449 [INFO] [qwen7b/mean] layer 27 (12/12) auroc_full=0.817 auroc_gap=0.911 randcorrupt=0.822 spec=0.518 perm_p=0.5 (118.0s)
+2026-06-14 15:55:22,449 [INFO] [qwen7b/mean] done 12 layers
+2026-06-14 15:55:22,927 [INFO] [qwen7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 15:55:22,928 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-14 15:55:30,261 [INFO] [llama8b] layers=32 probing [1, 4, 6, 9, 12, 15, 17, 20, 23, 26, 28, 31] (max_probe_items=2000, n_perm=200, n_boot_auroc=200)
+2026-06-14 17:04:14,842 [INFO] [llama8b] behavioral labels done; capturing activations
+2026-06-14 17:12:40,539 [INFO] [llama8b/last] captured 6872 x 12 layer activations in 505.2s
+2026-06-14 17:12:47,665 [INFO] [llama8b/last] layer 1 (1/12) auroc_full=0.817 auroc_gap=0.897 randcorrupt=0.814 spec=0.517 perm_p=0.5 (7.1s)
+2026-06-14 17:12:58,110 [INFO] [llama8b/last] layer 4 (2/12) auroc_full=0.878 auroc_gap=0.911 randcorrupt=0.879 spec=0.518 perm_p=0.5 (10.4s)
+2026-06-14 17:13:10,254 [INFO] [llama8b/last] layer 6 (3/12) auroc_full=0.889 auroc_gap=0.914 randcorrupt=0.883 spec=0.498 perm_p=0.5 (12.1s)
+2026-06-14 17:13:25,170 [INFO] [llama8b/last] layer 9 (4/12) auroc_full=0.900 auroc_gap=0.921 randcorrupt=0.899 spec=0.484 perm_p=0.5 (14.9s)
+2026-06-14 17:13:45,423 [INFO] [llama8b/last] layer 12 (5/12) auroc_full=0.911 auroc_gap=0.937 randcorrupt=0.898 spec=0.519 perm_p=0.5 (20.3s)
+2026-06-14 17:14:13,991 [INFO] [llama8b/last] layer 15 (6/12) auroc_full=0.897 auroc_gap=0.940 randcorrupt=0.900 spec=0.489 perm_p=0.5 (28.6s)
+2026-06-14 17:14:48,089 [INFO] [llama8b/last] layer 17 (7/12) auroc_full=0.892 auroc_gap=0.939 randcorrupt=0.889 spec=0.492 perm_p=0.5 (34.1s)
+2026-06-14 17:15:30,399 [INFO] [llama8b/last] layer 20 (8/12) auroc_full=0.880 auroc_gap=0.936 randcorrupt=0.889 spec=0.497 perm_p=0.5 (42.3s)
+2026-06-14 17:16:12,398 [INFO] [llama8b/last] layer 23 (9/12) auroc_full=0.877 auroc_gap=0.935 randcorrupt=0.873 spec=0.512 perm_p=0.5 (42.0s)
+2026-06-14 17:17:05,420 [INFO] [llama8b/last] layer 26 (10/12) auroc_full=0.871 auroc_gap=0.934 randcorrupt=0.874 spec=0.543 perm_p=0.5 (53.0s)
+2026-06-14 17:17:55,918 [INFO] [llama8b/last] layer 28 (11/12) auroc_full=0.870 auroc_gap=0.934 randcorrupt=0.874 spec=0.507 perm_p=0.5 (50.5s)
+2026-06-14 17:18:56,318 [INFO] [llama8b/last] layer 31 (12/12) auroc_full=0.855 auroc_gap=0.929 randcorrupt=0.850 spec=0.528 perm_p=0.5 (60.4s)
+2026-06-14 17:18:56,319 [INFO] [llama8b/last] done 12 layers
+2026-06-14 17:27:21,527 [INFO] [llama8b/mean] captured 6872 x 12 layer activations in 505.2s
+2026-06-14 17:27:29,324 [INFO] [llama8b/mean] layer 1 (1/12) auroc_full=0.665 auroc_gap=0.800 randcorrupt=0.669 spec=0.506 perm_p=0.5 (7.7s)
+2026-06-14 17:27:39,353 [INFO] [llama8b/mean] layer 4 (2/12) auroc_full=0.746 auroc_gap=0.870 randcorrupt=0.747 spec=0.521 perm_p=0.5 (10.0s)
+2026-06-14 17:27:51,670 [INFO] [llama8b/mean] layer 6 (3/12) auroc_full=0.761 auroc_gap=0.877 randcorrupt=0.757 spec=0.498 perm_p=0.5 (12.3s)
+2026-06-14 17:28:05,747 [INFO] [llama8b/mean] layer 9 (4/12) auroc_full=0.770 auroc_gap=0.891 randcorrupt=0.761 spec=0.468 perm_p=0.5 (14.1s)
+2026-06-14 17:28:22,089 [INFO] [llama8b/mean] layer 12 (5/12) auroc_full=0.781 auroc_gap=0.896 randcorrupt=0.774 spec=0.524 perm_p=0.5 (16.3s)
+2026-06-14 17:28:40,775 [INFO] [llama8b/mean] layer 15 (6/12) auroc_full=0.784 auroc_gap=0.898 randcorrupt=0.762 spec=0.547 perm_p=0.5 (18.7s)
+2026-06-14 17:29:03,357 [INFO] [llama8b/mean] layer 17 (7/12) auroc_full=0.792 auroc_gap=0.902 randcorrupt=0.761 spec=0.506 perm_p=0.5 (22.6s)
+2026-06-14 17:29:28,880 [INFO] [llama8b/mean] layer 20 (8/12) auroc_full=0.798 auroc_gap=0.902 randcorrupt=0.788 spec=0.472 perm_p=0.5 (25.5s)
+2026-06-14 17:30:03,783 [INFO] [llama8b/mean] layer 23 (9/12) auroc_full=0.798 auroc_gap=0.901 randcorrupt=0.768 spec=0.475 perm_p=0.5 (34.9s)
+2026-06-14 17:30:48,349 [INFO] [llama8b/mean] layer 26 (10/12) auroc_full=0.805 auroc_gap=0.904 randcorrupt=0.788 spec=0.511 perm_p=0.5 (44.6s)
+2026-06-14 17:31:35,786 [INFO] [llama8b/mean] layer 28 (11/12) auroc_full=0.809 auroc_gap=0.901 randcorrupt=0.805 spec=0.509 perm_p=0.5 (47.4s)
+2026-06-14 17:32:23,411 [INFO] [llama8b/mean] layer 31 (12/12) auroc_full=0.791 auroc_gap=0.888 randcorrupt=0.783 spec=0.522 perm_p=0.5 (47.6s)
+2026-06-14 17:32:23,411 [INFO] [llama8b/mean] done 12 layers
+2026-06-14 17:32:24,023 [INFO] [llama8b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json
+2026-06-14 17:32:24,023 [INFO] E5 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json

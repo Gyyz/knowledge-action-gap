@@ -1,0 +1,46 @@
+{
+ "jobs": [
+  {
+   "name": "E0",
+   "script": "run_experiments/E0_chance_floor.py",
+   "deps": [],
+   "device": "gpu"
+  },
+  {
+   "name": "E1",
+   "script": "run_experiments/E1_primary_mcnemar.py",
+   "deps": [],
+   "device": "gpu"
+  },
+  {
+   "name": "E2",
+   "script": "run_experiments/E2_confound_battery.py",
+   "deps": [],
+   "device": "gpu"
+  },
+  {
+   "name": "E3",
+   "script": "run_experiments/E3_scaling.py",
+   "deps": [],
+   "device": "gpu"
+  },
+  {
+   "name": "E4",
+   "script": "run_experiments/E4_horizontal_delta.py",
+   "deps": [],
+   "device": "gpu"
+  },
+  {
+   "name": "E5",
+   "script": "run_experiments/E5_probe.py",
+   "deps": [],
+   "device": "gpu"
+  },
+  {
+   "name": "E6",
+   "script": "run_experiments/E6_replication.py",
+   "deps": [],
+   "device": "gpu"
+  }
+ ]
+}

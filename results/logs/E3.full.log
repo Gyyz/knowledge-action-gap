@@ -1,0 +1,57 @@
+2026-06-12 21:01:13,963 [INFO] E3 start smoke=False models=['qwen0_5b', 'qwen1_5b', 'llama1b', 'llama3b', 'qwen7b', 'mistral7b', 'llama8b', 'deepseek7b']
+2026-06-12 21:01:46,483 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 21:14:47,778 [INFO] [qwen0_5b] scale=0.5 Q_corrupt=0.068
+/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/run_experiments/E3_scaling.py:95: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  r_gq, p_gq = sps.pearsonr(g_arr, q_arr)
+2026-06-12 21:14:48,641 [INFO] [qwen0_5b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json
+2026-06-12 21:14:48,642 [INFO] Loading model qwen1_5b (Qwen/Qwen2.5-1.5B-Instruct)
+2026-06-12 21:43:14,671 [INFO] [qwen1_5b] scale=1.5 Q_corrupt=0.312
+2026-06-12 21:43:21,887 [INFO] [qwen1_5b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json
+2026-06-12 21:43:21,888 [INFO] Loading model llama1b (meta-llama/Llama-3.2-1B-Instruct)
+2026-06-12 21:57:10,584 [INFO] [llama1b] scale=1.0 Q_corrupt=0.008
+2026-06-12 21:57:17,286 [INFO] [llama1b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json
+2026-06-12 21:57:17,287 [INFO] Loading model llama3b (meta-llama/Llama-3.2-3B-Instruct)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.33it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.22it/s]
+2026-06-12 22:28:15,048 [INFO] [llama3b] scale=3.0 Q_corrupt=0.687
+2026-06-12 22:28:40,924 [INFO] [llama3b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json
+2026-06-12 22:28:40,926 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.33s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.18s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.14s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.09s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.13s/it]
+2026-06-12 23:05:20,495 [INFO] [qwen7b] scale=7.0 Q_corrupt=0.833
+2026-06-12 23:05:58,427 [INFO] [qwen7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json
+2026-06-12 23:05:58,430 [INFO] Loading model mistral7b (mistralai/Mistral-7B-Instruct-v0.3)
+2026-06-12 23:05:58,723 [ERROR] [mistral7b] FAILED (ValueError: Cannot instantiate this tokenizer from a slow version. If it's based on sentencepiece, make sure you have sentencepiece installed.) -- skipping, continuing to next model.
+Traceback (most recent call last):
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/experiment_base.py", line 612, in run_models_isolated
+    dp = write_raw_dump(exp_name, all_raw)
+            ^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/run_experiments/E3_scaling.py", line 119, in process_one
+    with eb.load_model_ctx(short, log) as (model, tok):
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/experiment_base.py", line 666, in __enter__
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/agentkit/models.py", line 54, in load_model
+    tok = AutoTokenizer.from_pretrained(hf_id, trust_remote_code=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/models/auto/tokenization_auto.py", line 920, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/tokenization_utils_base.py", line 2213, in from_pretrained
+    return cls._from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/tokenization_utils_base.py", line 2447, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/models/llama/tokenization_llama_fast.py", line 157, in __init__
+    super().__init__(
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/tokenization_utils_fast.py", line 107, in __init__
+    raise ValueError(
+ValueError: Cannot instantiate this tokenizer from a slow version. If it's based on sentencepiece, make sure you have sentencepiece installed.
+
+2026-06-12 23:06:37,531 [INFO] [mistral7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json
+2026-06-12 23:06:37,532 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:05,  1.73s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:03<00:03,  1.52s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.38s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.01it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.18s/it]
+2026-06-12 23:51:09,848 [INFO] [llama8b] scale=8.0 Q_corrupt=0.842
+2026-06-12 23:51:56,352 [INFO] [llama8b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json
+2026-06-12 23:51:56,353 [INFO] Loading model deepseek7b (deepseek-ai/DeepSeek-R1-Distill-Qwen-7B)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:14<00:14, 14.71s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:24<00:00, 11.71s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:24<00:00, 12.16s/it]
+2026-06-13 00:55:00,752 [INFO] [deepseek7b] scale=7.0 Q_corrupt=0.004
+2026-06-13 00:55:46,753 [INFO] [deepseek7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json
+2026-06-13 00:55:46,753 [INFO] E3 done. failed_models=['mistral7b'] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json

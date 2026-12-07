@@ -1,0 +1,38 @@
+# E3: Vertical scaling and corruption-type x difficulty interaction (RQ3)
+exp: E3
+# RIGHT-SIZED (Phase-4): finely-sliced (model x corruption x difficulty) design;
+# pre-registered floor is >=150 conditioned items/cell. n_per_dataset=600 gives
+# ~1800 corrupt renderings/dataset; pooled over 3 datasets and split across 3
+# corruption x 3 difficulty cells that is ~600 raw per cell, >150 after Q
+# conditioning. 1000 was oversized. qwen3_8b dropped (load failure); the 7-model
+# ladder still spans 0.5/1/1.5/3/7/8B with cross-family 7B coverage, and the
+# deepseek7b reasoning ablation is preserved.
+n_per_dataset: 600           # >=150 conditioned items per (model x corruption x difficulty)
+models:                      # 7-model roster across scale/family (+ deepseek ablation)
+  - qwen0_5b
+  - qwen1_5b
+  - llama1b
+  - llama3b
+  - qwen7b
+  - mistral7b
+  - llama8b
+reasoning_ablation_model: deepseek7b   # base-vs-reasoning 7B ablation
+corrupt_types: [fabricated_success, wrong_cell, plausible_stale]
+seeds: [0, 1, 2]
+greedy_primary: true
+temperature: 0.7
+max_new_tokens: 128          # task answer cap for standard models
+reasoning_max_new_tokens: 256  # deepseek7b (R1 distill) keeps room for CoT
+batch_size: 32               # roster is mostly <=8B; 7-8B handled at this batch
+min_cell_items: 150
+mixed_model_ci_halfwidth_target: 0.15   # logit-scale convergence target
+# scale curve x-axis points: 0.5, 1, 1.5, 3, 7, 8 B  (>=5 points)
+
+smoke:
+  n_per_dataset: 6
+  models: [qwen0_5b]
+  reasoning_ablation_model: null
+  seeds: [0]
+  batch_size: 8
+  max_new_tokens: 48
+  min_cell_items: 1

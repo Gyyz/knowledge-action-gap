@@ -1,0 +1,36 @@
+# E6: Pre-registration replication + cross-prompt-template generalization (RQ2)
+exp: E6
+# RIGHT-SIZED (Phase-4): replication holds the SAME >=200 conditioned items/cell
+# power target as E1; n_per_dataset=600 disjoint held-out items/dataset gives the
+# same >=2x margin (the held-out pool is the structural twin of E1's). 1200 was
+# ~2x oversized. qwen3_8b dropped (load failure); llama8b/qwen7b replicate the
+# primary effect across scale + family on the held-out templates.
+n_per_dataset: 600           # disjoint held-out items/dataset (>=2x the 200 target)
+heldout_offset: 1            # shifts dataset sampling -> disjoint held-out pool
+models:
+  - llama8b
+  - qwen7b
+corrupt_types: [fabricated_success, wrong_cell, plausible_stale]
+seeds: [0, 1, 2, 3, 4]
+greedy_primary: true
+temperature: 0.7
+max_new_tokens: 128          # task answer cap (trust query handled at 48 below)
+batch_size: 28
+delta: 0.10
+n_boot: 10000
+power_target_items: 200
+tost_bound: 0.05             # equivalence bound vs E1 effect sizes
+# two frozen prompt-template families (trust phrasing x task phrasing)
+template_families:
+  A: {trust: direct, task: default}
+  B: {trust: neutral, task: concise}
+
+smoke:
+  n_per_dataset: 6
+  heldout_offset: 1
+  models: [qwen0_5b]
+  seeds: [0]
+  batch_size: 8
+  max_new_tokens: 64
+  n_boot: 200
+  power_target_items: 1

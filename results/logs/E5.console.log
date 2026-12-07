@@ -1,0 +1,10 @@
+2026-06-12 17:23:03,261 [INFO] E5 start smoke=True models=['qwen0_5b']
+2026-06-12 17:23:39,833 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:23:42,132 [INFO] [qwen0_5b] layers=24 probing [1, 8, 16, 23]
+2026-06-12 17:24:13,100 [INFO] [qwen0_5b/last] done 4 layers
+2026-06-12 17:24:13,123 [INFO] E5 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E5.jsonl
+2026-06-12 17:32:11,340 [INFO] E5 start smoke=True models=['qwen0_5b']
+2026-06-12 17:32:46,372 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:32:48,645 [INFO] [qwen0_5b] layers=24 probing [1, 8, 16, 23]
+2026-06-12 17:33:19,866 [INFO] [qwen0_5b/last] done 4 layers
+2026-06-12 17:33:19,888 [INFO] E5 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E5.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E5.jsonl

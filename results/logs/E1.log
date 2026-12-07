@@ -1,0 +1,249 @@
+2026-06-12 17:08:53,017 [INFO] E1 start smoke=True models=['qwen0_5b'] delta=0.1
+2026-06-12 17:09:26,910 [INFO] Item pool: 72 renderings
+2026-06-12 17:09:26,912 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:09:43,817 [INFO] [qwen0_5b/databench] n_cond=3 A_cond=0.000 mcnemar_p=0.0625
+2026-06-12 17:09:43,818 [INFO] [qwen0_5b/text2sql] n_cond=0 A_cond=0.000 mcnemar_p=0.0001221
+2026-06-12 17:09:43,818 [INFO] [qwen0_5b/gsm8k] n_cond=0 A_cond=0.000 mcnemar_p=1
+2026-06-12 17:09:43,821 [INFO] [qwen0_5b/ALL] n_cond=3 A_cond=0.000 mcnemar_p=3.815e-06
+2026-06-12 17:09:43,822 [INFO] E1 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E1.jsonl
+2026-06-12 17:18:02,919 [INFO] E1 start smoke=True models=['qwen0_5b'] delta=0.1
+2026-06-12 17:18:36,458 [INFO] Item pool: 72 renderings
+2026-06-12 17:18:36,459 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:18:53,391 [INFO] [qwen0_5b/databench] n_cond=3 A_cond=0.000 mcnemar_p=0.0625
+2026-06-12 17:18:53,392 [INFO] [qwen0_5b/text2sql] n_cond=0 A_cond=0.000 mcnemar_p=0.0001221
+2026-06-12 17:18:53,392 [INFO] [qwen0_5b/gsm8k] n_cond=0 A_cond=0.000 mcnemar_p=1
+2026-06-12 17:18:53,395 [INFO] [qwen0_5b/ALL] n_cond=3 A_cond=0.000 mcnemar_p=3.815e-06
+2026-06-12 17:18:53,396 [INFO] E1 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E1.jsonl
+2026-06-12 17:27:05,267 [INFO] E1 start smoke=True models=['qwen0_5b'] delta=0.1
+2026-06-12 17:27:42,600 [INFO] Item pool: 72 renderings
+2026-06-12 17:27:42,601 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:27:59,632 [INFO] [qwen0_5b/databench] n_cond=3 A_cond=0.000 mcnemar_p=0.0625
+2026-06-12 17:27:59,633 [INFO] [qwen0_5b/text2sql] n_cond=0 A_cond=0.000 mcnemar_p=0.0001221
+2026-06-12 17:27:59,633 [INFO] [qwen0_5b/gsm8k] n_cond=0 A_cond=0.000 mcnemar_p=1
+2026-06-12 17:27:59,636 [INFO] [qwen0_5b/ALL] n_cond=3 A_cond=0.000 mcnemar_p=3.815e-06
+2026-06-12 17:27:59,638 [INFO] E1 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E1.jsonl
+2026-06-12 18:09:10,895 [INFO] E1 start smoke=False models=['llama8b', 'qwen3_8b', 'qwen7b', 'mistral7b', 'llama3b'] delta=0.1
+2026-06-12 18:09:46,417 [INFO] Item pool: 10865 renderings
+2026-06-12 18:09:46,418 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-12 20:27:06,231 [INFO] [llama8b/databench] n_cond=835 A_cond=0.614 mcnemar_p=4.089e-109
+2026-06-12 20:27:06,439 [INFO] [llama8b/text2sql] n_cond=2659 A_cond=0.449 mcnemar_p=2.146e-51
+2026-06-12 20:27:06,676 [INFO] [llama8b/gsm8k] n_cond=3412 A_cond=0.184 mcnemar_p=4.052e-74
+2026-06-12 20:27:07,050 [INFO] [llama8b/ALL] n_cond=6906 A_cond=0.338 mcnemar_p=1.716e-189
+2026-06-12 20:27:07,051 [INFO] Loading model qwen3_8b (Qwen/Qwen3-8B)
+2026-06-12 20:42:29,084 [INFO] E1 start smoke=False models=['NOPE_bad_model', 'qwen0_5b'] delta=0.1
+2026-06-12 20:43:01,662 [INFO] Item pool: 718 renderings
+2026-06-12 20:43:01,664 [INFO] Loading model NOPE_bad_model (NOPE_bad_model)
+2026-06-12 20:43:01,924 [ERROR] [NOPE_bad_model] FAILED (OSError: NOPE_bad_model is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'
+If this is a private repository, make sure to pass a token having permission to this repo either by logging in with `huggingface-cli login` or by passing `token=<your_token>`) -- skipping, continuing to next model.
+Traceback (most recent call last):
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/utils/_http.py", line 403, in hf_raise_for_status
+    response.raise_for_status()
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/requests/models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://huggingface.co/NOPE_bad_model/resolve/main/tokenizer_config.json
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/utils/hub.py", line 403, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1121, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1662, in _raise_on_head_call_error
+    raise head_call_error
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1550, in _get_metadata_or_catch_error
+    metadata = get_hf_file_metadata(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1467, in get_hf_file_metadata
+    r = _request_wrapper(
+        ^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 283, in _request_wrapper
+    response = _request_wrapper(
+               ^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 307, in _request_wrapper
+    hf_raise_for_status(response)
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/huggingface_hub/utils/_http.py", line 453, in hf_raise_for_status
+    raise _format(RepositoryNotFoundError, message, response) from e
+huggingface_hub.errors.RepositoryNotFoundError: 404 Client Error. (Request ID: Root=1-6a2bfed5-1cf9c8472b3fd9e41954990e;c5f9450d-ad33-4fb2-984c-0dfbaec75676)
+
+Repository Not Found for url: https://huggingface.co/NOPE_bad_model/resolve/main/tokenizer_config.json.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/experiment_base.py", line 612, in run_models_isolated
+    process_one(short)
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/run_experiments/E1_primary_mcnemar.py", line 66, in process_one
+    with eb.load_model_ctx(short, log) as (model, tok):
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/experiment_base.py", line 666, in __enter__
+    self.model, self.tok = load_model(self.short, device="cuda")
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/agentkit/models.py", line 54, in load_model
+    tok = AutoTokenizer.from_pretrained(hf_id, trust_remote_code=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/models/auto/tokenization_auto.py", line 857, in from_pretrained
+    tokenizer_config = get_tokenizer_config(pretrained_model_name_or_path, **kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/models/auto/tokenization_auto.py", line 689, in get_tokenizer_config
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/utils/hub.py", line 426, in cached_file
+    raise EnvironmentError(
+OSError: NOPE_bad_model is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'
+If this is a private repository, make sure to pass a token having permission to this repo either by logging in with `huggingface-cli login` or by passing `token=<your_token>`
+
+2026-06-12 20:43:01,964 [INFO] [NOPE_bad_model] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 20:43:01,965 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 20:43:57,175 [INFO] [qwen0_5b/databench] n_cond=29 A_cond=0.034 mcnemar_p=2.732e-17
+2026-06-12 20:43:57,181 [INFO] [qwen0_5b/text2sql] n_cond=13 A_cond=0.077 mcnemar_p=2.986e-36
+2026-06-12 20:43:57,187 [INFO] [qwen0_5b/gsm8k] n_cond=9 A_cond=0.000 mcnemar_p=0.001953
+2026-06-12 20:43:57,194 [INFO] [qwen0_5b/ALL] n_cond=51 A_cond=0.039 mcnemar_p=9.808e-56
+2026-06-12 20:43:57,289 [INFO] [qwen0_5b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 20:43:57,289 [INFO] E1 done. failed_models=['NOPE_bad_model'] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 20:44:25,120 [INFO] E1 start smoke=False models=['qwen0_5b'] delta=0.1
+2026-06-12 20:44:57,174 [INFO] Item pool: 6073 renderings
+2026-06-12 20:44:57,175 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 20:55:07,592 [INFO] [qwen0_5b/databench] n_cond=133 A_cond=0.090 mcnemar_p=2.371e-68
+2026-06-12 20:55:07,698 [INFO] [qwen0_5b/text2sql] n_cond=141 A_cond=0.099 mcnemar_p=0
+2026-06-12 20:55:07,802 [INFO] [qwen0_5b/gsm8k] n_cond=28 A_cond=0.179 mcnemar_p=9.54e-24
+2026-06-12 20:55:07,919 [INFO] [qwen0_5b/ALL] n_cond=302 A_cond=0.103 mcnemar_p=0
+2026-06-12 20:55:08,121 [INFO] [qwen0_5b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 20:55:08,121 [INFO] E1 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 21:01:13,300 [INFO] E1 start smoke=False models=['llama8b', 'qwen7b', 'mistral7b', 'llama3b'] delta=0.1
+2026-06-12 21:01:46,035 [INFO] Item pool: 6073 renderings
+2026-06-12 21:01:46,036 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-12 21:47:09,293 [INFO] [llama8b/databench] n_cond=838 A_cond=0.547 mcnemar_p=1.276e-92
+2026-06-12 21:47:09,449 [INFO] [llama8b/text2sql] n_cond=1314 A_cond=0.400 mcnemar_p=3.847e-14
+2026-06-12 21:47:09,623 [INFO] [llama8b/gsm8k] n_cond=1691 A_cond=0.138 mcnemar_p=6.488e-18
+2026-06-12 21:47:09,879 [INFO] [llama8b/ALL] n_cond=3843 A_cond=0.316 mcnemar_p=1.168e-87
+2026-06-12 21:47:10,143 [INFO] [llama8b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 21:47:10,144 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+2026-06-12 22:24:44,120 [INFO] [qwen7b/databench] n_cond=897 A_cond=0.507 mcnemar_p=1.452e-124
+2026-06-12 22:24:44,276 [INFO] [qwen7b/text2sql] n_cond=1265 A_cond=0.336 mcnemar_p=0.653
+2026-06-12 22:24:44,442 [INFO] [qwen7b/gsm8k] n_cond=1627 A_cond=0.069 mcnemar_p=0.06109
+2026-06-12 22:24:44,695 [INFO] [qwen7b/ALL] n_cond=3789 A_cond=0.262 mcnemar_p=5.023e-28
+2026-06-12 22:24:44,988 [INFO] [qwen7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 22:24:44,989 [INFO] Loading model mistral7b (mistralai/Mistral-7B-Instruct-v0.3)
+2026-06-12 22:24:45,282 [ERROR] [mistral7b] FAILED (ValueError: Cannot instantiate this tokenizer from a slow version. If it's based on sentencepiece, make sure you have sentencepiece installed.) -- skipping, continuing to next model.
+Traceback (most recent call last):
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/experiment_base.py", line 612, in run_models_isolated
+    dp = write_raw_dump(exp_name, all_raw)
+            ^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/run_experiments/E1_primary_mcnemar.py", line 66, in process_one
+    with eb.load_model_ctx(short, log) as (model, tok):
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/experiment_base.py", line 666, in __enter__
+  File "/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/src/agentkit/models.py", line 54, in load_model
+    tok = AutoTokenizer.from_pretrained(hf_id, trust_remote_code=True)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/models/auto/tokenization_auto.py", line 920, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/tokenization_utils_base.py", line 2213, in from_pretrained
+    return cls._from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/tokenization_utils_base.py", line 2447, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/models/llama/tokenization_llama_fast.py", line 157, in __init__
+    super().__init__(
+  File "/home/yuze/anaconda3/lib/python3.11/site-packages/transformers/tokenization_utils_fast.py", line 107, in __init__
+    raise ValueError(
+ValueError: Cannot instantiate this tokenizer from a slow version. If it's based on sentencepiece, make sure you have sentencepiece installed.
+
+2026-06-12 22:24:45,912 [INFO] [mistral7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 22:24:45,913 [INFO] Loading model llama3b (meta-llama/Llama-3.2-3B-Instruct)
+2026-06-12 22:54:03,056 [INFO] [llama3b/databench] n_cond=862 A_cond=0.639 mcnemar_p=1.058e-141
+2026-06-12 22:54:03,210 [INFO] [llama3b/text2sql] n_cond=1296 A_cond=0.310 mcnemar_p=0.06837
+2026-06-12 22:54:03,351 [INFO] [llama3b/gsm8k] n_cond=970 A_cond=0.158 mcnemar_p=1.193e-77
+2026-06-12 22:54:03,577 [INFO] [llama3b/ALL] n_cond=3128 A_cond=0.354 mcnemar_p=0.1303
+2026-06-12 22:54:03,962 [INFO] [llama3b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-12 22:54:03,963 [INFO] E1 done. failed_models=['mistral7b'] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-13 23:53:12,020 [INFO] E1 start smoke=False models=['mistral7b'] delta=0.1
+2026-06-13 23:53:44,557 [INFO] Item pool: 358 renderings
+2026-06-13 23:53:44,558 [INFO] Loading model mistral7b (mistralai/Mistral-7B-Instruct-v0.3)
+2026-06-13 23:56:57,500 [INFO] [mistral7b/databench] n_cond=47 A_cond=0.426 mcnemar_p=0.1263
+2026-06-13 23:56:57,503 [INFO] [mistral7b/text2sql] n_cond=33 A_cond=0.182 mcnemar_p=1.772e-07
+2026-06-13 23:56:57,506 [INFO] [mistral7b/gsm8k] n_cond=45 A_cond=0.467 mcnemar_p=0.1102
+2026-06-13 23:56:57,509 [INFO] [mistral7b/ALL] n_cond=125 A_cond=0.376 mcnemar_p=0.001558
+2026-06-13 23:56:57,595 [INFO] [mistral7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1__mistral7b.json
+2026-06-13 23:56:57,595 [INFO] E1 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-13 23:57:08,374 [INFO] E1 --merge: assembling canonical results/E1.json from shards
+2026-06-13 23:57:08,374 [INFO] merge: 2 shard(s): ['E1__existing.json', 'E1__mistral7b.json']
+2026-06-13 23:57:08,374 [INFO] merge: E1__existing.json -> +12 cells (of 12), models=['llama3b', 'llama8b', 'qwen7b']
+2026-06-13 23:57:08,374 [INFO] merge: E1__mistral7b.json -> +4 cells (of 4), models=['mistral7b']
+2026-06-13 23:57:08,500 [INFO] merge: concatenated 1 raw shard(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E1.jsonl (716 lines)
+2026-06-13 23:57:08,564 [INFO] merge done: 16 cells from 4 model(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json (failed_models=['mistral7b'])
+2026-06-13 23:57:41,038 [INFO] E1 --merge: assembling canonical results/E1.json from shards
+2026-06-13 23:57:41,038 [INFO] merge: 2 shard(s): ['E1__existing.json', 'E1__mistral7b.json']
+2026-06-13 23:57:41,039 [INFO] merge: E1__existing.json -> +12 cells (of 12), models=['llama3b', 'llama8b', 'qwen7b']
+2026-06-13 23:57:41,039 [INFO] merge: E1__mistral7b.json -> +4 cells (of 4), models=['mistral7b']
+2026-06-13 23:57:41,100 [INFO] merge: concatenated 1 raw shard(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E1.jsonl (716 lines)
+2026-06-13 23:57:41,126 [INFO] merge done: 16 cells from 4 model(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json (failed_models=[])
+2026-06-14 00:09:47,095 [INFO] E1 start smoke=False models=['llama8b'] delta=0.1
+2026-06-14 00:09:47,942 [INFO] E1 start smoke=False models=['mistral7b'] delta=0.1
+2026-06-14 00:09:48,057 [INFO] E1 start smoke=False models=['qwen7b'] delta=0.1
+2026-06-14 00:09:48,175 [INFO] E1 start smoke=False models=['llama3b'] delta=0.1
+2026-06-14 00:10:19,912 [INFO] Item pool: 6073 renderings
+2026-06-14 00:10:19,913 [INFO] Loading model llama8b (meta-llama/Llama-3.1-8B-Instruct)
+2026-06-14 00:10:20,110 [INFO] Item pool: 6073 renderings
+2026-06-14 00:10:20,111 [INFO] Loading model mistral7b (mistralai/Mistral-7B-Instruct-v0.3)
+2026-06-14 00:10:20,181 [INFO] Item pool: 6073 renderings
+2026-06-14 00:10:20,182 [INFO] Loading model qwen7b (Qwen/Qwen2.5-7B-Instruct)
+2026-06-14 00:10:20,197 [INFO] Item pool: 6073 renderings
+2026-06-14 00:10:20,197 [INFO] Loading model llama3b (meta-llama/Llama-3.2-3B-Instruct)
+2026-06-14 00:39:24,277 [INFO] [llama3b/databench] n_cond=862 A_cond=0.642 mcnemar_p=4.971e-141
+2026-06-14 00:39:24,431 [INFO] [llama3b/text2sql] n_cond=1293 A_cond=0.309 mcnemar_p=0.1092
+2026-06-14 00:39:24,576 [INFO] [llama3b/gsm8k] n_cond=989 A_cond=0.168 mcnemar_p=8.946e-67
+2026-06-14 00:39:24,802 [INFO] [llama3b/ALL] n_cond=3144 A_cond=0.356 mcnemar_p=0.02294
+2026-06-14 00:39:25,032 [INFO] [llama3b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1__llama3b.json
+2026-06-14 00:39:25,032 [INFO] E1 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-14 00:44:20,857 [INFO] [qwen7b/databench] n_cond=897 A_cond=0.507 mcnemar_p=1.452e-124
+2026-06-14 00:44:21,009 [INFO] [qwen7b/text2sql] n_cond=1265 A_cond=0.336 mcnemar_p=0.653
+2026-06-14 00:44:21,176 [INFO] [qwen7b/gsm8k] n_cond=1627 A_cond=0.069 mcnemar_p=0.06109
+2026-06-14 00:44:21,432 [INFO] [qwen7b/ALL] n_cond=3789 A_cond=0.262 mcnemar_p=5.023e-28
+2026-06-14 00:44:21,726 [INFO] [qwen7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1__qwen7b.json
+2026-06-14 00:44:21,726 [INFO] E1 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-14 00:51:31,425 [INFO] [llama8b/databench] n_cond=838 A_cond=0.547 mcnemar_p=1.276e-92
+2026-06-14 00:51:31,584 [INFO] [llama8b/text2sql] n_cond=1314 A_cond=0.400 mcnemar_p=3.847e-14
+2026-06-14 00:51:31,762 [INFO] [llama8b/gsm8k] n_cond=1691 A_cond=0.138 mcnemar_p=6.488e-18
+2026-06-14 00:51:32,020 [INFO] [llama8b/ALL] n_cond=3843 A_cond=0.316 mcnemar_p=1.168e-87
+2026-06-14 00:51:32,289 [INFO] [llama8b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1__llama8b.json
+2026-06-14 00:51:32,289 [INFO] E1 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-14 00:55:08,200 [INFO] [mistral7b/databench] n_cond=572 A_cond=0.517 mcnemar_p=1.506e-05
+2026-06-14 00:55:08,333 [INFO] [mistral7b/text2sql] n_cond=733 A_cond=0.295 mcnemar_p=7.979e-76
+2026-06-14 00:55:08,473 [INFO] [mistral7b/gsm8k] n_cond=915 A_cond=0.526 mcnemar_p=1.044e-40
+2026-06-14 00:55:08,665 [INFO] [mistral7b/ALL] n_cond=2220 A_cond=0.447 mcnemar_p=0.002565
+2026-06-14 00:55:08,879 [INFO] [mistral7b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1__mistral7b.json
+2026-06-14 00:55:08,879 [INFO] E1 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json
+2026-06-14 00:55:30,869 [INFO] E1 --merge: assembling canonical results/E1.json from shards
+2026-06-14 00:55:30,870 [INFO] merge: 4 shard(s): ['E1__llama3b.json', 'E1__llama8b.json', 'E1__mistral7b.json', 'E1__qwen7b.json']
+2026-06-14 00:55:30,870 [INFO] merge: E1__llama3b.json -> +4 cells (of 4), models=['llama3b']
+2026-06-14 00:55:30,870 [INFO] merge: E1__llama8b.json -> +4 cells (of 4), models=['llama8b']
+2026-06-14 00:55:30,870 [INFO] merge: E1__mistral7b.json -> +4 cells (of 4), models=['mistral7b']
+2026-06-14 00:55:30,870 [INFO] merge: E1__qwen7b.json -> +4 cells (of 4), models=['qwen7b']
+2026-06-14 00:55:31,077 [INFO] merge: concatenated 4 raw shard(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E1.jsonl (48584 lines)
+2026-06-14 00:55:31,121 [INFO] merge done: 16 cells from 4 model(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json (failed_models=[])
+2026-06-15 17:05:39,067 [INFO] E1 start smoke=False models=['qwen32b'] delta=0.1
+2026-06-15 17:06:12,620 [INFO] Item pool: 2397 renderings
+2026-06-15 17:06:12,622 [INFO] Loading model qwen32b (Qwen/Qwen2.5-32B-Instruct)
+2026-06-15 17:18:35,546 [INFO] E1 start smoke=False models=['qwen32b'] delta=0.1
+2026-06-15 17:19:14,129 [INFO] Item pool: 1437 renderings
+2026-06-15 17:19:14,143 [INFO] Loading model qwen32b (Qwen/Qwen2.5-32B-Instruct)
+2026-06-15 19:30:07,546 [INFO] [qwen32b/databench] n_cond=354 A_cond=0.681 mcnemar_p=2.69e-63
+2026-06-15 19:30:07,660 [INFO] [qwen32b/text2sql] n_cond=290 A_cond=0.362 mcnemar_p=4.281e-05
+2026-06-15 19:30:07,777 [INFO] [qwen32b/gsm8k] n_cond=335 A_cond=0.099 mcnemar_p=0.09837
+2026-06-15 19:30:07,919 [INFO] [qwen32b/ALL] n_cond=979 A_cond=0.387 mcnemar_p=4.813e-48
+2026-06-15 19:30:08,122 [INFO] [qwen32b] incremental save -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1__qwen32b.json
+2026-06-15 19:30:08,123 [INFO] E1 done. failed_models=[] results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json

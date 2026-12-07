@@ -1,0 +1,7 @@
+2026-06-14 01:27:15,995 [INFO] E0 --merge: assembling canonical results/E0.json from shards
+2026-06-14 01:27:15,995 [INFO] merge: 2 shard(s): ['E0__existing.json', 'E0__mistral7b.json']
+2026-06-14 01:27:15,995 [INFO] merge: E0__existing.json -> +24 cells (of 24), models=['llama1b', 'llama3b', 'llama8b', 'qwen0_5b', 'qwen1_5b', 'qwen7b']
+2026-06-14 01:27:15,996 [INFO] merge: E0__mistral7b.json -> +4 cells (of 4), models=['mistral7b']
+2026-06-14 01:27:16,116 [INFO] merge: preserved existing canonical raw -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E0__existing.jsonl
+2026-06-14 01:27:16,879 [INFO] merge: concatenated 2 raw shard(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E0.jsonl (308217 lines)
+2026-06-14 01:27:16,909 [INFO] merge done: 28 cells from 7 model(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E0.json (failed_models=[])

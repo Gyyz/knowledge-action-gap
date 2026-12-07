@@ -1,0 +1,12 @@
+2026-06-12 17:20:42,228 [INFO] E3 start smoke=True models=['qwen0_5b']
+2026-06-12 17:21:18,495 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:21:37,367 [INFO] [qwen0_5b] scale=0.5 Q_corrupt=0.056
+/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/run_experiments/E3_scaling.py:138: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  r_gq, p_gq = sps.pearsonr(g_arr, q_arr)
+2026-06-12 17:21:37,452 [INFO] E3 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E3.jsonl
+2026-06-12 17:29:49,055 [INFO] E3 start smoke=True models=['qwen0_5b']
+2026-06-12 17:30:25,589 [INFO] Loading model qwen0_5b (Qwen/Qwen2.5-0.5B-Instruct)
+2026-06-12 17:30:44,310 [INFO] [qwen0_5b] scale=0.5 Q_corrupt=0.056
+/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/run_experiments/E3_scaling.py:138: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  r_gq, p_gq = sps.pearsonr(g_arr, q_arr)
+2026-06-12 17:30:44,396 [INFO] E3 done. results=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E3.json raw=/home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E3.jsonl

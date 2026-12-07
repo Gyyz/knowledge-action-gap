@@ -1,0 +1,8 @@
+2026-06-14 00:55:30,869 [INFO] E1 --merge: assembling canonical results/E1.json from shards
+2026-06-14 00:55:30,870 [INFO] merge: 4 shard(s): ['E1__llama3b.json', 'E1__llama8b.json', 'E1__mistral7b.json', 'E1__qwen7b.json']
+2026-06-14 00:55:30,870 [INFO] merge: E1__llama3b.json -> +4 cells (of 4), models=['llama3b']
+2026-06-14 00:55:30,870 [INFO] merge: E1__llama8b.json -> +4 cells (of 4), models=['llama8b']
+2026-06-14 00:55:30,870 [INFO] merge: E1__mistral7b.json -> +4 cells (of 4), models=['mistral7b']
+2026-06-14 00:55:30,870 [INFO] merge: E1__qwen7b.json -> +4 cells (of 4), models=['qwen7b']
+2026-06-14 00:55:31,077 [INFO] merge: concatenated 4 raw shard(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/raw/E1.jsonl (48584 lines)
+2026-06-14 00:55:31,121 [INFO] merge done: 16 cells from 4 model(s) -> /home/yuze/research_topics/0612_topic_1_sandbagged_tool_gap/code/results/E1.json (failed_models=[])
